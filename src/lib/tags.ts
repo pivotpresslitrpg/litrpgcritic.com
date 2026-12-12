@@ -30,6 +30,7 @@ export function tagSlug(tag: string): string {
 }
 
 interface TaggedPost {
+  id: string;
   data: { tags?: string[]; date: string };
 }
 
@@ -55,9 +56,21 @@ export function buildTagIndex<T extends TaggedPost>(posts: T[]): TagEntry[] {
     .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
 }
 
+// Keep published ItemList positions on historical tie days. Astro collection
+// order varies after a cache reset. New ties always use ascending slug order.
+const descendingTies = new Set([
+  '2026-04-03', '2026-04-17', '2026-04-22', '2026-04-29',
+  '2026-06-24', '2026-07-08', '2026-07-29',
+]);
+
+export function newestFirst(a: TaggedPost, b: TaggedPost): number {
+  return b.data.date.localeCompare(a.data.date) ||
+    (descendingTies.has(a.data.date) ? -1 : 1) * a.id.localeCompare(b.id);
+}
+
 /** Posts carrying a given tag slug, newest first. */
 export function postsForTag<T extends TaggedPost>(posts: T[], slug: string): T[] {
   return posts
     .filter((p) => (p.data.tags ?? []).some((t) => tagSlug(t) === slug))
-    .sort((a, b) => b.data.date.localeCompare(a.data.date));
+    .sort(newestFirst);
 }
