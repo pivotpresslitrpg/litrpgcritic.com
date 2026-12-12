@@ -1,0 +1,44 @@
+{
+  "researched_at": "2026-12-12",
+  "source_artifacts": [
+    {
+      "label": "blog-redesign-1212/FACTS.md lines 4, 53, 58, 69-71, 86",
+      "sha256": "720a2d02718e4efba8b183cffdc639a4a9af1929a416f887422c5b50882bc9a7"
+    }
+  ],
+  "allowed_numbers": [
+    "2026",
+    "12",
+    "24",
+    "7",
+    "3",
+    "11",
+    "9",
+    "1",
+    "4",
+    "6",
+    "4.8",
+    "824"
+  ],
+  "required_phrases": [
+    "sample",
+    "December 12",
+    "Definitive Edition"
+  ],
+  "forbidden_phrases": [
+    "independent review",
+    "independent site",
+    "verified purchase"
+  ],
+  "required_links": [
+    "https://litrpgtools.com",
+    "https://litrpgtools.com/books/9e873759-3564-451a-8d4a-358f6e4fb020?utm_source=litrpgcritic&utm_medium=referral&utm_campaign=blog-funnel&utm_content=december-litrpg-releases",
+    "https://litrpgtools.com/books/2fdefdc2-0623-47f8-8b75-e78684fa1e24?utm_source=litrpgcritic&utm_medium=referral&utm_campaign=blog-funnel&utm_content=december-litrpg-releases",
+    "https://litrpgtools.com/books/87b9a087-e8d6-4ba0-b79c-8f9e7a40ffe7?utm_source=litrpgcritic&utm_medium=referral&utm_campaign=blog-funnel&utm_content=december-litrpg-releases",
+    "https://litrpgtools.com/books/e970604d-3dc6-4866-900b-f06c1a4e7d91?utm_source=litrpgcritic&utm_medium=referral&utm_campaign=blog-funnel&utm_content=december-litrpg-releases",
+    "https://litrpgtools.com/books/79947114-8f57-4842-84e6-515f967239de?utm_source=litrpgcritic&utm_medium=referral&utm_campaign=blog-funnel&utm_content=december-litrpg-releases",
+    "https://litrpgtools.com/books/9a9d30ea-fdb0-402d-9967-3c9c722cb0ca?utm_source=litrpgcritic&utm_medium=referral&utm_campaign=blog-funnel&utm_content=december-litrpg-releases",
+    "https://litrpgtools.com/books/08987b31-4aa2-4587-9f07-cc7615d0ca5b?utm_source=litrpgcritic&utm_medium=referral&utm_campaign=blog-funnel&utm_content=december-litrpg-releases",
+    "https://litrpgtools.com/tools/calendar?utm_source=litrpgcritic&utm_medium=referral&utm_campaign=blog-funnel&utm_content=december-litrpg-releases"
+  ]
+}

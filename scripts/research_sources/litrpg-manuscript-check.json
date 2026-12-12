@@ -1,0 +1,27 @@
+{
+  "researched_at": "2026-12-12",
+  "source_artifacts": [
+    {
+      "label": "blog-redesign-1212/FACTS.md lines 4, 8, 23-26, 52",
+      "sha256": "720a2d02718e4efba8b183cffdc639a4a9af1929a416f887422c5b50882bc9a7"
+    }
+  ],
+  "allowed_numbers": [
+    "9",
+    "2026"
+  ],
+  "required_phrases": [
+    "Wingman Lite",
+    "Director rules",
+    "doesn't write"
+  ],
+  "forbidden_phrases": [
+    "independent review",
+    "independent site",
+    "verified purchase"
+  ],
+  "required_links": [
+    "https://litrpgtools.com",
+    "https://www.litrpgtools.com/author/scriptorium?utm_source=litrpgcritic&utm_medium=referral&utm_campaign=blog-funnel&utm_content=litrpg-manuscript-check"
+  ]
+}
