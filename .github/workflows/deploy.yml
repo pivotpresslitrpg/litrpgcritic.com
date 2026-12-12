@@ -61,6 +61,13 @@ jobs:
           BLOG_FEED_API_KEY: ${{ secrets.BLOG_FEED_API_KEY }}
         run: npm run build
 
+      - name: Fail if the homepage rendered no books
+        # 2026-12-12: HLG shipped with zero books for weeks; Cloudflare blocked the build's feed calls while the curl probe passed.
+        run: |
+          n=$(grep -o '/books/' dist/index.html | wc -l)
+          echo "homepage book links: $n"
+          [ "$n" -gt 0 ] || { echo "No books on the homepage: the blog feed failed during the build. See [blog-feed] lines above."; exit 1; }
+
       - name: Deploy to Cloudflare Pages
         run: npx wrangler pages deploy dist --project-name=litrpgcritic --branch=main
         env:
