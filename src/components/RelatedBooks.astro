@@ -30,8 +30,8 @@ const title = heading ?? `Popular on ${PLATFORM_NAME}`;
 {books.length > 0 && (
   <section class="mt-12">
     <div class="flex items-baseline justify-between mb-4">
-      <h2 class="text-lg font-bold text-white">{title}</h2>
-      <span class="text-xs text-[#666]">Ranked &amp; reviewed on {PLATFORM_NAME}</span>
+      <h2 class="text-lg font-bold text-ink">{title}</h2>
+      <span class="text-xs text-muted">Ranked &amp; reviewed on {PLATFORM_NAME}</span>
     </div>
     <div class="grid grid-cols-3 sm:grid-cols-6 gap-3">
       {books.map((book) => (
@@ -43,12 +43,12 @@ const title = heading ?? `Popular on ${PLATFORM_NAME}`;
               width="80"
               height="120"
               loading="lazy"
-              class="w-full aspect-[2/3] object-cover rounded shadow group-hover:opacity-90 transition-opacity"
+              class="w-full aspect-[2/3] object-cover rounded shadow group-hover:bg-brand-dark transition-opacity"
             />
           ) : (
-            <div class="w-full aspect-[2/3] bg-[#1a1a1a] rounded flex items-center justify-center text-[#444] text-[10px] text-center px-1">No Cover</div>
+            <div class="w-full aspect-[2/3] bg-surface-2 rounded flex items-center justify-center text-muted text-[10px] text-center px-1">No Cover</div>
           )}
-          <p class="text-xs text-[#aaa] group-hover:text-[#e85d2f] mt-1.5 line-clamp-2 leading-tight transition-colors">{book.title}</p>
+          <p class="text-xs text-muted group-hover:text-brand mt-1.5 line-clamp-2 leading-tight transition-colors">{book.title}</p>
         </a>
       ))}
     </div>

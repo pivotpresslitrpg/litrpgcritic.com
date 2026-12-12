@@ -42,20 +42,20 @@ const orgSchema = organizationSchema({
   schema={[websiteSchema, orgSchema]}
 >
   <!-- Hero -->
-  <section class="border-b border-[#2e2e2e] py-12 px-4">
+  <section class="border-b border-border py-12 px-4">
     <div class="max-w-5xl mx-auto">
-      <p class="text-sm font-semibold text-[#e85d2f] uppercase tracking-wider mb-3">LitRPG &amp; Progression Fantasy</p>
-      <h1 class="text-4xl sm:text-5xl font-bold text-white leading-tight max-w-2xl">
+      <p class="text-sm font-semibold text-brand uppercase tracking-wider mb-3">LitRPG &amp; Progression Fantasy</p>
+      <h1 class="text-4xl sm:text-5xl font-bold text-ink leading-tight max-w-2xl">
         Find the best books in the genre.
       </h1>
-      <p class="mt-4 text-lg text-[#888] max-w-xl">
+      <p class="mt-4 text-lg text-muted max-w-xl">
         Ranked lists, honest reviews, and new release tracking for LitRPG, dungeon core, progression fantasy, and GameLit.
       </p>
       <div class="flex flex-wrap gap-3 mt-6">
-        <a href="/lists/" class="bg-[#e85d2f] hover:bg-[#c44a1f] text-white px-5 py-2.5 rounded font-medium transition-colors">
+        <a href="/lists/" class="action bg-brand hover:bg-brand-dark text-ink px-5 py-2.5 rounded font-medium transition-colors">
           Browse Lists
         </a>
-        <a href="/new-releases/" class="border border-[#2e2e2e] hover:border-[#e85d2f]/50 text-[#888] hover:text-white px-5 py-2.5 rounded font-medium transition-colors">
+        <a href="/new-releases/" class="border border-border hover:border-brand/50 text-muted hover:text-ink px-5 py-2.5 rounded font-medium transition-colors">
           New Releases
         </a>
       </div>
@@ -63,13 +63,13 @@ const orgSchema = organizationSchema({
   </section>
 
   <!-- Platform funnel CTA -->
-  <section class="border-b border-[#2e2e2e] bg-gradient-to-r from-[#e85d2f]/10 to-transparent px-4 py-6">
+  <section class="border-b border-border bg-gradient-to-r from-brand/10 to-transparent px-4 py-6">
     <div class="max-w-5xl mx-auto flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
       <div>
-        <h2 class="text-lg font-bold text-white">Track your reading on {PLATFORM_NAME}</h2>
-        <p class="text-sm text-[#888] mt-1">Thousands of ranked books, a new-release calendar, reviews, and reading-order tools — free.</p>
+        <h2 class="text-lg font-bold text-ink">Track your reading on {PLATFORM_NAME}</h2>
+        <p class="text-sm text-muted mt-1">Thousands of ranked books, a new-release calendar, reviews, and reading-order tools — free.</p>
       </div>
-      <a href={platformUrl('home-cta')} target="_blank" rel="noopener" class="shrink-0 bg-[#e85d2f] hover:bg-[#c44a1f] text-white px-5 py-2.5 rounded font-medium transition-colors whitespace-nowrap">
+      <a href={platformUrl('home-cta')} target="_blank" rel="noopener" class="shrink-0 action bg-brand hover:bg-brand-dark text-ink px-5 py-2.5 rounded font-medium transition-colors whitespace-nowrap">
         Explore {PLATFORM_NAME} →
       </a>
     </div>
@@ -84,8 +84,8 @@ const orgSchema = organizationSchema({
       {latestPosts.length > 0 && (
         <section>
           <div class="flex items-center justify-between mb-5">
-            <h2 class="text-xl font-bold text-white">Latest</h2>
-            <a href="/blog/" class="text-sm text-[#e85d2f] hover:underline">All posts →</a>
+            <h2 class="text-xl font-bold text-ink">Latest</h2>
+            <a href="/blog/" class="text-sm text-brand hover:underline">All posts →</a>
           </div>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {latestPosts.map(post => (
@@ -105,10 +105,10 @@ const orgSchema = organizationSchema({
       {recentBooks.length > 0 && (
         <section>
           <div class="flex items-center justify-between mb-5">
-            <h2 class="text-xl font-bold text-white">New Releases</h2>
-            <a href="/new-releases/" class="text-sm text-[#e85d2f] hover:underline">See all →</a>
+            <h2 class="text-xl font-bold text-ink">New Releases</h2>
+            <a href="/new-releases/" class="text-sm text-brand hover:underline">See all →</a>
           </div>
-          <div class="bg-[#1a1a1a] border border-[#2e2e2e] rounded-lg px-4 divide-y divide-[#2e2e2e]">
+          <div class="bg-surface-2 border border-border rounded-lg px-4 divide-y divide-border">
             {recentBooks.map((book, i) => (
               <BookCard book={book} showDescription={false} />
             ))}
@@ -121,12 +121,12 @@ const orgSchema = organizationSchema({
     <aside class="space-y-8">
 
       <!-- Top rated -->
-      <section class="bg-[#1a1a1a] border border-[#2e2e2e] rounded-lg p-5">
+      <section class="bg-surface-2 border border-border rounded-lg p-5">
         <div class="flex items-center justify-between mb-4">
-          <h2 class="font-bold text-white">Top Rated</h2>
-          <a href="/lists/best-litrpg-books/" class="text-xs text-[#e85d2f] hover:underline">Full list →</a>
+          <h2 class="font-bold text-ink">Top Rated</h2>
+          <a href="/lists/best-litrpg-books/" class="text-xs text-brand hover:underline">Full list →</a>
         </div>
-        <div class="divide-y divide-[#2e2e2e]">
+        <div class="divide-y divide-border">
           {topBooks.map((book, i) => (
             <BookCard book={book} rank={i + 1} />
           ))}
@@ -137,15 +137,15 @@ const orgSchema = organizationSchema({
       <FeaturedAuthors />
 
       <!-- Quick links -->
-      <section class="bg-[#1a1a1a] border border-[#2e2e2e] rounded-lg p-5">
-        <h2 class="font-bold text-white mb-3">Popular Lists</h2>
+      <section class="bg-surface-2 border border-border rounded-lg p-5">
+        <h2 class="font-bold text-ink mb-3">Popular Lists</h2>
         <ul class="space-y-2 text-sm">
-          <li><a href="/lists/best-litrpg-books/" class="text-[#888] hover:text-[#e85d2f] transition-colors">Best LitRPG Books of All Time</a></li>
-          <li><a href="/lists/best-dungeon-core/" class="text-[#888] hover:text-[#e85d2f] transition-colors">Best Dungeon Core Books</a></li>
-          <li><a href="/lists/best-progression-fantasy/" class="text-[#888] hover:text-[#e85d2f] transition-colors">Best Progression Fantasy Series</a></li>
-          <li><a href="/lists/best-completed-litrpg/" class="text-[#888] hover:text-[#e85d2f] transition-colors">Best Completed LitRPG Series</a></li>
-          <li><a href="/lists/best-litrpg-audiobooks/" class="text-[#888] hover:text-[#e85d2f] transition-colors">Best LitRPG Audiobooks</a></li>
-          <li><a href="/lists/best-gamelit/" class="text-[#888] hover:text-[#e85d2f] transition-colors">Best GameLit Books</a></li>
+          <li><a href="/lists/best-litrpg-books/" class="text-muted hover:text-brand transition-colors">Best LitRPG Books of All Time</a></li>
+          <li><a href="/lists/best-dungeon-core/" class="text-muted hover:text-brand transition-colors">Best Dungeon Core Books</a></li>
+          <li><a href="/lists/best-progression-fantasy/" class="text-muted hover:text-brand transition-colors">Best Progression Fantasy Series</a></li>
+          <li><a href="/lists/best-completed-litrpg/" class="text-muted hover:text-brand transition-colors">Best Completed LitRPG Series</a></li>
+          <li><a href="/lists/best-litrpg-audiobooks/" class="text-muted hover:text-brand transition-colors">Best LitRPG Audiobooks</a></li>
+          <li><a href="/lists/best-gamelit/" class="text-muted hover:text-brand transition-colors">Best GameLit Books</a></li>
         </ul>
       </section>
 

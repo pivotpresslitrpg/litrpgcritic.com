@@ -26,18 +26,18 @@ const breadcrumbSchema = {
 >
   <div class="max-w-5xl mx-auto px-4 py-10">
     <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'Topics' }]} />
-    <h1 class="mt-5 text-3xl font-bold text-white">All topics</h1>
-    <p class="mt-3 max-w-2xl text-[#999]">Every recurring subject on this site, from subgenres to individual authors. Each hub collects the reviews, explainers, and roundups filed under that topic.</p>
+    <h1 class="mt-5 text-3xl font-bold text-ink">All topics</h1>
+    <p class="mt-3 max-w-2xl text-muted">Every recurring subject on this site, from subgenres to individual authors. Each hub collects the reviews, explainers, and roundups filed under that topic.</p>
 
     <ul class="mt-8 flex flex-wrap gap-2">
       {tags.map((tag) => (
         <li>
           <a
             href={`/tags/${tag.slug}/`}
-            class="inline-flex items-baseline gap-2 rounded border border-[var(--color-border)] bg-[var(--color-surface-2)] px-3 py-1.5 text-sm text-[#ccc] transition-colors hover:border-[var(--color-brand)] hover:text-white"
+            class="inline-flex items-baseline gap-2 rounded border border-border bg-surface-2 px-3 py-1.5 text-sm text-muted transition-colors hover:border-brand hover:text-ink"
           >
             <span>{tag.name}</span>
-            <span class="text-xs text-[var(--color-text-muted)]">{tag.count}</span>
+            <span class="text-xs text-muted">{tag.count}</span>
           </a>
         </li>
       ))}

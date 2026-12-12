@@ -111,7 +111,7 @@ const faqSchema = post.data.faq?.length ? {
   publishedDate={post.data.date}
   schema={[articleSchema, breadcrumbSchema, ...(faqSchema ? [faqSchema] : [])]}
 >
-  <article class="max-w-3xl mx-auto px-4 py-10">
+  <article data-read={post.id.startsWith('what-is-') ? 'guide' : isBookReport || post.data.type?.includes('review') ? 'review' : 'post'} class="max-w-3xl mx-auto px-4 py-10">
     <Breadcrumbs items={[
       { name: 'Home', href: '/' },
       { name: 'Blog', href: '/blog/' },
@@ -119,15 +119,15 @@ const faqSchema = post.data.faq?.length ? {
     ]} />
     <div class="mt-5 mb-6">
       {post.data.type && (
-        <span class="text-xs font-semibold text-[#e85d2f] uppercase tracking-wider">{post.data.type.replace(/_/g, ' ')}</span>
+        <span class="text-xs font-semibold text-brand uppercase tracking-wider">{post.data.type.replace(/_/g, ' ')}</span>
       )}
-      <h1 class="text-3xl sm:text-4xl font-bold text-white mt-2 leading-tight">{post.data.title}</h1>
-      <p class="text-[#888] mt-2 text-sm">
+      <h1 class="text-3xl sm:text-4xl font-bold text-ink mt-2 leading-tight">{post.data.title}</h1>
+      <p class="text-muted mt-2 text-sm">
         {dateStr}{updatedStr && <span> &middot; Updated {updatedStr}</span>}
       </p>
     </div>
     <PublisherDisclosure matches={pivotAffiliations} />
-    <div class="prose">
+    <div class="prose" data-story>
       <Content />
     </div>
 
@@ -138,11 +138,11 @@ const faqSchema = post.data.faq?.length ? {
 
     {postTags.length > 0 && (
       <nav aria-label="Topics" class="mt-10 flex flex-wrap items-center gap-2">
-        <span class="text-xs uppercase tracking-wider text-[var(--color-text-muted)]">Topics</span>
+        <span class="text-xs uppercase tracking-wider text-muted">Topics</span>
         {postTags.map((tag) => (
           <a
             href={`/tags/${tag.slug}/`}
-            class="rounded border border-[var(--color-border)] bg-[var(--color-surface-2)] px-2.5 py-1 text-xs text-[#bbb] transition-colors hover:border-[var(--color-brand)] hover:text-white"
+            class="rounded border border-border bg-surface-2 px-2.5 py-1 text-xs text-muted transition-colors hover:border-brand hover:text-ink"
           >{tag.name}</a>
         ))}
       </nav>
@@ -154,10 +154,10 @@ const faqSchema = post.data.faq?.length ? {
     <!-- One closing CTA only: the contextual recruitment block on posts about the
          professional side of the genre, the general reader CTA everywhere else. -->
     {ctaMode === 'community' ? (
-      <div class="mt-12 p-6 bg-[#1a1a1a] border border-[#2e2e2e] rounded-lg text-center">
-        <p class="text-white font-semibold mb-2">Discover more LitRPG & progression fantasy</p>
-        <p class="text-[#888] text-sm mb-4">Browse thousands of ranked books, track new releases, and find your next read.</p>
-        <a href={platformUrl('post-cta')} target="_blank" rel="noopener" class="inline-block bg-[#e85d2f] hover:bg-[#c44a1f] text-white px-6 py-2.5 rounded font-medium transition-colors">
+      <div class="mt-12 p-6 bg-surface-2 border border-border rounded-lg text-center">
+        <p class="text-ink font-semibold mb-2">Discover more LitRPG & progression fantasy</p>
+        <p class="text-muted text-sm mb-4">Browse thousands of ranked books, track new releases, and find your next read.</p>
+        <a href={platformUrl('post-cta')} target="_blank" rel="noopener" class="inline-block action bg-brand hover:bg-brand-dark text-ink px-6 py-2.5 rounded font-medium transition-colors">
           Explore LitRPGTools.com &rarr;
         </a>
       </div>

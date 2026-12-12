@@ -20,10 +20,10 @@ const hasAuthorLinks = authorLinks.some((a) => a.url);
 const pivotAffiliated = hasPivotPressAffiliatedAuthor(book.authors);
 ---
 
-<article class="flex gap-4 py-5 border-b border-[#2e2e2e] last:border-0">
+<article class="book flex gap-4 py-5 border-b border-border last:border-0">
   <!-- Rank -->
   {rank && (
-    <div class="hidden sm:flex w-8 shrink-0 pt-1 text-2xl font-bold text-[#2e2e2e] leading-none">
+    <div class="flex w-7 shrink-0 pt-1 text-2xl font-bold text-brand leading-none">
       {rank}
     </div>
   )}
@@ -40,7 +40,7 @@ const pivotAffiliated = hasPivotPressAffiliatedAuthor(book.authors);
         class="w-[60px] h-[90px] object-cover rounded shadow-md"
       />
     ) : (
-      <div class="w-[60px] h-[90px] bg-[#1a1a1a] rounded flex items-center justify-center text-[#444] text-xs text-center px-1">
+      <div class="w-[60px] h-[90px] bg-surface-2 rounded flex items-center justify-center text-muted text-xs text-center px-1">
         No Cover
       </div>
     )}
@@ -48,18 +48,18 @@ const pivotAffiliated = hasPivotPressAffiliatedAuthor(book.authors);
 
   <!-- Info -->
   <div class="flex-1 min-w-0">
-    <h3 class="font-semibold text-white leading-snug">
-      <a href={bookUrl} target="_blank" rel="noopener" class="hover:text-[#e85d2f] transition-colors">
+    <h3 class="font-semibold text-ink leading-snug">
+      <a href={bookUrl} target="_blank" rel="noopener" class="hover:text-brand transition-colors">
         {book.title}
       </a>
     </h3>
-    <p class="text-sm text-[#888] mt-0.5">
+    <p class="text-sm text-muted mt-0.5">
       {hasAuthorLinks
         ? authorLinks.map((a, i) => (
             <Fragment>
               {i > 0 && (i === authorLinks.length - 1 ? ' & ' : ', ')}
               {a.url
-                ? <a href={a.url} target="_blank" rel="noopener" class="hover:text-[#e85d2f] transition-colors">{a.name}</a>
+                ? <a href={a.url} target="_blank" rel="noopener" class="hover:text-brand transition-colors">{a.name}</a>
                 : a.name}
             </Fragment>
           ))
@@ -67,31 +67,31 @@ const pivotAffiliated = hasPivotPressAffiliatedAuthor(book.authors);
     </p>
     {pivotAffiliated && (
       <p class="mt-1 text-[10px] font-semibold uppercase tracking-wide">
-        <a href={pivotPressUrl('book-card-affiliation')} target="_blank" rel="noopener" class="text-[var(--color-brand)] hover:underline">Pivot Press–affiliated author</a>
+        <a href={pivotPressUrl('book-card-affiliation')} target="_blank" rel="noopener" class="text-brand hover:underline">Pivot Press–affiliated author</a>
       </p>
     )}
     {book.series_name && (
-      <p class="text-xs text-[#666] mt-0.5">
+      <p class="text-xs text-muted mt-0.5">
         {book.series_name}{book.series_position ? ` #${book.series_position}` : ''}
       </p>
     )}
-    <div class="flex items-center gap-3 mt-1.5">
+    <div class="flex flex-wrap items-center gap-2 mt-1.5">
       {stars && (
-        <span class="text-[#e85d2f] text-sm" title={`${book.average_rating?.toFixed(1)} / 5`}>
+        <span class="text-gold text-sm" title={`${book.average_rating?.toFixed(1)} / 5`}>
           {stars}
         </span>
       )}
       {book.review_count > 0 && (
-        <span class="text-xs text-[#666]">{book.review_count.toLocaleString()} ratings</span>
+        <span class="text-xs text-muted">{book.review_count.toLocaleString()} ratings</span>
       )}
       {book.genres.slice(0, 2).map(g => (
-        <span class="text-xs bg-[#1a1a1a] border border-[#2e2e2e] text-[#888] px-2 py-0.5 rounded">
+        <span class="text-xs bg-surface-2 border border-border text-muted px-2 py-0.5 rounded">
           {g}
         </span>
       ))}
     </div>
     {showDescription && book.description && (
-      <p class="text-sm text-[#aaa] mt-2 line-clamp-3">{book.description}</p>
+      <p class="text-sm text-muted mt-2 line-clamp-3">{book.description}</p>
     )}
   </div>
 
@@ -101,7 +101,7 @@ const pivotAffiliated = hasPivotPressAffiliatedAuthor(book.authors);
     data-analytics-content="book-card"
     target="_blank"
     rel="noopener nofollow sponsored"
-    class="hidden sm:flex shrink-0 self-start mt-1 text-xs border border-[#2e2e2e] hover:border-[#e85d2f] text-[#aaa] hover:text-white px-3 py-1.5 rounded transition-colors whitespace-nowrap"
+    class="hidden sm:flex shrink-0 self-start mt-1 text-xs border border-border hover:border-brand text-muted hover:text-ink px-3 py-1.5 rounded transition-colors whitespace-nowrap"
   >
     Buy on Amazon ↗
   </a>

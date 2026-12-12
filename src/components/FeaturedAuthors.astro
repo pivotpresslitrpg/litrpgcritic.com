@@ -51,9 +51,9 @@ const featured = FEATURED_AUTHORS.filter((name) => hasBooks(name) || name in FEA
 ---
 
 {featured.length > 0 && (
-  <section class="bg-[#1a1a1a] border border-[#2e2e2e] rounded-lg p-5">
-    <h2 class="font-bold text-white mb-1">{heading}</h2>
-    <p class="text-xs text-[#666] mb-4">A rotating editorial selection. Publisher affiliations are labeled.</p>
+  <section class="bg-surface-2 border border-border rounded-lg p-5">
+    <h2 class="font-bold text-ink mb-1">{heading}</h2>
+    <p class="text-xs text-muted mb-4">A rotating editorial selection. Publisher affiliations are labeled.</p>
     <ul class="space-y-3">
       {featured.map((a) => (
         <li>
@@ -68,15 +68,15 @@ const featured = FEATURED_AUTHORS.filter((name) => hasBooks(name) || name in FEA
                 class="w-8 h-12 object-cover rounded shadow shrink-0"
               />
             ) : (
-              <div class="w-8 h-12 bg-[#0d0d0d] rounded flex items-center justify-center text-[#444] text-[8px] shrink-0">—</div>
+              <div class="w-8 h-12 bg-surface rounded flex items-center justify-center text-muted text-[8px] shrink-0">—</div>
             )}
-            <span class="text-sm text-[#ccc] group-hover:text-[#e85d2f] transition-colors">{a.name}</span>
+            <span class="text-sm text-muted group-hover:text-brand transition-colors">{a.name}</span>
             {a.affiliated && (
-              <span class="rounded border border-[var(--color-brand)]/40 px-1.5 py-0.5 text-[9px] font-semibold text-[var(--color-brand)]">
+              <span class="rounded border border-brand/40 px-1.5 py-0.5 text-[9px] font-semibold text-brand">
                 Pivot Press
               </span>
             )}
-            <span class="ml-auto text-xs text-[#666] group-hover:text-[#e85d2f] transition-colors">→</span>
+            <span class="ml-auto text-xs text-muted group-hover:text-brand transition-colors">→</span>
           </a>
         </li>
       ))}
