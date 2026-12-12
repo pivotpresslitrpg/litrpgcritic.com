@@ -5,6 +5,16 @@ import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
   site: 'https://litrpgcritic.com',
+  // Older articles include site paths relative to the post or wrapped in parentheses.
+  markdown: {
+    rehypePlugins: [() => function repairLinks(node) {
+      if (node.tagName === 'a') {
+        const match = node.properties.href?.match(/^(?:\(\/)?((?:blog|lists)\/[\w-]+)\/?\)?$/);
+        if (match) node.properties.href = '/' + match[1] + '/';
+      }
+      node.children?.forEach(repairLinks);
+    }]
+  },
   trailingSlash: 'always',
   vite: {
     plugins: [tailwindcss()]
