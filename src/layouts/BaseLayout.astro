@@ -2,7 +2,7 @@
 import ReaderTools from '../components/fx/ReaderTools.astro';
 import Sigil from '../components/fx/Sigil.astro';
 import '../styles/global.css';
-import { platformUrl } from '../lib/api';
+import { platformUrl, withUtm } from '../lib/api';
 import { pivotPressUrl } from '../lib/publisher';
 import { SISTER_SITES } from '../lib/network';
 
@@ -185,7 +185,7 @@ const schemas = schema ? (Array.isArray(schema) ? schema : [schema]) : [];
         <nav class="flex flex-col gap-1">
           <p class="text-ink font-semibold mb-1">Sister sites</p>
           {SISTER_SITES.map((s) => (
-            <a href={s.url} rel="noopener" class="hover:text-ink transition-colors">{s.name}</a>
+            <a href={withUtm(s.url, 'sister-footer')} rel="noopener" class="hover:text-ink transition-colors">{s.name}</a>
           ))}
         </nav>
       </div>

@@ -27,8 +27,9 @@ function restore() {
 }
 function render() {
   const level = 1 + Math.floor(reads.size / 3);
+  one('[popovertarget="trophies"]').setAttribute('aria-label', 'Reading achievements, level ' + level);
   one('[data-level]').textContent = 'LV ' + level;
-  one('[data-score]').textContent = 'Level ' + level + ' ? ' + reads.size * 10 + ' XP';
+  one('[data-score]').textContent = 'Level ' + level + ' · ' + reads.size * 10 + ' XP';
   document.querySelectorAll('[data-kind]').forEach(row => {
     const { kind, goal } = row.dataset;
     const count = [...reads.values()].filter(v => kind === 'all' || kind === v).length;
@@ -51,7 +52,7 @@ if (story) {
   let done = false;
   function progress() {
     const { height, bottom } = story.getBoundingClientRect();
-    const fraction = Math.max(0, Math.min(1, 1 - (bottom - innerHeight) / Math.max(1, height)));
+    const fraction = Math.max(0, Math.min(1, 1 - Math.max(0, bottom - innerHeight - 1) / Math.max(1, height)));
     meter.style.transform = 'scaleX(' + fraction + ')';
     meter.setAttribute('aria-valuenow', Math.floor(fraction * 100));
     if (done || fraction < 1 || !scrollY) return;
@@ -62,7 +63,7 @@ if (story) {
     try { localStorage.setItem(key, JSON.stringify([...reads])); } catch {}
     render();
     const toast = one('.reward');
-    toast.querySelector('span').textContent = 'Quest complete ? +10 XP';
+    toast.querySelector('span').textContent = 'Quest complete · +10 XP';
     toast.classList.add('show');
     setTimeout(() => toast.classList.remove('show'), 3500);
   }

@@ -17,8 +17,8 @@ const lists = [
   title="LitRPG Ranked Lists — Best Books by Sub-Genre"
   description="Definitive ranked lists for every LitRPG sub-genre — dungeon core, progression fantasy, GameLit, audiobooks, and more."
 >
-  <div class="max-w-4xl mx-auto px-4 py-10">
-    <p class="text-sm font-semibold text-brand uppercase tracking-wider mb-2">Ranked Lists</p>
+  <div class="max-w-6xl mx-auto px-4 py-10">
+    <p class="eyebrow mb-2">Ranked Lists</p>
     <h1 class="text-3xl font-bold text-ink mb-2">Best LitRPG Books by Sub-Genre</h1>
     <p class="text-muted mb-10">Every list is curated and ranked — not just sorted by Amazon sales rank.</p>
 
@@ -26,7 +26,7 @@ const lists = [
       {lists.map(list => (
         <a
           href={`/lists/${list.slug}/`}
-          class="group border border-border rounded-lg bg-surface-2 hover:border-brand/40 p-5 transition-colors"
+          class="list-tile group border border-border rounded-lg bg-surface-2 hover:border-brand/40 p-5 transition-colors"
         >
           <p class="text-xs text-muted mb-1">{list.count}+ books</p>
           <h2 class="font-bold text-ink group-hover:text-brand transition-colors leading-snug">{list.title}</h2>

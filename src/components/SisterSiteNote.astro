@@ -1,4 +1,5 @@
 ---
+import { withUtm } from '../lib/api';
 // Contextual cross-site pointer.
 //
 // Only renders when the post's own subject overlaps a sister site's mandate,
@@ -34,7 +35,7 @@ const match = RULES.find((rule) => rule.hints.some((h) => hay.includes(h))) ?? n
   <p class="mt-10 border-t border-border pt-5 text-sm text-muted">
     <span class="font-semibold text-muted">Adjacent coverage:</span>{' '}
     <a
-      href={match.url}
+      href={withUtm(match.url, 'sister-note')}
       class="text-brand underline underline-offset-4 hover:text-ink"
       rel="noopener"
     >{match.site}</a>{' '}

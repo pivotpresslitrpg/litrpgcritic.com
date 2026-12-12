@@ -1,0 +1,53 @@
+---
+const towers = [[406,187,22,103],[446,151,29,133],[476,114,33,153],[513,166,25,117],[549,141,20,155],[586,195,23,97],[385,221,18,79]];
+---
+<svg class="horizon" aria-hidden="true" viewBox="0 0 800 440" preserveAspectRatio="xMidYMax slice">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="var(--sky)" /><stop offset=".73" stop-color="var(--haze)" />
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="var(--sun)" stop-opacity=".67"/><stop offset="1" stop-color="var(--sun)" stop-opacity="0"/>
+    </radialGradient>
+    <path id="fir" d="M0 0l-6 19 3-2-7 14 6-3-10 17 5-2-9 16 16-4v10h4V55l16 4-10-16 6 2L4 28l6 3-7-14 3 2Z"/>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h800v440H0z"/>
+  <circle cx="496" cy="178" r="219" fill="url(#halo)"/>
+  <g fill="var(--sun)">
+    <circle cx="496" cy="178" r="96"/>
+    <g fill="none" stroke="var(--sun)" opacity=".75">
+      <circle cx="496" cy="178" r="106"/>
+      <circle cx="496" cy="178" r="142" stroke-dasharray="1 6"/>
+      <path d="M496 21v30m-6-15h12M323 178h62M606 178h66"/>
+    </g>
+    {Array.from({length:39},(_,i)=><circle cx={(i*137)%800} cy={11+(i*43)%171} r={i%4===0?1.6:.8}/>)}
+    <path d="m317 71 2 9 8 2-8 2-2 9-2-9-8-2 8-2zm337 43 2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/>
+  </g>
+  <path fill="var(--haze)" d="M118 179l128-9 22-8 75 4 24 8 88 5zm435-37 70-6 51-12 66 5 35 13z"/>
+  <path fill="var(--ridge)" d="M0 246l132-57 52 41 85-92 28 52 15-9 50 65 91-42 105 39 70-50 14 11 72-85 86 81v240H0Z"/>
+  <path fill="var(--haze)" d="M184 230l85-92-17 44-8-5-15 29 2-15zm458-26 72-85-16 39-8-3-34 54 8-29z"/>
+  <path fill="var(--hill)" d="M0 268l97-62 162 69 69-55 19 24 43 12 96-30 80 43 127-57 15 9 92-63v282H0z"/>
+  <path fill="var(--haze)" d="M0 309q200-50 485 4l-55 127H0z"/>
+  <g fill="var(--keep)">
+    {towers.map(([x,y,w,h])=>(
+      <g transform={`translate(${x} ${y})`}>
+        <rect width={w} height={h}/>
+        <path d={`M-4 2L${w/2} -48 ${w+4} 2Z`}/>
+        <path d={`M${w/2} -46v-15l23 5-23 5`} stroke="var(--keep)" fill="var(--pennant)"/>
+        <path d={`M0 2h6v${h}H0z`} fill="var(--hill)"/>
+        {[13,32,51].map(dy=><rect x={w/2} y={dy} width="3" height="8" fill="var(--sun)"/>)}
+      </g>
+    ))}
+    <path d="M394 253l80-42 67 16 26-8 28 35v51H394z"/>
+    <path d="M360 440l10-29-16-23 24-27-8-13 37-23-22-8 9-20 40-27 93-3 62 22 46 4 83-42 82 5v184z"/>
+    <path d="M467 278v-23q10-23 20 0v23z" fill="var(--sun)"/>
+    <path fill="var(--haze)" d="M470 278q-61 16-16 28t-42 40l-11 15q111-44 66-58t17-25z"/>
+    <path d="M285 193q12 1 16 7 4-11 16-12-10 4-15 17zm44-14 11 4 12-9-11 13z"/>
+    {Array.from({length:38},(_,i)=><use href="#fir" transform={`translate(${610+i*6} ${309-i*2-(i*37)%59}) scale(1.5)`}/>)}
+  </g>
+  <g fill="var(--near)">
+    <path d="M0 297q175-8 310 70l108 49 118-57 70-10 194-82v173H0Z"/>
+    {Array.from({length:64},(_,i)=><use href="#fir" transform={`translate(${i*13} ${345-Math.abs(i-31)*3-(i*43)%52}) scale(${1.4+i%3/4})`}/>)}
+    <use href="#fir" transform="translate(765 113) scale(4.5)"/>
+  </g>
+</svg>
