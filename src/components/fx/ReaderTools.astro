@@ -1,0 +1,31 @@
+---
+import Sigil from './Sigil.astro';
+const badges = [
+  ['review', 1, 'First Review Read'],
+  ['guide', 3, 'Genre Scholar'],
+  ['all', 10, 'Completionist'],
+] as const;
+---
+<div class="reader-tools">
+  <button data-theme-toggle aria-label="Toggle light and dark theme"><Sigil name="theme" /></button>
+  <button popovertarget="trophies" aria-label="LV 1 · Reading achievements">
+    <Sigil name="medal" /><span data-level>LV 1</span>
+  </button>
+  <aside id="trophies" popover="auto" aria-label="Achievements" class="status">
+    <strong>Reading achievements</strong>
+    <p class="my-3 text-sm" data-score aria-live="polite"></p>
+    {badges.map(([kind, goal, title]) => (
+      <div data-kind={kind} data-goal={goal}>
+        <Sigil name="medal" />{title}<span></span>
+      </div>
+    ))}
+    <p class="my-3 text-sm">Finish a review, three genre guides or ten distinct posts. Saved only in this browser.</p>
+    <button data-clear>Clear reading progress</button>
+  </aside>
+  <div class="xp" role="progressbar" aria-label="Article progress" hidden>
+    <svg width="100%" height="4"><rect width="100%" height="4" fill="currentColor"/></svg>
+  </div>
+  <div class="reward" role="status"><Sigil name="spark" /><span></span></div>
+  <template id="glint"><Sigil name="spark" /></template>
+</div>
+<script src="./reader.js"></script>

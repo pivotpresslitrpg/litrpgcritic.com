@@ -58,8 +58,8 @@ const breadcrumbSchema = {
       { name: 'Topics', href: '/tags/' },
       { name: tag.name },
     ]} />
-    <h1 class="mt-5 text-3xl font-bold text-white">{tag.name}</h1>
-    <p class="mt-2 text-sm text-[var(--color-text-muted)]">
+    <h1 class="mt-5 text-3xl font-bold text-ink">{tag.name}</h1>
+    <p class="mt-2 text-sm text-muted">
       {posts.length} {posts.length === 1 ? 'article' : 'articles'}, newest first.
     </p>
 
@@ -75,8 +75,8 @@ const breadcrumbSchema = {
       ))}
     </div>
 
-    <p class="mt-10 border-t border-[var(--color-border)] pt-5 text-sm">
-      <a href="/tags/" class="text-[var(--color-brand)] underline underline-offset-4 hover:text-white">Browse all topics</a>
+    <p class="mt-10 border-t border-border pt-5 text-sm">
+      <a href="/tags/" class="text-brand underline underline-offset-4 hover:text-ink">Browse all topics</a>
     </p>
   </div>
 </BaseLayout>

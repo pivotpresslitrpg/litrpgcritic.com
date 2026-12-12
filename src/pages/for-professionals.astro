@@ -91,10 +91,10 @@ const breadcrumbSchema = {
   <div class="max-w-3xl mx-auto px-4 py-10">
     <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'For professionals' }]} />
 
-    <p class="mt-5 text-sm font-semibold uppercase tracking-[0.14em] text-[var(--color-brand)]">
+    <p class="mt-5 text-sm font-semibold uppercase tracking-[0.14em] text-brand">
       Working in the genre
     </p>
-    <h1 class="mt-2 text-3xl sm:text-4xl font-bold leading-tight text-white">
+    <h1 class="mt-2 text-3xl sm:text-4xl font-bold leading-tight text-ink">
       LitRPG industry professionals: who they are, what they charge, how to reach them
     </h1>
 
@@ -135,21 +135,21 @@ const breadcrumbSchema = {
       <table class="w-full min-w-[560px] border-collapse text-sm">
         <thead>
           <tr>
-            <th class="border-b border-[var(--color-border)] pb-2 pr-4 text-left text-xs font-semibold uppercase tracking-wider text-[var(--color-text-muted)]">Role</th>
-            <th class="border-b border-[var(--color-border)] pb-2 pr-4 text-left text-xs font-semibold uppercase tracking-wider text-[var(--color-text-muted)]">The work</th>
-            <th class="border-b border-[var(--color-border)] pb-2 text-left text-xs font-semibold uppercase tracking-wider text-[var(--color-text-muted)]">Entry requirement</th>
+            <th class="border-b border-border pb-2 pr-4 text-left text-xs font-semibold uppercase tracking-wider text-muted">Role</th>
+            <th class="border-b border-border pb-2 pr-4 text-left text-xs font-semibold uppercase tracking-wider text-muted">The work</th>
+            <th class="border-b border-border pb-2 text-left text-xs font-semibold uppercase tracking-wider text-muted">Entry requirement</th>
           </tr>
         </thead>
         <tbody>
           {ROLES.map((role) => (
             <tr class="align-top">
-              <td class="border-b border-[var(--color-border)] py-3 pr-4 font-semibold text-white">
-                <a href={professionalUrl('apply', role.applyContent)} target="_blank" rel="noopener" class="text-[var(--color-brand)] underline underline-offset-4 hover:text-white">
+              <td class="border-b border-border py-3 pr-4 font-semibold text-ink">
+                <a href={professionalUrl('apply', role.applyContent)} target="_blank" rel="noopener" class="text-brand underline underline-offset-4 hover:text-ink">
                   {role.name}
                 </a>
               </td>
-              <td class="border-b border-[var(--color-border)] py-3 pr-4 leading-relaxed text-[#bbb]">{role.work}</td>
-              <td class="border-b border-[var(--color-border)] py-3 leading-relaxed text-[#999]">
+              <td class="border-b border-border py-3 pr-4 leading-relaxed text-muted">{role.work}</td>
+              <td class="border-b border-border py-3 leading-relaxed text-muted">
                 {role.requirement ?? 'Portfolio and track record.'}
               </td>
             </tr>
@@ -190,9 +190,9 @@ const breadcrumbSchema = {
 
     <FaqBlock items={faq} heading="Questions people actually ask" />
 
-    <p class="mt-10 border-t border-[var(--color-border)] pt-5 text-sm text-[var(--color-text-muted)]">
+    <p class="mt-10 border-t border-border pt-5 text-sm text-muted">
       Writing harem fantasy or men's romance instead? The same program runs on Harem-Lit.com, and
-      <a href="https://haremlitguide.com/for-professionals/" rel="noopener" class="text-[var(--color-brand)] underline underline-offset-4 hover:text-white"> HaremLit Guide</a>
+      <a href="https://haremlitguide.com/for-professionals/" rel="noopener" class="text-brand underline underline-offset-4 hover:text-ink"> HaremLit Guide</a>
       covers it for that side of the shelf.
     </p>
   </div>

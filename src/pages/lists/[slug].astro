@@ -52,51 +52,51 @@ const faqSchema = config.faq?.length ? {
   {faqSchema && <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} slot="head-extra" />}
 
   <div class="max-w-3xl mx-auto px-4 py-10">
-    <a href="/lists/" class="text-sm text-[#555] hover:text-[#e85d2f] transition-colors">← All Lists</a>
+    <a href="/lists/" class="text-sm text-muted hover:text-brand transition-colors">← All Lists</a>
 
-    <p class="text-sm font-semibold text-[#e85d2f] uppercase tracking-wider mt-4 mb-2">Ranked List</p>
-    <h1 class="text-3xl sm:text-4xl font-bold text-white leading-tight mb-4">{config.title}</h1>
+    <p class="eyebrow mt-4 mb-2">Ranked List</p>
+    <h1 class="text-3xl sm:text-4xl font-bold text-ink leading-tight mb-4">{config.title}</h1>
 
     <!-- Editorial intro -->
-    <div class="text-[#999] leading-relaxed mb-6 space-y-4">
+    <div class="font-serif text-lg leading-relaxed mb-6 space-y-4">
       {config.intro.split('\n\n').map(para => (
         <p>{para.trim()}</p>
       ))}
     </div>
 
-    <p class="text-xs text-[#555] mb-8">
+    <p class="status text-sm mb-8">
       {books.length} books · Ranked by community rating ·
-      Data from <a href={platformUrl('list-attribution')} target="_blank" rel="noopener" class="hover:text-[#e85d2f]">LitRPGTools.com</a>
+      Data from <a href={platformUrl('list-attribution')} target="_blank" rel="noopener" class="hover:text-brand">LitRPGTools.com</a>
     </p>
 
     <!-- Book list -->
-    <div class="bg-[#1a1a1a] border border-[#2e2e2e] rounded-lg px-4">
+    <div class="bg-surface-2 border border-border rounded-lg px-4">
       {books.length > 0 ? (
         books.map((book, i) => (
           <BookCard book={book} rank={i + 1} showDescription={true} />
         ))
       ) : (
-        <p class="py-8 text-center text-[#666]">No books found for this list.</p>
+        <p class="py-8 text-center text-muted">Rankings are unavailable right now. <a class="text-brand underline" href={platformUrl('list-fallback')}>Browse books on LitRPGTools</a></p>
       )}
     </div>
 
     <!-- Post-list platform CTA — readers who scroll a full ranking are the warmest funnel traffic -->
-    <div class="mt-8 p-5 bg-gradient-to-r from-[#e85d2f]/10 to-transparent border border-[#2e2e2e] rounded-lg flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-      <p class="text-sm text-[#ccc]">Track every book on this list — ratings, reviews, reading order, and new releases.</p>
-      <a href={platformUrl('list-cta')} target="_blank" rel="noopener" class="shrink-0 bg-[#e85d2f] hover:bg-[#c44a1f] text-white px-5 py-2 rounded font-medium text-sm transition-colors whitespace-nowrap">
+    <div class="mt-8 p-5 bg-gradient-to-r from-brand/10 to-transparent border border-border rounded-lg flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+      <p class="text-sm text-muted">Track every book on this list — ratings, reviews, reading order, and new releases.</p>
+      <a href={platformUrl('list-cta')} target="_blank" rel="noopener" class="shrink-0 action bg-brand hover:bg-brand-dark text-ink px-5 py-2 rounded font-medium text-sm transition-colors whitespace-nowrap">
         Explore on LitRPGTools &rarr;
       </a>
     </div>
 
     <!-- FAQ section -->
     {config.faq && config.faq.length > 0 && (
-      <section class="mt-14">
-        <h2 class="text-xl font-bold text-white mb-6">Frequently Asked Questions</h2>
+      <section class="status mt-14">
+        <h2 class="text-xl font-bold text-ink mb-6">Frequently Asked Questions</h2>
         <div class="space-y-6">
           {config.faq.map(({ q, a }) => (
-            <div class="border-b border-[#2e2e2e] pb-6 last:border-0">
-              <h3 class="font-semibold text-white mb-2">{q}</h3>
-              <p class="text-[#999] leading-relaxed text-sm">{a}</p>
+            <div class="border-b border-border pb-6 last:border-0">
+              <h3 class="font-semibold text-ink mb-2">{q}</h3>
+              <p class="text-muted leading-relaxed text-sm">{a}</p>
             </div>
           ))}
         </div>
@@ -104,15 +104,15 @@ const faqSchema = config.faq?.length ? {
     )}
 
     <!-- Related lists -->
-    <section class="mt-12 bg-[#1a1a1a] border border-[#2e2e2e] rounded-lg p-5">
-      <h2 class="font-bold text-white mb-3 text-sm uppercase tracking-wider">More Lists</h2>
+    <section class="mt-12 bg-surface-2 border border-border rounded-lg p-5">
+      <h2 class="font-bold text-ink mb-3 text-sm uppercase tracking-wider">More Lists</h2>
       <ul class="space-y-2 text-sm">
         {Object.entries(listConfig)
           .filter(([s]) => s !== slug)
           .slice(0, 5)
           .map(([s, c]) => (
             <li>
-              <a href={`/lists/${s}/`} class="text-[#888] hover:text-[#e85d2f] transition-colors">{c.title}</a>
+              <a href={`/lists/${s}/`} class="text-muted hover:text-brand transition-colors">{c.title}</a>
             </li>
           ))}
       </ul>

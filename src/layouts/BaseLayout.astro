@@ -1,6 +1,8 @@
 ---
+import ReaderTools from '../components/fx/ReaderTools.astro';
+import Sigil from '../components/fx/Sigil.astro';
 import '../styles/global.css';
-import { platformUrl } from '../lib/api';
+import { platformUrl, withUtm } from '../lib/api';
 import { pivotPressUrl } from '../lib/publisher';
 import { SISTER_SITES } from '../lib/network';
 
@@ -68,10 +70,18 @@ const schemas = schema ? (Array.isArray(schema) ? schema : [schema]) : [];
   <link rel="sitemap" href="/sitemap-index.xml" />
   <link rel="alternate" type="application/rss+xml" title="LitRPG Critic" href="/rss.xml" />
 
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script is:inline>
+    try {
+      const theme = localStorage.getItem('lc:theme');
+      if (theme === 'light' || theme === 'dark') document.documentElement.style.colorScheme = theme;
+    } catch {}
+  </script>
+  <noscript><style>
+    #mobile-menu-btn,.reader-tools {display:none!important}
+    header > div {flex-wrap:wrap;height:auto!important}
+    header nav {display:flex!important;flex-wrap:wrap;gap:.6rem!important;padding:.6rem}
+    header {position:static!important}
+  </style></noscript>
 
   <!-- Plausible Analytics -->
   <script async src="https://plausible.io/js/pa-JqwU4slIe-Luwi-mjmm2I.js"></script>
@@ -86,25 +96,26 @@ const schemas = schema ? (Array.isArray(schema) ? schema : [schema]) : [];
 </head>
 <body class="min-h-screen flex flex-col">
   <!-- Nav -->
-  <header data-pagefind-ignore class="border-b border-[var(--color-border)] sticky top-0 z-50 bg-[var(--color-surface)]/95 backdrop-blur-sm">
-    <div class="max-w-5xl mx-auto px-4 h-14 flex items-center justify-between">
+  <header data-pagefind-ignore class="border-b border-border sticky top-0 z-50 bg-surface/95 backdrop-blur-sm">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
       <a href="/" class="flex items-center gap-2 font-bold text-lg tracking-tight">
-        <span class="text-[var(--color-brand)]">LitRPG</span><span class="text-white">Critic</span>
+        <Sigil name="book" /><span class="text-brand">LitRPG</span><span class="text-ink">Critic</span>
       </a>
-      <nav class="hidden sm:flex items-center gap-6 text-sm text-[var(--color-text-muted)]">
-        <a href="/lists/" class="hover:text-white transition-colors">Lists</a>
-        <a href="/new-releases/" class="hover:text-white transition-colors">New Releases</a>
-        <a href="/blog/" class="hover:text-white transition-colors">Blog</a>
-        <a href="/for-professionals/" class="hover:text-white transition-colors">Professionals</a>
-        <a href="/about/" class="hover:text-white transition-colors">About</a>
-        <a href="/search/" aria-label="Search" class="hover:text-white transition-colors">
+      <nav class="hidden lg:flex items-center gap-5 text-sm text-muted">
+        <a href="/lists/" class="hover:text-ink transition-colors">Lists</a>
+        <a href="/new-releases/" class="hover:text-ink transition-colors">New Releases</a>
+        <a href="/blog/" class="hover:text-ink transition-colors">Blog</a>
+        <a href="/for-professionals/" class="hover:text-ink transition-colors">Professionals</a>
+        <a href="/about/" class="hover:text-ink transition-colors">About</a>
+        <a href="/search/" aria-label="Search" class="hover:text-ink transition-colors">
           <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
             <circle cx="11" cy="11" r="7" /><path d="M20 20l-3.5-3.5" stroke-linecap="round" />
           </svg>
         </a>
-        <a href={platformUrl('nav')} target="_blank" rel="noopener" class="ml-2 px-3 py-1.5 text-xs font-semibold rounded bg-[var(--color-brand)] text-white hover:opacity-90 transition-opacity">Explore LitRPGTools &rarr;</a>
+        <a href={platformUrl('nav')} target="_blank" rel="noopener" class="ml-2 px-3 py-1.5 text-xs font-semibold rounded action bg-brand text-ink hover:bg-brand-dark transition-opacity">Explore LitRPGTools &rarr;</a>
       </nav>
-      <button id="mobile-menu-btn" class="sm:hidden text-[var(--color-text-muted)]" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+      <ReaderTools />
+      <button id="mobile-menu-btn" class="lg:hidden text-muted" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
         <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
           <path d="M3 12h18M3 6h18M3 18h18" stroke-linecap="round"/>
         </svg>
@@ -114,23 +125,23 @@ const schemas = schema ? (Array.isArray(schema) ? schema : [schema]) : [];
 
   <!-- Mobile Menu -->
   <div id="mobile-menu" data-pagefind-ignore class="fixed inset-0 z-[60] hidden">
-    <div id="mobile-backdrop" class="absolute inset-0 bg-black/60"></div>
-    <div id="mobile-panel" class="absolute right-0 top-0 h-full w-64 bg-[var(--color-surface)] border-l border-[var(--color-border)] p-6 flex flex-col">
-      <button id="mobile-close" class="self-end text-[var(--color-text-muted)] hover:text-white mb-6" aria-label="Close menu">
+    <div id="mobile-backdrop" class="absolute inset-0 bg-shade/60"></div>
+    <div id="mobile-panel" class="absolute right-0 top-0 h-full w-64 bg-surface border-l border-border p-6 flex flex-col">
+      <button id="mobile-close" class="self-end text-muted hover:text-ink mb-6" aria-label="Close menu">
         <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
           <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round"/>
         </svg>
       </button>
-      <nav class="flex flex-col gap-4 text-sm text-[var(--color-text-muted)]">
-        <a href="/lists/" class="hover:text-white transition-colors">Lists</a>
-        <a href="/new-releases/" class="hover:text-white transition-colors">New Releases</a>
-        <a href="/blog/" class="hover:text-white transition-colors">Blog</a>
-        <a href="/search/" class="hover:text-white transition-colors">Search</a>
-        <a href="/for-professionals/" class="hover:text-white transition-colors">Professionals</a>
-        <a href="/about/" class="hover:text-white transition-colors">About</a>
+      <nav class="flex flex-col gap-4 text-sm text-muted">
+        <a href="/lists/" class="hover:text-ink transition-colors">Lists</a>
+        <a href="/new-releases/" class="hover:text-ink transition-colors">New Releases</a>
+        <a href="/blog/" class="hover:text-ink transition-colors">Blog</a>
+        <a href="/search/" class="hover:text-ink transition-colors">Search</a>
+        <a href="/for-professionals/" class="hover:text-ink transition-colors">Professionals</a>
+        <a href="/about/" class="hover:text-ink transition-colors">About</a>
       </nav>
-      <div class="mt-auto pt-6 border-t border-[var(--color-border)]">
-        <a href={platformUrl('nav-mobile')} target="_blank" rel="noopener" class="block text-center px-4 py-2 text-sm font-semibold rounded bg-[var(--color-brand)] text-white hover:opacity-90 transition-opacity">Explore LitRPGTools &rarr;</a>
+      <div class="mt-auto pt-6 border-t border-border">
+        <a href={platformUrl('nav-mobile')} target="_blank" rel="noopener" class="block text-center px-4 py-2 text-sm font-semibold rounded action bg-brand text-ink hover:bg-brand-dark transition-opacity">Explore LitRPGTools &rarr;</a>
       </div>
     </div>
   </div>
@@ -141,48 +152,48 @@ const schemas = schema ? (Array.isArray(schema) ? schema : [schema]) : [];
   </main>
 
   <!-- Footer -->
-  <footer data-pagefind-ignore class="border-t border-[var(--color-border)] mt-16 py-10 text-[var(--color-text-muted)] text-sm">
+  <footer data-pagefind-ignore class="border-t border-border mt-16 py-10 text-muted text-sm">
     <div class="max-w-5xl mx-auto px-4 flex flex-col sm:flex-row justify-between gap-6">
       <div>
-        <p class="font-semibold text-white mb-1">
-          <span class="text-[var(--color-brand)]">LitRPG</span>Critic
+        <p class="font-semibold text-ink mb-1">
+          <Sigil name="book" /><span class="text-brand">LitRPG</span>Critic
         </p>
         <p class="max-w-xs">Editorial rankings and reviews for LitRPG &amp; progression fantasy readers.</p>
       </div>
       <div class="flex flex-wrap gap-x-10 gap-y-6">
         <nav class="flex flex-col gap-1">
-          <p class="text-white font-semibold mb-1">Site</p>
-          <a href="/lists/" class="hover:text-white transition-colors">Lists</a>
-          <a href="/new-releases/" class="hover:text-white transition-colors">New Releases</a>
-          <a href="/blog/" class="hover:text-white transition-colors">Blog</a>
-          <a href="/tags/" class="hover:text-white transition-colors">Topics</a>
-          <a href="/search/" class="hover:text-white transition-colors">Search</a>
+          <p class="text-ink font-semibold mb-1">Site</p>
+          <a href="/lists/" class="hover:text-ink transition-colors">Lists</a>
+          <a href="/new-releases/" class="hover:text-ink transition-colors">New Releases</a>
+          <a href="/blog/" class="hover:text-ink transition-colors">Blog</a>
+          <a href="/tags/" class="hover:text-ink transition-colors">Topics</a>
+          <a href="/search/" class="hover:text-ink transition-colors">Search</a>
         </nav>
         <nav class="flex flex-col gap-1">
-          <p class="text-white font-semibold mb-1">Info</p>
-          <a href="/about/" class="hover:text-white transition-colors">About</a>
-          <a href="/editorial/" class="hover:text-white transition-colors">Editorial standards</a>
-          <a href="/contact/" class="hover:text-white transition-colors">Contact</a>
-          <a href="/privacy/" class="hover:text-white transition-colors">Privacy</a>
-          <a href="/rss.xml" class="hover:text-white transition-colors">RSS</a>
+          <p class="text-ink font-semibold mb-1">Info</p>
+          <a href="/about/" class="hover:text-ink transition-colors">About</a>
+          <a href="/editorial/" class="hover:text-ink transition-colors">Editorial standards</a>
+          <a href="/contact/" class="hover:text-ink transition-colors">Contact</a>
+          <a href="/privacy/" class="hover:text-ink transition-colors">Privacy</a>
+          <a href="/rss.xml" class="hover:text-ink transition-colors">RSS</a>
         </nav>
         <nav class="flex flex-col gap-1">
-          <p class="text-white font-semibold mb-1">Platform</p>
-          <a href={platformUrl('footer')} target="_blank" rel="noopener" class="hover:text-white transition-colors">LitRPGTools.com</a>
-          <a href="/for-professionals/" class="hover:text-white transition-colors">For professionals</a>
+          <p class="text-ink font-semibold mb-1">Platform</p>
+          <a href={platformUrl('footer')} target="_blank" rel="noopener" class="hover:text-ink transition-colors">LitRPGTools.com</a>
+          <a href="/for-professionals/" class="hover:text-ink transition-colors">For professionals</a>
         </nav>
         <nav class="flex flex-col gap-1">
-          <p class="text-white font-semibold mb-1">Sister sites</p>
+          <p class="text-ink font-semibold mb-1">Sister sites</p>
           {SISTER_SITES.map((s) => (
-            <a href={s.url} rel="noopener" class="hover:text-white transition-colors">{s.name}</a>
+            <a href={withUtm(s.url, 'sister-footer')} rel="noopener" class="hover:text-ink transition-colors">{s.name}</a>
           ))}
         </nav>
       </div>
     </div>
-    <div class="max-w-5xl mx-auto px-4 mt-6 pt-6 border-t border-[var(--color-border)] flex flex-col sm:flex-row gap-3 justify-between">
+    <div class="max-w-5xl mx-auto px-4 mt-6 pt-6 border-t border-border flex flex-col sm:flex-row gap-3 justify-between">
       <p>
-        Owned and operated by <a href={pivotPressUrl('footer-ownership')} class="hover:text-white underline" target="_blank" rel="noopener">Pivot Press Publishing</a>.
-        Book data sourced from <a href={platformUrl('footer-attribution')} class="hover:text-white underline" target="_blank" rel="noopener">LitRPGTools.com</a>.
+        Owned and operated by <a href={pivotPressUrl('footer-ownership')} class="hover:text-ink underline" target="_blank" rel="noopener">Pivot Press Publishing</a>.
+        Book data sourced from <a href={platformUrl('footer-attribution')} class="hover:text-ink underline" target="_blank" rel="noopener">LitRPGTools.com</a>.
         Amazon links may be affiliate links.
       </p>
       <p>&copy; {new Date().getFullYear()} LitRPG Critic</p>
