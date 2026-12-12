@@ -134,8 +134,8 @@ main h1 { font: bold clamp(2.3rem,4.2vw,3.45rem)/1.05 var(--font-serif); letter-
 .hero h1 { font-size:clamp(2.4rem,12.4vw,5.8rem); line-height:.96; margin:1.25rem 0; }
 .hero em { color:var(--color-brand); }
 .deck { max-width:min(45%,27rem); font-size:1.15rem; line-height:1.55; margin-bottom:1.7rem; }
-.hero a:is(.action,[data-pick]) { display:inline-flex; align-items:center; gap:.55rem; padding:.8rem 1.2rem; font-weight:700; }
-[data-pick],.lost a.border { border:1px solid var(--color-border); border-radius:.45rem; background:var(--color-surface-2); }
+.hero a:is(.action,[data-pick],.secondary) { display:inline-flex; align-items:center; gap:.55rem; padding:.8rem 1.2rem; font-weight:700; }
+[data-pick],.hero a.secondary,.lost a.border { border:1px solid var(--color-border); border-radius:.45rem; background:var(--color-surface-2); }
 [data-pick] svg { color:var(--color-brand); transition:transform .35s; }
 [data-pick]:is(:hover,:focus-visible) svg { transform:rotate(120deg); }
 .lost h1 { font-size:clamp(2.8rem,5vw,4rem); }
@@ -148,7 +148,7 @@ main h1 { font: bold clamp(2.3rem,4.2vw,3.45rem)/1.05 var(--font-serif); letter-
   .horizon { width:100%; height:55vw; }
   .hero::before { background:linear-gradient(0deg,transparent 29vw,var(--color-surface) 55vw); }
   .deck { max-width:30rem; font-size:1.04rem; }
-  .hero a:is(.action,[data-pick]) { padding:.75rem .9rem; font-size:.94rem; }
+  .hero a:is(.action,[data-pick],.secondary) { padding:.75rem .9rem; font-size:.94rem; }
   .lost > div { padding-right:1rem; }
 }
 

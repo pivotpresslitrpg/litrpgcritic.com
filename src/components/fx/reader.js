@@ -27,7 +27,7 @@ function restore() {
 }
 function render() {
   const level = 1 + Math.floor(reads.size / 3);
-  one('[popovertarget="trophies"]').setAttribute('aria-label', 'Reading achievements, level ' + level);
+  one('[popovertarget="trophies"]').setAttribute('aria-label', 'LV ' + level + ' · Reading achievements');
   one('[data-level]').textContent = 'LV ' + level;
   one('[data-score]').textContent = 'Level ' + level + ' · ' + reads.size * 10 + ' XP';
   document.querySelectorAll('[data-kind]').forEach(row => {
