@@ -174,7 +174,8 @@
       "post_type": "platform_feature",
       "draft": "scheduled_posts/litrpg-manuscript-check.md",
       "manifest": "research_sources/litrpg-manuscript-check.json",
-      "status": "scheduled"
+      "status": "published",
+      "published_at": "2026-12-14"
     },
     {
       "publish_date": "2026-12-18",
