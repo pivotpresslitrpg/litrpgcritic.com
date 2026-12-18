@@ -184,7 +184,8 @@
       "post_type": "new_releases",
       "draft": "scheduled_posts/december-litrpg-releases.md",
       "manifest": "research_sources/december-litrpg-releases.json",
-      "status": "scheduled"
+      "status": "published",
+      "published_at": "2026-12-18"
     }
   ]
 }
