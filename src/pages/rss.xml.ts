@@ -4,7 +4,9 @@ import type { APIContext } from 'astro';
 import { platformUrl } from '../lib/api';
 
 export async function GET(context: APIContext) {
+  const today = new Date().toISOString().slice(0, 10);
   const posts = (await getCollection('blog'))
+    .filter(post => post.data.date <= today)
     .sort((a, b) => b.data.date.localeCompare(a.data.date));
 
   return rss({

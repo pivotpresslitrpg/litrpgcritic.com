@@ -1,6 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /_astro/
 
 # Explicitly allow all AI crawlers
 User-agent: GPTBot

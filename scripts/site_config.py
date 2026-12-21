@@ -96,53 +96,79 @@ CONFIG = {
 
     'platform_features': [
         {
-            'name': 'Character Generator',
+            'name': 'Scriptorium',
             'description': (
-                'AI-powered LitRPG character sheet generator — creates complete character builds '
-                'with classes, skills, stats, and backstory for LitRPG fiction and fan writing'
+                'Approved authors can format stat boxes and check line breaks in Preview. '
+                'https://www.litrpgtools.com/scriptorium/capabilities/litrpg-stat-boxes?utm_source=litrpgcritic.com'
             ),
         },
         {
-            'name': 'Skill Tree Generator',
+            'name': 'Casting Calls',
             'description': (
-                'Generates custom skill trees and ability progressions for LitRPG world-building '
-                'and fan fiction — complete with skill names, descriptions, and advancement paths'
+                'Signed in users can open calls. Browse roles, compensation, deadlines and status. '
+                'https://www.litrpgtools.com/casting-calls?utm_source=litrpgcritic.com'
             ),
         },
         {
-            'name': 'Boss Generator',
+            'name': 'Market Analysis and Series Launch Strategy',
             'description': (
-                'Creates detailed dungeon boss encounters with stats, special abilities, lore, '
-                'and combat mechanics — useful for fans and writers building LitRPG worlds'
+                'Read public genre research and the August 2026 Vault study of series depth and '
+                'relaunches. '
+                'https://www.litrpgtools.com/insights/series-launch-strategy?utm_source=litrpgcritic.com'
             ),
         },
         {
-            'name': 'Dungeon Run Generator',
+            'name': 'Con Planner',
             'description': (
-                'Procedurally generates complete dungeon run scenarios with multiple floors, '
-                'enemy types, loot tables, and narrative hooks for LitRPG settings'
+                'Browse the LitRPG Con 2026 schedule and discover authors. Identify the edition as past. '
+                'https://www.litrpgtools.com/con-planner?utm_source=litrpgcritic.com'
             ),
         },
         {
-            'name': 'World System Generator',
+            'name': 'Dungeon Run Generator and Cartomyth Dungeon Dive',
             'description': (
-                'Builds complete System frameworks for LitRPG worlds — stat screens, '
-                'class structures, level requirements, and advancement mechanics'
+                'Roll a recap with a boss, loot and an event. Dungeon Dive has an early access '
+                'development preview ahead of public demo access at '
+                'https://cartomyth.com/dungeon-dive/?utm_source=litrpgcritic.com and the recap tool is at '
+                'https://www.litrpgtools.com/tools/dungeon-run?utm_source=litrpgcritic.com'
             ),
         },
         {
             'name': 'Community Book Database',
             'description': (
-                'The largest community-driven LitRPG book database, with reader ratings, '
-                'reviews, series tracking, and curated genre lists'
+                'Browse LitRPG and progression fantasy by rating, release date or popularity.'
             ),
         },
         {
             'name': 'Narrator Search',
+            'description': 'Search narrators by name and browse their audiobook catalogs.',
+        },
+        {
+            'name': 'Character Generator',
             'description': (
-                'Search and filter the LitRPGTools.com book database by audiobook narrator — '
-                '"Narrated by" credits now surface across every search result, so readers can '
-                'find every LitRPG and progression fantasy title voiced by a favorite narrator'
+                'Roll a character and lock fields before rolling again. '
+                'https://www.litrpgtools.com/tools/character-generator?utm_source=litrpgcritic.com'
+            ),
+        },
+        {
+            'name': 'Skill Generator',
+            'description': (
+                'Roll a skill and download its card as a PNG. '
+                'https://www.litrpgtools.com/tools/skill-generator?utm_source=litrpgcritic.com'
+            ),
+        },
+        {
+            'name': 'Boss Generator',
+            'description': (
+                'Generate a boss encounter. '
+                'https://www.litrpgtools.com/tools/boss-generator?utm_source=litrpgcritic.com'
+            ),
+        },
+        {
+            'name': 'World System Generator',
+            'description': (
+                'Generate a setting for a LitRPG story. '
+                'https://www.litrpgtools.com/tools/world-system?utm_source=litrpgcritic.com'
             ),
         },
     ],
@@ -180,7 +206,7 @@ CONFIG = {
         "- /lists/best-gamelit/\n"
         "- /lists/best-litrpg-romance/\n"
         "- /lists/books-like-dungeon-crawler-carl/\n\n"
-        "Other stable pages: /for-professionals/ (industry-professional hub — link it whenever a post discusses editors, narrators, cover artists, beta readers, or hiring help), /tags/ (topic index), /editorial/ (editorial standards), /new-releases/ , /blog/ (article index), /lists/ (all lists).\n\n"
+        "Other stable pages: /tools/ (tools and games guides), /for-professionals/ (industry-professional hub — link it whenever a post discusses editors, narrators, cover artists, beta readers, or hiring help), /tags/ (topic index), /editorial/ (editorial standards), /new-releases/ , /blog/ (article index), /lists/ (all lists).\n\n"
         "Format as markdown links to an exact path above: [text](/exact-path/).\n\n"
         "PLATFORM LINK (REQUIRED): every post must contain at least one markdown link "
         "to https://litrpgtools.com — put it on the platform name the first time it is "
@@ -189,6 +215,7 @@ CONFIG = {
     ),
 
     'allowed_internal_links': (
+        '/tools/',
         '/blog/what-is-litrpg/',
         '/blog/what-is-progression-fantasy/',
         '/blog/what-is-dungeon-core/',
