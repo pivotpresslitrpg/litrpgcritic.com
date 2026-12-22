@@ -57,3 +57,5 @@ Ranked by editorial recommendation:
 The [best LitRPG books](/lists/best-litrpg-books/) list on this site has a strong representation of crafting and building titles if you want to keep exploring. For readers drawn specifically to the settlement and construction side of things, our dedicated [base building LitRPG](/blog/what-is-base-building-litrpg/) and [crafting LitRPG](/blog/what-is-crafting-litrpg/) explainers go deeper into those branches. And if audio is your format, the [best LitRPG audiobooks](/lists/best-litrpg-audiobooks/) list includes several crafting series with exceptional production quality.
 
 Crafting and building fantasy rewards patient readers. The genre's best books aren't about the biggest explosion — they're about the moment a protagonist looks at what they've made and realizes the world is different because of it. That's a feeling worth chasing.
+
+You can look up these books and more on [LitRPGTools.com](https://litrpgtools.com).

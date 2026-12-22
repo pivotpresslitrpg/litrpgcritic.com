@@ -64,3 +64,5 @@ These are our top recommended gateway books — a mix of landmark titles and hid
 GameLit is the genre for readers who want the heart of LitRPG — the progression, the systems, the game-world logic — without the overhead. The genre is diverse enough to include brutal apocalypse fiction, cozy farming stories, dungeon crawls, and epic world-building — all united by the idea that game logic makes for genuinely compelling narrative structure.
 
 If you're not sure where to start, Dungeon Crawler Carl or He Who Fights With Monsters will tell you within a chapter whether this is your genre. It almost certainly is.
+
+You can look up these books and more on [LitRPGTools.com](https://litrpgtools.com).

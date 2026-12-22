@@ -87,4 +87,4 @@ It shares DNA with [Dungeon Crawler Carl](/lists/books-like-dungeon-crawler-carl
 
 ---
 
-*Spite the Dark* is the kind of series opener that makes you want to read the second book immediately — not because it ends on a cheap cliffhanger, but because Renfroe has constructed a world with enough moving pieces that you genuinely need to know how they land. Discover more dark LitRPG and [progression fantasy recommendations](/lists/best-litrpg-books) at LitRPGTools.com.
+*Spite the Dark* is the kind of series opener that makes you want to read the second book immediately — not because it ends on a cheap cliffhanger, but because Renfroe has constructed a world with enough moving pieces that you genuinely need to know how they land. Discover more dark LitRPG and [progression fantasy recommendations](/lists/best-litrpg-books) at [LitRPGTools.com](https://litrpgtools.com).

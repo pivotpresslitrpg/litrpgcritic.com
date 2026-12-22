@@ -45,3 +45,5 @@ The titles above offer distinct entry points into the current release landscape:
 5. **Reluctant Dungeon** — for readers who prefer character-led GameLit
 
 If you want to go deeper on any subgenre above, the [best LitRPG books](/lists/best-litrpg-books/) and [best progression fantasy](/lists/best-progression-fantasy/) lists are good places to start — and the full new releases catalog lives at [/new-releases/](/new-releases/). There's always more worth finding.
+
+You can look up these books and more on [LitRPGTools.com](https://litrpgtools.com).

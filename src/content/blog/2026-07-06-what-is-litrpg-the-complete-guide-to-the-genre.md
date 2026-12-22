@@ -49,3 +49,5 @@ For a fuller ranked list, see our [best LitRPG books](/lists/best-litrpg-books/)
 LitRPG is not a gimmick genre. At its best — *Dungeon Crawler Carl*, *He Who Fights With Monsters*, Selkie Myth's ongoing epic — it uses game mechanics to tell stories about growth, identity, and survival that land harder than they have any right to. The numbers aren't a substitute for character. They're the language through which these characters speak.
 
 If you're new to the genre, start with the list above and trust the system. You'll level up fast.
+
+You can look up these books and more on [LitRPGTools.com](https://litrpgtools.com).

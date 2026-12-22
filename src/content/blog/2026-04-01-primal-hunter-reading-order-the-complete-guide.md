@@ -82,3 +82,5 @@ If you've finished [Dungeon Crawler Carl](/blog/2026-03-25-dungeon-crawler-carl-
 ---
 
 *Looking for more series guides? Check our [reading order for Dungeon Crawler Carl](/blog/2026-03-25-dungeon-crawler-carl-reading-order), or browse [our complete progression fantasy rankings](/lists/best-progression-fantasy/).*
+
+You can look up these books and more on [LitRPGTools.com](https://litrpgtools.com).

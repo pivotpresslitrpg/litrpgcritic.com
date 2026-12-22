@@ -29,3 +29,5 @@ July 2026 is shaping up to be a strong month for readers who like their progress
 ---
 
 For a broader look at where these books fit in the landscape, our [best LitRPG books list](/lists/best-litrpg-books/) and [best progression fantasy list](/lists/best-progression-fantasy/) are kept current with community ratings. Head to the [new releases page](/new-releases/) to stay ahead of what's dropping next — there's always more worth reading.
+
+You can look up these books and more on [LitRPGTools.com](https://litrpgtools.com).

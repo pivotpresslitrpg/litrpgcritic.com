@@ -35,3 +35,5 @@ July 2026 releases on our list:
 It's also worth flagging the **German-language LitRPG releases** this month — two steampunk-adjacent series from Tarek Vane (*Echos des Messing-Leviathans*) and Digby Feron (*Die Uhrwerk-Inquisition*) suggest the German-language market is developing genuine genre momentum. We're watching these with interest.
 
 For a broader view of what's landing across the genre right now, the [/new-releases/](/new-releases/) page stays current, and if you're building a reading list from scratch, our [best LitRPG books](/lists/best-litrpg-books/) and [best progression fantasy](/lists/best-progression-fantasy/) ranked lists are good places to orient yourself. Dig in — there's no shortage of good reading this month.
+
+You can look up these books and more on [LitRPGTools.com](https://litrpgtools.com).

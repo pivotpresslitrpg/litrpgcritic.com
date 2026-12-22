@@ -61,3 +61,5 @@ The appeal is ancient — humans have always loved stories about becoming. Progr
 That feeling is what the genre is selling. And it delivers.
 
 And if you're ready to find your next read, [browse new releases here](/new-releases).
+
+You can look up these books and more on [LitRPGTools.com](https://litrpgtools.com).

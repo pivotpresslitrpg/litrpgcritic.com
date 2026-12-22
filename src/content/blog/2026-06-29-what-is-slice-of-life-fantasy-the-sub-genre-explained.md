@@ -43,3 +43,5 @@ These are our recommended gateway titles.
 ## The Bottom Line
 
 Slice of life fantasy isn't a lesser version of LitRPG. It's a distinct emotional register — one that asks different questions and delivers different satisfactions. For our full ranked list of the genre's best entries across all LitRPG categories, the [best LitRPG books](/lists/best-litrpg-books/) list is a good place to continue, and the [best GameLit](/lists/best-gamelit/) collection overlaps meaningfully with this sub-genre's softer system aesthetics. The readers who find their way into this corner of the genre tend to stay.
+
+You can look up these books and more on [LitRPGTools.com](https://litrpgtools.com).

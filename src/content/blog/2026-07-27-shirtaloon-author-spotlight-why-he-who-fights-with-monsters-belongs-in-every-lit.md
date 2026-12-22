@@ -41,3 +41,5 @@ If you're building a ranked reading list, the [best progression fantasy](/lists/
 ## The Bottom Line on Shirtaloon
 
 Start with Book 1. Clear your weekend. You'll understand the reputation quickly.
+
+You can look up these books and more on [LitRPGTools.com](https://litrpgtools.com).
