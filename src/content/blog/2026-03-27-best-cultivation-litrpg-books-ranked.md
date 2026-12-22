@@ -1,6 +1,6 @@
 ---
 title: "Best Cultivation LitRPG and Progression Fantasy Books — Ranked"
-description: "Cultivation fiction and LitRPG overlap more than most readers realize. Here are the best cultivation novels ranked by community data and editorial judgment."
+description: "Cultivation fiction and LitRPG overlap more than most readers realize. Here are the best cultivation novels ranked by editorial judgment."
 date: "2026-03-27"
 type: "ranked_list"
 author: "The LitRPG Critic"
@@ -28,8 +28,6 @@ What makes Cradle the benchmark: it is complete, it escalates properly across al
 
 **Best for:** Readers who want Western-authored cultivation with rigorous structural design and satisfying long-arc payoff.
 
-According to reader ratings on [LitRPGTools.com](https://litrpgtools.com), Cradle holds the highest series completion rate among cultivation-adjacent progression fiction in the catalog. That is the data speaking. Trust it.
-
 ---
 
 ### 2. Defiance of the Fall by JF Brink (Zogarth) *(ongoing, 12+ volumes)*
@@ -44,7 +42,7 @@ What separates Defiance from its peers: the LitRPG layer is genuinely engaged wi
 
 ### 3. He Who Fights With Monsters by Jason Cheyne *(ongoing)*
 
-More [GameLit](/lists/best-gamelit) than pure cultivation, but it belongs on this list because of how Cheyne handles power escalation: it's staged, it's earned, and the protagonist **Jason Cheyne** acquires abilities with genuine mechanical distinctiveness rather than just higher numbers. The series is enormous in scope and wildly popular for reasons that show up clearly in community retention data.
+More [GameLit](/lists/best-gamelit) than pure cultivation, but it belongs on this list because of how Cheyne handles power escalation: it's staged, it's earned, and the protagonist **Jason Cheyne** acquires abilities with genuine mechanical distinctiveness rather than just higher numbers. The series is enormous in scope and wildly popular.
 
 **Best for:** Readers who want fast-paced progression with a distinctly Western sense of humor and explicit stat-screen mechanics alongside the power escalation.
 
@@ -78,7 +76,7 @@ The webtoon adaptation has significantly expanded the series' audience, but the 
 
 **Pure cultivation vs. cultivation-LitRPG hybrid:** Cradle and A Thousand Li sit closer to pure cultivation (no stat screens, progression through narrative). Defiance of the Fall and The Primal Hunter are explicit LitRPG with cultivation-influenced escalation. He Who Fights With Monsters and TBATE sit in the hybrid middle. Knowing which you want before you start saves re-starts.
 
-**Completion status matters:** According to our tracking on [LitRPGTools.com](https://litrpgtools.com), completed series hold average reader completion rates roughly 40% higher than ongoing series of comparable length. If you want a guaranteed payoff, Cradle's twelve-volume complete arc is the responsible recommendation.
+**Completion status matters:** If you want a guaranteed payoff, Cradle's twelve-volume complete arc is the responsible recommendation.
 
 **Power ceiling design:** The best cultivation fiction establishes a power hierarchy that readers can understand and anticipate, while leaving room for the protagonist to exceed its implied limits. Series that handle this well (Cradle, Defiance of the Fall) produce the most satisfying escalation. Series that don't tend to feel arbitrary by mid-arc.
 
@@ -94,4 +92,4 @@ If you want something still actively publishing at high output: **The Primal Hun
 
 ---
 
-*Explore community ratings, completion data, and comparable recommendations at [LitRPGTools.com](https://litrpgtools.com). And browse our full [best LitRPG books list](/lists/best-litrpg-books) for series that pair well with everything above.*
+*Explore community ratings and comparable recommendations at [LitRPGTools.com](https://litrpgtools.com). And browse our full [best LitRPG books list](/lists/best-litrpg-books) for series that pair well with everything above.*

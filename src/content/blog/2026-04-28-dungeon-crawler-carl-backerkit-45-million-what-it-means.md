@@ -27,7 +27,7 @@ If [our April 3 piece](/blog/2026-04-03-litrpg-goes-mainstream-what-the-dungeon-
 
 Crowdfunding campaigns succeed at all kinds of numbers. $4.5 million is not a "passionate niche community showed up" number. It's a signal that DCC has cleared a threshold most genre fiction never approaches: the gap between readership and fandom.
 
-Readers buy books. Fans back campaigns. The distinction matters because fans are building something — an identity, a community, a relationship with a property that extends beyond the next volume. According to community data from [LitRPGTools.com](https://litrpgtools.com), Dungeon Crawler Carl consistently scores at or near the top of the platform's engagement metrics not just for ratings, but for review depth, list placements, and re-read behavior. That's a fandom, not just a readership. The BackerKit is what a fandom with $4.5 million looks like.
+Readers buy books. Fans back campaigns. The distinction matters because fans are building something — an identity, a community, a relationship with a property that extends beyond the next volume. That's a fandom, not just a readership. The BackerKit is what a fandom with $4.5 million looks like.
 
 ## The Franchise Architecture Is Now Real
 
@@ -47,15 +47,15 @@ LitRPG built its audience in the margins — Amazon KDP, Kindle Unlimited, Royal
 
 DCC is creating that capital. And when flagship series establish franchise value, the genre they represent gets re-evaluated. Editors look more seriously at progression fantasy manuscripts. Platforms invest more in building genre-specific discovery tools. The feedback loop accelerates.
 
-According to reader ratings tracked on [LitRPGTools.com](https://litrpgtools.com), the LitRPG catalog has grown in registered platform activity by double-digit percentages year-over-year since 2024. The DCC mainstream moment isn't creating that growth by itself — but it's making it visible to audiences who weren't paying attention. That's the mechanism by which a BackerKit campaign becomes a rising tide.
+The DCC mainstream moment is making the genre visible to audiences who weren't paying attention. That's the mechanism by which a BackerKit campaign becomes a rising tide.
 
 ## The Verdict
 
 LitRPG earned its audience through quality, community, and an infrastructure of self-publishing that let genre fiction move faster than traditional publishing could respond. DCC's $4.5 million BackerKit is the financial proof that audience was real.
 
-Book 8 drops May 12. The Peacock adaptation is in production. The tabletop game is funded and then some. Based on our analysis of the progression fantasy space, there has not been a single series that has assembled this combination of media weight and audience depth in the genre's history.
+Book 8 drops May 12. The Peacock adaptation is in production. The tabletop game is funded and then some.
 
-The franchise era of LitRPG is not coming. According to every data signal we track, it's already here.
+The franchise era of LitRPG is not coming. It's already here.
 
 ---
 

@@ -56,7 +56,7 @@ Recommendation algorithms that rely on catalog-level signals — co-purchase pat
 
 LitRPGTools.com's approach works differently: the platform's top-rated lists and curated collections reflect genuine reader engagement. A book earns community ratings through real readers, not automated purchasing. The slop detection layer now adds a second check — author-level risk scoring that can flag catalog entries before they're surfaced to readers.
 
-The practical effect: the gap between LitRPGTools.com's recommendations and Amazon's raw search results is growing. If you want to find the actual best LitRPG books — the ones that real readers are reading, finishing, and rating — [LitRPGTools.com](https://litrpgtools.com) is increasingly the more reliable signal.
+If you want to find the actual best LitRPG books — the ones that real readers are reading, finishing, and rating — [LitRPGTools.com](https://litrpgtools.com) is the more reliable signal.
 
 ## Why This Matters for Genre Health
 
@@ -68,6 +68,6 @@ Platform-level curation is part of how the genre protects itself. LitRPGTools.co
 
 ## What to Do With This
 
-If you've been navigating genre discoverability by relying on Amazon's recommendation engine, now is a good time to shift more of that weight to curated sources. Our [best LitRPG books list](/lists/best-litrpg-books) is built on community data from LitRPGTools.com — the same underlying platform that now has active slop detection running.
+If you've been navigating genre discoverability by relying on Amazon's recommendation engine, now is a good time to shift more of that weight to curated sources. Our [best LitRPG books list](/lists/best-litrpg-books) is built from community ratings on LitRPGTools.com — the same underlying platform that now has active slop detection running.
 
 The authors worth tracking — the ones with deep catalogs, consistent community ratings, and genuine reader engagement — are findable. The noise is getting louder, but the signal is getting cleaner.

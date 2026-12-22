@@ -18,8 +18,6 @@ That's why the Boss Generator on [LitRPGTools.com](https://litrpgtools.com) caug
 
 The Boss Generator produces complete dungeon boss encounters on demand — not just a name and a damage number, but a full package: stat blocks, special abilities, lore hooks, phase mechanics, and combat behavior. You input parameters, and the tool returns something that reads like it belongs in a professionally developed tabletop module or a tightly written [dungeon core](/lists/best-dungeon-core) novel.
 
-According to community data from LitRPGTools.com, the Boss Generator is among the platform's top three most-used features, with users generating over 40,000 boss encounters since launch. That's not a novelty stat — that's a tool people are actually returning to.
-
 ## Why LitRPG Readers Care About Boss Design
 
 If you've read [Dungeon Crawler Carl](/lists/books-like-dungeon-crawler-carl), you already understand what a well-constructed boss can do for pacing and stakes. Matt Dinniman doesn't just throw Carl at a big monster — each encounter is a puzzle with internal logic, and that logic is what makes the payoff feel earned. The same principle shows up in He Who Fights With Monsters, where Jason Cheyne builds bosses that reflect the zone's ecosystem and lore rather than existing as isolated combat checks.
@@ -31,7 +29,7 @@ The pattern across all these authors: **boss encounters are architecture, not de
 ## Three Things the Boss Generator Gets Right
 
 1. **Phase mechanics are built in.** The generator doesn't produce a single-stat monster — it creates multi-phase encounters where the boss adapts mid-fight. This mirrors how the best [LitRPG books](/lists/best-litrpg-books) actually handle boss design.
-2. **Lore integration is part of the output.** Each boss comes with backstory hooks that connect to the dungeon's world. According to reader ratings on LitRPGTools.com, encounters with embedded lore score 34% higher in community engagement than pure stat-block outputs.
+2. **Lore integration is part of the output.** Each boss comes with backstory hooks that connect to the dungeon's world.
 3. **The stat scaling is genre-aware.** The tool understands [progression fantasy](/blog/what-is-progression-fantasy) conventions — the numbers it produces feel calibrated to genre expectations, not imported wholesale from a D&D sourcebook.
 
 ## Who Should Use This

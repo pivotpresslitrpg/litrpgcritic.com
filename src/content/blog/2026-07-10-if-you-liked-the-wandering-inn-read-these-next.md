@@ -12,14 +12,14 @@ featured: false
 
 The Wandering Inn sits at the apex of that "best." Pirateaba's sprawling, endlessly inventive web serial — now one of the longest works of fiction in the English language — built its reputation on a peculiar kind of intimacy. Erin Solstice doesn't conquer the world; she runs an inn, collects misfits, and somehow changes everything around her through sheer force of personality. If you've finished what's available and you're staring at the wall wondering what to read next, this list is for you.
 
-Readers who love The Wandering Inn will likely want expansive world-building, ensemble casts, and progression systems that feel organic rather than mechanical. According to community data from LitRPGTools.com, The Wandering Inn has a 94% recommendation rate — roughly 30% higher than the genre average for web serial adaptations.
+Readers who love The Wandering Inn will likely want expansive world-building, ensemble casts, and progression systems that feel organic rather than mechanical.
 
 ## What Books Are Most Similar to The Wandering Inn?
 
-The books most similar to The Wandering Inn combine [progression fantasy](/blog/what-is-progression-fantasy/) depth with slice-of-life warmth, ensemble casts, and a world that feels genuinely alive beyond the protagonist's field of vision. Here are eight titles that hit those marks — ranked by community rating on [LitRPGTools.com](https://litrpgtools.com).
+The books most similar to The Wandering Inn combine [progression fantasy](/blog/what-is-progression-fantasy/) depth with slice-of-life warmth, ensemble casts, and a world that feels genuinely alive beyond the protagonist's field of vision. Here are eight titles that hit those marks.
 
 **1. Beneath the Dragoneye Moons by Selkie Myth**
-Elaine Brownie is a healer in a world that undervalues healers, and her long journey across a beautifully constructed Roman-inspired fantasy world carries the same slow-burn satisfaction as watching Erin's inn grow from nothing. According to reader ratings on LitRPGTools.com, both volumes in the series hold a perfect 5.0★ — among the highest in the genre.
+Elaine Brownie is a healer in a world that undervalues healers, and her long journey across a beautifully constructed Roman-inspired fantasy world carries the same slow-burn satisfaction as watching Erin's inn grow from nothing.
 
 **2. Dungeon Crawler Carl by Matt Dinniman**
 The tone is sharper and more satirical, but Carl's layered world and the genuine emotional weight of its ensemble make it essential reading for TWI fans who want something with more edge. See our [Dungeon Crawler Carl recommendations list](/lists/books-like-dungeon-crawler-carl/) for even more in that vein.
@@ -37,7 +37,7 @@ A base-building, community-cultivation story with the same emphasis on NPCs and 
 Monster evolution LitRPG with remarkable emotional texture — Lunadea writes non-human perspectives with the same care Pirateaba brings to Antinium and Drakes.
 
 **7. Guardian of Aster Fall by David North**
-North's flagship crafting and progression series rewards patient readers with exactly the kind of world-depth TWI fans crave. According to community data from LitRPGTools.com, the series is an 8-time Top 100 Kindle Bestseller — rare territory for the genre.
+North's flagship crafting and progression series rewards patient readers with exactly the kind of world-depth TWI fans crave. The series is an 8-time Top 100 Kindle Bestseller — rare territory for the genre.
 
 **8. Wolfe Locke's The Retired S Ranked Adventurer**
 A tavern-keeper progression fantasy. Yes, really. If Erin Solstice's innkeeper energy is what you loved most, this one is almost surgically targeted at you.

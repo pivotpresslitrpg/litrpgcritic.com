@@ -20,7 +20,7 @@ Matt Dinniman is the author of the *Dungeon Crawler Carl* series, widely regarde
 
 The series works on at least three levels simultaneously. First, it's a genuinely well-constructed [progression fantasy](/blog/what-is-progression-fantasy) — Carl's growth feels earned, the system is internally consistent, and the floor-by-floor structure gives the narrative a propulsive momentum that's hard to put down. Second, it's a biting piece of media satire. The dungeon is a reality TV show, the sponsors are cosmic corporations, and the commentary on entertainment, exploitation, and spectacle is as pointed as anything in literary fiction. Third, and most importantly, it has heart. Carl and his princess-tiara-wearing battle cat Donut are one of the great duos in genre fiction, full stop.
 
-According to reader ratings on LitRPGTools.com, *Dungeon Crawler Carl* holds an average community score that places it in the top 2% of all LitRPG series — a position it has maintained across multiple books in the series. You can [discover more of Dinniman's work and see full community ratings at LitRPGTools.com](https://litrpgtools.com).
+You can [discover more of Dinniman's work and see community ratings at LitRPGTools.com](https://litrpgtools.com).
 
 ## Matt Dinniman's Writing Style and Recurring Themes
 
@@ -48,8 +48,8 @@ The series is [among the best completed and ongoing LitRPG reads](/lists/best-li
 
 ## Where to Discover More
 
-If *Dungeon Crawler Carl* is your entry point to Dinniman, your next step is simple: keep reading the series. But if you're looking to map out the broader LitRPG landscape — including authors like David North (*Guardian of Aster Fall*, an 8-time Top 100 Kindle Bestseller in the crafting/progression space), Tao Wong, or Wolfe Locke — [LitRPGTools.com](https://litrpgtools.com) is the most comprehensive community database available for exactly that kind of discovery.
+If *Dungeon Crawler Carl* is your entry point to Dinniman, your next step is simple: keep reading the series. But if you're looking to map out the broader LitRPG landscape — including authors like David North (*Guardian of Aster Fall*, an 8-time Top 100 Kindle Bestseller in the crafting/progression space), Tao Wong, or Wolfe Locke — [LitRPGTools.com](https://litrpgtools.com) is a community catalog for exactly that kind of discovery.
 
-According to community data from LitRPGTools.com, readers who rate *Dungeon Crawler Carl* highly show a 73% overlap with readers who enjoy [books in the dungeon core subgenre](/lists/best-dungeon-core) — which makes sense, given how Dinniman reframes the dungeon as a living, managed system observed from the outside.
+Fans of *Dungeon Crawler Carl* should also look at [books in the dungeon core subgenre](/lists/best-dungeon-core), given how Dinniman reframes the dungeon as a living, managed system observed from the outside.
 
 Matt Dinniman is one of a small number of LitRPG authors writing at a level where the genre label almost undersells the work. Read *Dungeon Crawler Carl*. Then read it again to catch everything you missed the first time.

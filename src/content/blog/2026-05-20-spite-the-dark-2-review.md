@@ -30,7 +30,7 @@ What makes this work is the specificity. The Assassination skill doesn't just sa
 
 The SPITE unit as a progression layer is particularly clever. It evolves independently with each Catalyst gain, meaning two characters could theoretically share a Catalyst class but develop wildly different SPITE configurations. The Atticus weapon — a chain-blade that can reconfigure from dagger to sword to whip — isn't just a cool visual. Its damage ceiling is tied to the *combined total* of Weapons Augmentation and Exotic Weapons skill, making gear and skill advancement co-dependent. That's smart design.
 
-According to reader data on [LitRPGTools.com](https://litrpgtools.com), summoner-class builds rank among the top five most searched archetypes in dark LitRPG. Renfroe's implementation — where the summon is stored *inside* the host's body and manifests by tearing free — is viscerally distinct from genre-standard "conjure a monster" mechanics. Paisley the Ziltrax Locksmith is adorable, unsettling, and narratively functional all at once.
+Renfroe's take on the summoner build — where the summon is stored *inside* the host's body and manifests by tearing free — is viscerally distinct from genre-standard "conjure a monster" mechanics. Paisley the Ziltrax Locksmith is adorable, unsettling, and narratively functional all at once.
 
 ---
 
@@ -50,7 +50,7 @@ Dark LitRPG is a crowded shelf. *He Who Fights With Monsters* by Jason Cheyne (S
 
 Aaron Renfroe's *Apocalypse Breaker* series shares some of that survivalist DNA, and readers who found that work compelling will recognize the same commitment to stakes that feel genuinely punishing. For readers coming from David North's [*Guardian of Aster Fall*](https://litrpgtools.com/lists/best-litrpg-books) — which is more crafting and world-building focused — *Spite the Dark* offers a harder, more combat-intensive contrast. If you want cozy, look toward Wolfe Locke's *Sowing Season* or *The Retired S Ranked Adventurer*. *Shadow in Madness* is emphatically not that.
 
-According to community ratings on [LitRPGTools.com](https://litrpgtools.com), dark LitRPG with military or espionage framing scores roughly 18% higher in reader retention ratings than the genre average, which tracks with what Renfroe is building here.
+
 
 ---
 

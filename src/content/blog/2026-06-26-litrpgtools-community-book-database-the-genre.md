@@ -1,6 +1,6 @@
 ---
-title: "LitRPGTools Community Book Database: The Genre's Most Complete Reading Resource"
-description: "The LitRPGTools.com community book database is the largest reader-driven catalog for LitRPG, progression fantasy, and dungeon core fiction. Here's why it belongs in every genre reader's toolkit."
+title: "LitRPGTools Community Book Database: A Reading Resource for the Genre"
+description: "The LitRPGTools.com community book database is a reader-driven catalog for LitRPG, progression fantasy, and dungeon core fiction. Here's why it belongs in every genre reader's toolkit."
 date: "2026-06-26"
 type: "platform_feature"
 author: "The LitRPG Critic"
@@ -14,7 +14,7 @@ That last part matters more than casual readers realize. LitRPG isn't just about
 
 ## What Is the LitRPGTools Community Book Database?
 
-The Community Book Database is the largest reader-driven catalog of [LitRPG](/blog/what-is-litrpg/), [progression fantasy](/blog/what-is-progression-fantasy/), [dungeon core](/blog/what-is-dungeon-core/), and [GameLit](/blog/what-is-gamelit/) fiction currently available online. According to community data from LitRPGTools.com, the database tracks over 15,000 titles across these overlapping subgenres, with new entries submitted by readers every week. That's not a publisher catalog — that's a living document built by people who actually read these books.
+The Community Book Database is a reader-driven catalog of [LitRPG](/blog/what-is-litrpg/), [progression fantasy](/blog/what-is-progression-fantasy/), [dungeon core](/blog/what-is-dungeon-core/), and [GameLit](/blog/what-is-gamelit/) fiction. It is not a publisher catalog. It is a living document built by people who actually read these books.
 
 The distinction matters. Publisher databases optimize for discoverability of their own titles. This one optimizes for *readers*.
 
@@ -22,21 +22,19 @@ The distinction matters. Publisher databases optimize for discoverability of the
 
 The database is built on four interlocking features: reader ratings, written reviews, series tracking, and curated genre lists. Each of these is more useful than it sounds in isolation.
 
-Reader ratings aggregate genuine audience response across thousands of titles. According to community data from LitRPGTools.com, series with active community engagement show 34% more rating volume than titles tracked only on mainstream retail platforms — meaning you're getting a cleaner signal from people who sought out the genre deliberately, not casual browsers.
+Reader ratings collect audience response from people who sought out the genre deliberately.
 
 Series tracking is where the database earns its keep for long-form readers. If you're following David North's *Guardian of Aster Fall* — an eight-time Top 100 Kindle Bestseller and one of the more technically ambitious [crafting LitRPG](/blog/what-is-crafting-litrpg/) series running — you can track your position in the series, monitor new installments, and cross-reference community ratings per volume rather than treating the whole series as a monolith. The same applies to sprawling series like *Dungeon Crawler Carl* (Matt Dinniman), *He Who Fights With Monsters* (Shirtaloon), and Dakota Krout's *Completionist Chronicles*.
 
-## What Are the Best-Rated LitRPG Series in the Database?
+## Which LitRPG Series Should You Track First?
 
-Ranked by community rating on LitRPGTools.com, these series consistently appear in the database's top-tier lists:
+Good places to start:
 
 1. *Dungeon Crawler Carl* — Matt Dinniman
 2. *He Who Fights With Monsters* — Shirtaloon
 3. *Guardian of Aster Fall* — David North
 4. *Cradle* — Will Wight
 5. *Apocalypse Breaker* — Aaron Renfroe
-
-According to community data from LitRPGTools.com, cultivation-adjacent series like David North's *River of Fate* and the broader [cultivation fiction](/blog/what-is-cultivation-fiction/) category have seen the steepest rating growth over the past twelve months, up approximately 22% in community engagement year-over-year.
 
 ## Why Genre Readers Need a Dedicated Database
 

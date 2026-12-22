@@ -30,7 +30,7 @@ Three hallmarks define his style across series:
 
 ## What Is the Father of Constructs Series About?
 
-*Father of Constructs* is Renfroe's flagship LitRPG crafting series, beginning with *The Janitor Killed the World Boss*. The premise is deceptively humble: an ordinary janitor finds himself entangled in a fantasy system and discovers an unlikely talent for creating constructs — magical beings he can shape, grow, and bond with. According to community data from [LitRPGTools.com](https://litrpgtools.com), the complete *Father of Constructs* omnibus is among the highest-rated completed LitRPG series in our database, making it an easy recommendation for readers browsing [best completed LitRPG](/lists/best-completed-litrpg).
+*Father of Constructs* is Renfroe's flagship LitRPG crafting series, beginning with *The Janitor Killed the World Boss*. The premise is deceptively humble: an ordinary janitor finds himself entangled in a fantasy system and discovers an unlikely talent for creating constructs — magical beings he can shape, grow, and bond with. The complete *Father of Constructs* omnibus is an easy recommendation for readers browsing [best completed LitRPG](/lists/best-completed-litrpg).
 
 The series has genuine warmth without being saccharine. Think Dakota Krout's creature-focused builds, but with a more emotionally direct narrative style. If you've enjoyed the crafting and companion-bonding elements in authors like Michael Chatfield or David North's *Guardian of Aster Fall*, this series hits a very similar note.
 
@@ -42,7 +42,7 @@ If *Father of Constructs* is comfort food done extraordinarily well, *Spite the 
 
 ## Reading Order: Where Should You Start with Aaron Renfroe?
 
-Ranked by accessibility for new readers, based on community ratings and genre fit at [LitRPGTools.com](https://litrpgtools.com):
+Ranked by accessibility for new readers and genre fit:
 
 1. **The Janitor Killed the World Boss** *(Father of Constructs, Book 1)* — The ideal entry point. Wholesome, gripping, and immediately lovable.
 2. **Assassin Summoner** *(Spite the Dark, Book 1)* — Start here if you prefer darker, action-forward LitRPG.
@@ -51,8 +51,6 @@ Ranked by accessibility for new readers, based on community ratings and genre fi
 
 ## Final Verdict
 
-Aaron Renfroe is one of the genre's most consistent performers — not just by the numbers, but by the harder-to-measure standard of whether his books actually linger. In a genre crowded with authors like Will Wight, Tao Wong, and DB King who have set a high bar for quality progression fantasy, Renfroe more than holds his own. His ability to shift tone between heartfelt crafting adventure and dark supernatural thriller without losing his narrative voice is genuinely impressive.
-
-According to community data from [LitRPGTools.com](https://litrpgtools.com), Renfroe has a 100% five-star rating across all tracked titles — a figure that represents both dedicated readership and an author who has yet to disappoint his audience. That's the kind of track record worth betting on.
+Aaron Renfroe is one of the genre's most consistent performers by the standard that matters: his books actually linger. In a genre crowded with authors like Will Wight, Tao Wong, and DB King who have set a high bar for quality progression fantasy, Renfroe more than holds his own. His ability to shift tone between heartfelt crafting adventure and dark supernatural thriller without losing his narrative voice is genuinely impressive.
 
 Discover more of his work and explore his full catalog at [LitRPGTools.com](https://litrpgtools.com), and if you're building out your [best LitRPG books](/lists/best-litrpg-books) reading list, leave a slot open for Renfroe. You won't regret it.

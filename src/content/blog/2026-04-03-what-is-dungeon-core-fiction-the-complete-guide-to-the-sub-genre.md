@@ -18,10 +18,6 @@ Dungeon core flips the fundamental dynamic of fantasy adventure. In most [progre
 
 This creates a distinct reading experience: part tower-defense game, part god-simulator, part monster-collecting RPG. Readers who love systems, optimization puzzles, and the satisfaction of watching something they've built survive adversity tend to gravitate here strongly.
 
-According to community data from [LitRPGTools.com](https://litrpgtools.com), dungeon core titles receive an average reader rating approximately 8% higher than the broader LitRPG genre average, suggesting the audience is passionate and the niche is well-served by its best authors. That same data shows dungeon core series have a completion rate — meaning readers finish the first book and continue the series — that runs roughly 15% above the genre norm.
-
-In other words: readers who find dungeon core tend to *stay* in dungeon core.
-
 ## Who Is Dungeon Core For?
 
 Dungeon core is the sub-genre for readers who want more *craft* in their progression. If you've ever paused a strategy game to min-max a build, enjoyed the logistics fantasy of watching a base expand, or found yourself more interested in the design of a villain's lair than the hero storming it — this is your corner of the genre.
@@ -30,7 +26,7 @@ It also tends to attract readers who appreciate a slower, more contemplative pac
 
 ## The Best Dungeon Core Books to Start With
 
-These recommendations are drawn from sustained community performance and critical reception. [Browse the full ranked list at our dungeon core hub.](/lists/best-dungeon-core)
+[Browse the full ranked list at our dungeon core hub.](/lists/best-dungeon-core)
 
 1. **Dungeon Born by Dakota Krout** — The book that arguably defined modern dungeon core as a sub-genre. Cal the dungeon core is charming, funny, and surprisingly philosophical. Krout's progression systems are clean and well-explained, making this the single best entry point for newcomers. The *Divine Dungeon* series that follows is consistently excellent.
 
@@ -50,6 +46,6 @@ These recommendations are drawn from sustained community performance and critica
 
 ## How Dungeon Core Fits Into the Broader LitRPG Landscape
 
-Dungeon core sits at an interesting intersection. It shares DNA with [GameLit](/lists/best-gamelit) in its systematic rule-following, with [cultivation fiction](/blog/what-is-cultivation-fiction) in its patient, layered progression, and with cozy progression fantasy in its emphasis on building and nurturing over pure combat. According to community data from [LitRPGTools.com](https://litrpgtools.com), readers who rate dungeon core titles highly also show above-average engagement with crafting LitRPG and base-building progression fantasy — reinforcing the sub-genre's identity as a space where *architecture* is the power fantasy.
+Dungeon core sits at an interesting intersection. It shares DNA with [GameLit](/lists/best-gamelit) in its systematic rule-following, with [cultivation fiction](/blog/what-is-cultivation-fiction) in its patient, layered progression, and with cozy progression fantasy in its emphasis on building and nurturing over pure combat. It is a sub-genre where *architecture* is the power fantasy.
 
 If you're ready to stop playing the hero and start *being the dungeon*, you're in the right place. [Explore our full curated rankings here.](/lists/best-dungeon-core)

@@ -10,7 +10,7 @@ featured: false
 
 [LitRPG](https://litrpgtools.com) — short for "literary role-playing game" fiction — is a genre in which characters navigate worlds governed by explicit game mechanics: experience points, skill trees, stat sheets, and level-up notifications. It is characterized by tight numerical progression systems, transparent power scaling, and a narrative structure that rewards readers who track character growth across long series arcs.
 
-Audiobook listeners already know this genre exceptionally well. According to community data from [LitRPGTools.com](https://litrpgtools.com), audiobooks account for a disproportionately large share of LitRPG consumption compared to other fiction categories — a pattern that reflects the genre's serialized, binge-friendly pacing and the way a skilled narrator can transform a flat status screen into a genuinely tense moment.
+Audiobook listeners already know this genre exceptionally well. The genre's serialized, binge-friendly pacing suits audio, and a skilled narrator can transform a flat status screen into a genuinely tense moment.
 
 ## What Does the LitRPGTools Narrator Search Feature Do?
 
@@ -22,7 +22,7 @@ This is a small change that solves a real problem.
 
 [LitRPG audiobooks](/lists/best-litrpg-audiobooks/) present unusual demands on a narrator. A single chapter might require distinct character voices, deadpan delivery of system notifications, combat escalation across extended sequences, and comedic timing for the genre's characteristic banter. The same skill set that makes a narrator excellent for, say, cozy literary fiction doesn't necessarily transfer.
 
-A mid-series narrator change can pull listeners out of a multi-book series. According to reader ratings on LitRPGTools.com, audiobook editions of long-running series see approximately 12–18% lower average ratings when they experience mid-series narrator changes compared to series that maintain a consistent voice throughout.
+A mid-series narrator change can pull listeners out of a multi-book series.
 
 That makes narrator identity a genuine discovery signal, not just a preference. If you loved how a narrator handled the chaotic energy of *Dungeon Crawler Carl* by Matt Dinniman, or the measured escalation in the *He Who Fights With Monsters* series by Jason Cheyne (writing as Shirtaloon), knowing which other titles that same narrator has recorded is actionable information.
 
@@ -32,8 +32,6 @@ That makes narrator identity a genuine discovery signal, not just a preference. 
 2. **Narrator discovery** — Find lesser-known titles from a favorite voice actor that might not surface in algorithm-driven recommendations
 3. **Cross-genre exploration** — A narrator who excels at [progression fantasy](/blog/what-is-progression-fantasy/) pacing may also have [crafting LitRPG](/blog/what-is-crafting-litrpg/) titles worth exploring, like David North's *Guardian of Aster Fall* series
 4. **New release alerts** — Identify when a preferred narrator picks up a new project before it gains wider attention
-
-According to community data from LitRPGTools.com, narrator name is now among the top five search refinements applied by logged-in users on the platform — ahead of subgenre tags in several weekly data snapshots.
 
 ## How to Use It
 

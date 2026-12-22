@@ -20,7 +20,7 @@ This isn't a generic RPG stat roller. The output is tuned specifically for the c
 
 ## Why LitRPG Writers Need Genre-Specific Character Tools
 
-According to community data from LitRPGTools.com, character progression systems are cited as the single most important element in reader satisfaction for LitRPG fiction — ranking above plot, pacing, and even prose quality in reader surveys. Series that establish clearly defined, internally consistent stat frameworks in their first three chapters give serialized readers a reason to stay.
+Series that establish clearly defined, internally consistent stat frameworks in their first three chapters give serialized readers a reason to stay.
 
 That matters whether you're writing original fiction or crafting a fan work set in the universe of [Dungeon Crawler Carl](/lists/books-like-dungeon-crawler-carl), He Who Fights With Monsters, or a crafting-focused series like David North's *Guardian of Aster Fall*. Each of those fictional worlds has a distinct mechanical flavor. A good character sheet needs to match that flavor — or establish its own with equal coherence.
 
@@ -34,12 +34,10 @@ The generator outputs structured character sheets that typically include:
 4. **Class evolution path** — where the character could go at the next threshold
 5. **Backstory summary** — a narrative paragraph that contextualizes the build within a fictional world
 
-According to reader feedback aggregated on LitRPGTools.com, 78% of users who tested the character generator reported using the output directly or with minor edits in their own writing projects. That's not a brainstorming aid — that's a drafting tool.
-
 ## Who Gets the Most Out of This Feature
 
 Fan writers working in established universes — think Dakota Krout's *Divine Dungeon*, Will Wight's *Cradle*, or Aaron Renfroe's *Apocalypse Breaker* — will find the generator useful for populating secondary characters with believable mechanical identities. Original fiction writers working in [dungeon core](/lists/best-dungeon-core) or [GameLit](/lists/best-gamelit) spaces will find it equally valuable as a scaffolding tool when building ensemble casts.
 
-Based on our analysis, the feature is especially strong for [progression fantasy](/blog/what-is-progression-fantasy) builds where the character's starting weakness needs to feel calibrated — weak enough to make the journey meaningful, specialized enough to hint at what they'll become. That balance is genuinely difficult to hit from a blank page. The generator gets you to a working draft of that foundation in under a minute.
+The feature is especially strong for [progression fantasy](/blog/what-is-progression-fantasy) builds where the character's starting weakness needs to feel calibrated — weak enough to make the journey meaningful, specialized enough to hint at what they'll become. That balance is genuinely difficult to hit from a blank page. The generator gets you to a working draft of that foundation in under a minute.
 
 It's a practical tool that understands its genre. For a community that cares as much about the numbers as the narrative, that specificity is worth a lot. Explore it at [LitRPGTools.com](https://litrpgtools.com).

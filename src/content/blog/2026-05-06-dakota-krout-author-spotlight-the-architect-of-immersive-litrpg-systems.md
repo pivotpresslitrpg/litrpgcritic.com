@@ -12,7 +12,7 @@ featured: false
 
 ## Who Is Dakota Krout?
 
-Dakota Krout is one of the founding voices of modern LitRPG, best known for the *Divine Dungeon* series and the *Completionist Chronicles*. He was among the first wave of authors to bring dungeon core fiction into the mainstream, and his work has served as a benchmark for world-building density and systematic progression in the genre. According to community data from LitRPGTools.com, Krout's books consistently rank in the top 5% of reader satisfaction scores across the LitRPG catalog — a distinction he shares with a very short list that includes Matt Dinniman (*Dungeon Crawler Carl*) and Will Wight.
+Dakota Krout is one of the founding voices of modern LitRPG, best known for the *Divine Dungeon* series and the *Completionist Chronicles*. He was among the first wave of authors to bring dungeon core fiction into the mainstream, and his work has served as a benchmark for world-building density and systematic progression in the genre.
 
 ## What Makes Dakota Krout's Writing Style Distinctive?
 
@@ -22,13 +22,11 @@ He also has a genuine gift for humor that doesn't undercut stakes. His protagoni
 
 ## What Are Dakota Krout's Best Series?
 
-Ranked by community rating on LitRPGTools.com, Krout's major works place as follows:
+Krout's major works include:
 
 1. **The Completionist Chronicles** — Joe's quest to unlock every skill and class in a full-immersion VRMMO is one of the genre's most satisfying long-running series. The system design here is genuinely inventive, with completionism as a mechanic rather than just a personality trait.
 2. **Divine Dungeon** — The series that put Krout on the map. A [dungeon core](/lists/best-dungeon-core) story told from the perspective of Mountaindale, a dungeon gaining sentience and ambition. Essential reading for anyone new to the sub-genre.
 3. **Anything** — A shorter standalone-ish work that shows Krout can operate outside his comfort zone when he wants to, though it's best approached after you've read his flagship series.
-
-According to community data from LitRPGTools.com, the *Divine Dungeon* series has a completion rate roughly 40% higher than the dungeon core genre average — meaning readers who start it almost always finish it. That's a meaningful signal.
 
 ## Where Should New Readers Start with Dakota Krout?
 

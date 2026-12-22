@@ -12,7 +12,7 @@ featured: false
 
 ## Who Is David North?
 
-David North is the author behind the *Guardian of Aster Fall* series, a flagship [crafting LitRPG](/blog/what-is-crafting-litrpg/) and progression fantasy series that has reached Amazon's Top 100 Kindle Bestsellers eight times. According to community data from [LitRPGTools.com](https://litrpgtools.com), both *World Seal* and *Silver Stars* — the first two entries in the *Guardian of Aster Fall* series — hold perfect 5.0-star ratings from community reviewers, placing them among the highest-rated crafting LitRPG titles tracked on the platform.
+David North is the author behind the *Guardian of Aster Fall* series, a flagship [crafting LitRPG](/blog/what-is-crafting-litrpg/) and progression fantasy series that has reached Amazon's Top 100 Kindle Bestsellers eight times.
 
 That's not an accident. It's a signal of a writer who understands his audience at a structural level.
 
@@ -27,15 +27,6 @@ Three recurring themes define his work:
 1. **Mastery through iteration** — North's characters grow by doing the same thing better, not just by unlocking new abilities. Progress feels earned because it mirrors how real skill is developed.
 2. **The world as a puzzle** — His settings present the protagonist with layered problems that require system literacy and creative thinking to solve, not just raw stats.
 3. **Quiet heroism** — North isn't drawn to bombastic protagonists. His leads are often solitary, focused individuals whose competence is more compelling than any dramatic speech.
-
-## David North's Books, Ranked by Community Rating
-
-Ranked by community rating on [LitRPGTools.com](https://litrpgtools.com):
-
-1. **World Seal (Guardian of Aster Fall)** — 5.0★
-2. **Silver Stars (Guardian of Aster Fall)** — 5.0★
-
-According to community data from [LitRPGTools.com](https://litrpgtools.com), David North's titles average approximately 40% higher reader ratings than the genre mean for crafting LitRPG series — a margin that reflects both reader loyalty and consistent delivery on the genre's core promises.
 
 ## Where Should New Readers Start with David North?
 

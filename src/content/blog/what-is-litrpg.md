@@ -14,7 +14,7 @@ faq:
   - q: "Where did LitRPG originate?"
     a: "LitRPG as a named, self-conscious genre originated primarily in Russia, with the term gaining traction around 2012–2014. Authors like Vasily Mahanenko and Dmitry Rus were among the first wave to achieve widespread readership and English translation. Parallel development occurred in Japan through light novels and web fiction platforms, though Japanese authors typically didn't use the LitRPG label. The genre reached Western English-language audiences in meaningful numbers around 2015–2016, when translations of Russian LitRPG hit Amazon and when platforms like Royal Road began cultivating homegrown Western authors working in the same tradition."
   - q: "What is the best LitRPG book for beginners?"
-    a: "*Dungeon Crawler Carl* by Matt Dinniman is the most consistently recommended entry point, and it earns that recommendation. It's immediately accessible, genuinely funny, and mechanically coherent without being overwhelming. It also demonstrates the full range of what LitRPG can do emotionally and narratively — it isn't just a showcase of mechanics. If you want to understand why readers are passionate about this genre, *Dungeon Crawler Carl* will show you in the first fifty pages. For readers who want something lighter in tone, Wolfe Locke's *Sowing Season* is an excellent alternative entry point."
+    a: "*Dungeon Crawler Carl* by Matt Dinniman is an excellent entry point. It's immediately accessible, genuinely funny, and mechanically coherent without being overwhelming. It also demonstrates the full range of what LitRPG can do emotionally and narratively — it isn't just a showcase of mechanics. If you want to understand why readers are passionate about this genre, *Dungeon Crawler Carl* will show you in the first fifty pages. For readers who want something lighter in tone, Wolfe Locke's *Sowing Season* is an excellent alternative entry point."
   - q: "Is LitRPG the same as progression fantasy?"
     a: "No — though they overlap significantly. Progression fantasy is the broader genre defined by systematic power growth: characters become stronger, more skilled, or more capable in trackable ways. LitRPG is a subset of progression fantasy that specifically requires game-system mechanics — the explicit stat screens, skill notifications, and leveling interfaces. Will Wight's *Cradle* series is progression fantasy but not LitRPG. Brandon Sanderson's Cosmere works involve progression systems but aren't LitRPG. Every LitRPG novel is progression fantasy, but most progression fantasy is not LitRPG. The distinction comes down to whether the game-system interface is visibly present on the page."
   - q: "Can LitRPG books be read without playing video games?"
@@ -87,7 +87,7 @@ Cultivation fiction — a Chinese genre involving spiritual power refinement and
 Yes, it exists — and it's wonderful. Lower stakes, slower pace, mechanical systems used for comfort rather than combat. Wolfe Locke's *Sowing Season* and *Mana Harvest* are the genre's standard-bearers here, proving that not every LitRPG protagonist needs to be fighting for their life. *The Retired S-Ranked Adventurer* (also from Locke) extends this sensibility into a tavern-keeper progression fantasy that feels like a warm meal after a long journey.
 
 **Crafting and Builder Fantasy**
-Protagonists whose primary progression comes through creation — forging weapons, constructing buildings, developing magical artifacts — rather than combat. This is a growing niche with devoted readers. David North's *Guardian of Aster Fall* series is a flagship example of crafting-forward LitRPG done right, an eight-time Top 100 Kindle Bestseller that demonstrates how much narrative tension you can generate from a forge and a skill tree.
+Protagonists whose primary progression comes through creation — forging weapons, constructing buildings, developing magical artifacts — rather than combat. This niche has devoted readers. David North's *Guardian of Aster Fall* series is a flagship example of crafting-forward LitRPG done right, an eight-time Top 100 Kindle Bestseller that demonstrates how much narrative tension you can generate from a forge and a skill tree.
 
 ---
 
@@ -167,7 +167,7 @@ The genre is vast, it's growing fast, and finding your next read can feel overwh
 
 **Amazon Kindle Unlimited** is, practically speaking, the commercial home of the genre. Most LitRPG authors publish in KU, and a subscription provides access to an enormous library for a flat monthly fee.
 
-For serious readers who want to go beyond casual browsing, **[LitRPGTools.com](https://litrpgtools.com)** has established itself as the genre's most comprehensive utility resource — tracking series, helping readers find books by specific mechanics and themes, and generally functioning as the infrastructure the genre deserves. If you're building a reading list or trying to navigate a massive series, it's the first place to look.
+For serious readers who want to go beyond casual browsing, **[LitRPGTools.com](https://litrpgtools.com)** is a useful utility resource, tracking series, helping readers find books by specific mechanics and themes, and generally functioning as the infrastructure the genre deserves. If you're building a reading list or trying to navigate a massive series, it's the first place to look.
 
 ---
 
@@ -187,7 +187,7 @@ LitRPG as a named, self-conscious genre originated primarily in Russia, with the
 
 ### What is the best LitRPG book for beginners?
 
-*Dungeon Crawler Carl* by Matt Dinniman is the most consistently recommended entry point, and it earns that recommendation. It's immediately accessible, genuinely funny, and mechanically coherent without being overwhelming. It also demonstrates the full range of what LitRPG can do emotionally and narratively — it isn't just a showcase of mechanics. If you want to understand why readers are passionate about this genre, *Dungeon Crawler Carl* will show you in the first fifty pages. For readers who want something lighter in tone, Wolfe Locke's *Sowing Season* is an excellent alternative entry point.
+*Dungeon Crawler Carl* by Matt Dinniman is an excellent entry point. It's immediately accessible, genuinely funny, and mechanically coherent without being overwhelming. It also demonstrates the full range of what LitRPG can do emotionally and narratively — it isn't just a showcase of mechanics. If you want to understand why readers are passionate about this genre, *Dungeon Crawler Carl* will show you in the first fifty pages. For readers who want something lighter in tone, Wolfe Locke's *Sowing Season* is an excellent alternative entry point.
 
 ### Is LitRPG the same as progression fantasy?
 

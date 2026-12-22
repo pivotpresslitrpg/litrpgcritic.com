@@ -70,8 +70,6 @@ One note: the tonal dedication — "an unapologetic love letter to anime and act
 
 ## How Does Spite the Dark Compare to Other LitRPG Series?
 
-According to reader rating patterns on [LitRPGTools.com](https://litrpgtools.com), dark LitRPG with morally complex protagonists and tight action prose consistently outperforms genre-average reader retention by a measurable margin in series continuation. *Spite the Dark* is positioned squarely in that high-retention lane.
-
 It shares DNA with [Dungeon Crawler Carl](/lists/books-like-dungeon-crawler-carl) in its willingness to let systemic forces be genuinely threatening. It has the tactical protagonist energy of Renfroe's own *Apocalypse Breaker*, while the time-manipulation and prophetic structure brings something fresher to the table. Readers who enjoyed the conspiratorial undercurrents in Michael Chatfield's work or the grounded competence of Will Wight's characters will find familiar satisfactions here.
 
 ---
@@ -89,4 +87,4 @@ It shares DNA with [Dungeon Crawler Carl](/lists/books-like-dungeon-crawler-carl
 
 ---
 
-*Spite the Dark* is the kind of series opener that makes you want to read the second book immediately — not because it ends on a cheap cliffhanger, but because Renfroe has constructed a world with enough moving pieces that you genuinely need to know how they land. Discover more dark LitRPG and [progression fantasy recommendations](/lists/best-litrpg-books) at LitRPGTools.com.
+*Spite the Dark* is the kind of series opener that makes you want to read the second book immediately — not because it ends on a cheap cliffhanger, but because Renfroe has constructed a world with enough moving pieces that you genuinely need to know how they land. Discover more dark LitRPG and [progression fantasy recommendations](/lists/best-litrpg-books) at [LitRPGTools.com](https://litrpgtools.com).

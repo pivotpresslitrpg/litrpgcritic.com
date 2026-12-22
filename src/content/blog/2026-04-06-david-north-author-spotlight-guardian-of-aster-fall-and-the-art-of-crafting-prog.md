@@ -12,7 +12,7 @@ featured: false
 
 ## Who Is David North?
 
-David North is the author of the *Guardian of Aster Fall* series, one of the most consistently well-reviewed crafting and progression LitRPG series in the genre. According to community data from LitRPGTools.com, *Battlefield Reclaimer* (Book 1) and *Moonlight Relic* (Book 3) both hold a perfect 5.0★ community rating. The series has reached the Amazon Top 100 Kindle Bestsellers list eight times, which puts North in rare company alongside names like Dakota Krout, Tao Wong, and Michael Chatfield.
+David North is the author of the *Guardian of Aster Fall* crafting and progression LitRPG series. The series has reached the Amazon Top 100 Kindle Bestsellers list eight times, which puts North in rare company alongside names like Dakota Krout, Tao Wong, and Michael Chatfield.
 
 Beyond *Guardian of Aster Fall*, North has expanded his creative footprint with *River of Fate*, a [xianxia cultivation series](/blog/what-is-cultivation-fiction), and *Wild Era*, a newer [progression fantasy](/blog/what-is-progression-fantasy) series also set in the Aster Fall universe. That's a writer who clearly loves his world and keeps finding new angles into it.
 
@@ -20,7 +20,7 @@ Beyond *Guardian of Aster Fall*, North has expanded his creative footprint with 
 
 David North's defining quality is intentionality. Where some LitRPG authors chase escalation — bigger numbers, faster leveling, louder action — North builds inward. His protagonist in *Guardian of Aster Fall* is a Reclaimer, a class centered on restoration and crafting rather than direct combat dominance. That premise is a quiet statement of authorial values: progression here means rebuilding something broken, not just destroying what stands in the way.
 
-His prose is clean and purposeful. He doesn't overload readers with system text, but when the stat screens and ability descriptions appear, they're integrated naturally — they mean something to the character and the reader simultaneously. Based on our analysis of reader feedback patterns across the LitRPGTools.com community, crafting-focused LitRPG consistently generates above-average engagement when the system feels *earned*, and North understands this intuitively.
+His prose is clean and purposeful. He doesn't overload readers with system text, but when the stat screens and ability descriptions appear, they're integrated naturally — they mean something to the character and the reader simultaneously. Crafting-focused LitRPG works when the system feels *earned*, and North understands this intuitively.
 
 His world-building in Aster Fall has the quality of something genuinely imagined rather than assembled from genre parts. The land itself feels depleted, damaged, and worth saving — which gives the crafting and restoration loops an emotional resonance you don't always get in the genre. Think of it as the difference between grinding for power and *caring* about what you're building.
 
@@ -36,7 +36,7 @@ These themes align him loosely with authors like Will Wight (in his commitment t
 
 ## What Is the Best Reading Order for Guardian of Aster Fall?
 
-The best entry point for new readers is *Battlefield Reclaimer*, Book 1 of *Guardian of Aster Fall*. It establishes the world, the Reclaimer class, and the emotional foundation of the series in a way that makes every subsequent book land harder. From there, read the series in publication order. According to reader ratings on LitRPGTools.com, the series maintains exceptional consistency across its run — this isn't a series that peaks early and fades.
+The best entry point for new readers is *Battlefield Reclaimer*, Book 1 of *Guardian of Aster Fall*. It establishes the world, the Reclaimer class, and the emotional foundation of the series in a way that makes every subsequent book land harder. From there, read the series in publication order. This isn't a series that peaks early and fades.
 
 If you've finished the main series and want more time in North's universe, *Wild Era* offers a fresh [progression fantasy](/blog/what-is-progression-fantasy) lens on the Aster Fall setting. And for readers drawn to cultivation mechanics, *River of Fate* is worth the detour.
 

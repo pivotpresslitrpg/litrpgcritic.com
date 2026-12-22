@@ -44,7 +44,7 @@ Three specific data points stand out from the sheet that demonstrate how deliber
 2. His "Override Engine" generates non-System mana, making him a structural anomaly the System cannot fully model — a clean mechanical explanation for why a Level 10 character can threaten Level 25+ opponents.
 3. His organic skills — Martial Arts at 10%, "The Lore" at 45% — are intentionally modest, grounding him despite supernatural stats and preventing the all-competent protagonist syndrome that plagues weaker entries in the genre.
 
-The authors' note about crunch management is also worth highlighting. Non-essential system content (post-combat XP gains, full ability descriptions) has been moved to dedicated chapters and appendices. This is smart genre craft. It's the approach readers of *He Who Fights With Monsters* by Jason Cheyne (Shirtaloon) will recognize — respect for readers who want the numbers without forcing them on readers who want the story. According to community feedback data from LitRPGTools.com, crunch-management is one of the top three factors cited by readers who abandon mid-series LitRPG — so this architectural choice has real retention implications.
+The authors' note about crunch management is also worth highlighting. Non-essential system content (post-combat XP gains, full ability descriptions) has been moved to dedicated chapters and appendices. This is smart genre craft. It's the approach readers of *He Who Fights With Monsters* by Jason Cheyne (Shirtaloon) will recognize — respect for readers who want the numbers without forcing them on readers who want the story.
 
 ---
 

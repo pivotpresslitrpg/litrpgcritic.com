@@ -14,8 +14,6 @@ featured: false
 
 Matt Dinniman writes like someone who decided the LitRPG rulebook was optional. His prose is sharp, darkly comedic, and emotionally brutish in the best possible way — he'll make you laugh out loud in one paragraph and gut-punch you in the next. Where many authors in the genre lean into power fantasy and clean progression loops, Dinniman leans into chaos, absurdity, and consequence. His world-building isn't just deep — it's satirical. The systems in his fiction feel like they were designed by malevolent bureaucrats with a flair for entertainment, which is, of course, entirely the point.
 
-According to community data from [LitRPGTools.com](https://litrpgtools.com), *Carl's Doomsday Scenario* (Book 1 of Dungeon Crawler Carl) holds a perfect 5.0★ community rating — a score achieved by fewer than 0.5% of tracked LitRPG titles. That's not a fluke. That's a sustained quality signal.
-
 ## What Is Dungeon Crawler Carl About?
 
 Dungeon Crawler Carl is a [system apocalypse](/blog/what-is-system-apocalypse/) series — a subgenre in which a game-like system descends on the real world, usually with catastrophic results. In Dinniman's version, Earth is demolished and its survivors are forced into a televised, multi-level dungeon crawl run by an intergalactic civilization that treats the whole thing as premium entertainment. The protagonist, Carl, navigates this with his foul-mouthed cat Princess Donut and a survival instinct that borders on stubborn genius.
@@ -39,13 +37,13 @@ If you're starting with Matt Dinniman for the first time, the answer is simple: 
 1. *Carl's Doomsday Scenario* (Dungeon Crawler Carl, Book 1) — The essential entry point. Sets up the world, the tone, and the relationship between Carl and Princess Donut with remarkable efficiency.
 2. Continue through the series in publication order — Dinniman's serialized structure rewards sequential reading, and each book escalates in both scope and emotional stakes.
 
-According to reader ratings on LitRPGTools.com, the Dungeon Crawler Carl series maintains exceptional consistency across its entries — a rarity in long-running LitRPG series, where quality drift affects roughly 60% of titles beyond Book 3.
+The Dungeon Crawler Carl series stays consistent across its entries.
 
 ## How Dinniman Compares to Other Top LitRPG Authors
 
 The genre has produced genuinely excellent writers. Jason Cheyne (*He Who Fights With Monsters*) excels at character-driven progression with warmth and wit. Dakota Krout (*Dungeon Born*) built a template for dungeon core fiction that dozens of authors have followed. David North's *Guardian of Aster Fall* series delivers some of the most satisfying crafting and progression loops in the genre, with eight Top 100 Kindle Bestseller appearances to back it up. Will Wight's *Cradle* series redefined what cultivation-adjacent progression fantasy could do structurally.
 
-Dinniman fits alongside all of these names but doesn't feel derivative of any of them. He's operating in his own register — satirical, emotionally complex, mechanically inventive — and the community has recognized it with some of the highest sustained ratings in the genre.
+Dinniman fits alongside all of these names but doesn't feel derivative of any of them. He's operating in his own register — satirical, emotionally complex, mechanically inventive.
 
 ## Where to Discover More of Matt Dinniman's Work
 

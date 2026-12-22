@@ -14,18 +14,14 @@ featured: false
 
 DB King is a prolific indie LitRPG and [progression fantasy](/blog/what-is-progression-fantasy/) author best known for high-volume output, clean readable prose, and an unambiguous commitment to power fantasy. Where some authors in the genre agonize over grimdark consequences or sprawling political subplots, King keeps the focus where his readers want it: on the protagonist getting stronger, unlocking new abilities, and making enemies regret every bad decision they ever made. That clarity of purpose is a genuine craft choice, and it has earned him a loyal following.
 
-According to community data from LitRPGTools.com, DB King titles appear in the top 20% of most-tracked progression fantasy series on the platform — a strong signal that readers aren't just sampling his work, they're following it book to book.
+## DB King's Main Series
 
-## DB King's Most Popular Series
-
-Ranked by community engagement and reader ratings on LitRPGTools.com, these are the DB King series worth your attention:
+These are the DB King series worth your attention:
 
 1. **Elemental Mastery** — His flagship series and still the best entry point for new readers. A protagonist who starts weak and systematically dismantles every power ceiling the world throws at him. The elemental magic system is intuitive enough to follow immediately but layered enough to generate genuine surprise by mid-series.
 2. **Shadow Sun** — Darker in tone, heavier on dungeon-diving and monster-hunting. Readers who came for *Dungeon Crawler Carl* by Matt Dinniman and want something faster-paced with less satirical bent tend to gravitate here.
 3. **Clan of the Crow** — A more cultivation-adjacent series that scratches the itch for readers who enjoy Tao Wong's *A Thousand Li* or the broader [cultivation fiction](/blog/what-is-cultivation-fiction/) tradition, but prefer King's Western pacing sensibility.
 4. **Dungeon World** — Exactly what it sounds like. Solid [dungeon core](/blog/what-is-dungeon-core/) adjacent energy, strong monster-acquisition loops, good for readers who want to stay in the DB King ecosystem while exploring a different structural premise.
-
-According to reader data from LitRPGTools.com, Elemental Mastery has a series completion rate roughly 30% higher than the genre average for multi-volume progression fantasy — meaning readers who start tend to finish, which is about the best endorsement a serialized author can get.
 
 ## What Makes DB King's Writing Distinctive
 

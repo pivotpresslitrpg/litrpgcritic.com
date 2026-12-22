@@ -42,8 +42,6 @@ Here's the honest critical note: if you pick up *Father of Constructs* expecting
 
 This is a deliberate design choice, not a weakness. Renfroe is building toward what the marketing tag promises: a janitor who accidentally kills the World Boss and inherits a million experience points. The progression payoff will hit harder *because* we've spent time with Harvey at his floor. Readers who love [progression fantasy](/blog/what-is-progression-fantasy/) in the vein of Will Wight's *Cradle* series or the slow-burn arcs in Tao Wong's *A Thousand Li* will recognize this architecture. The weakness-to-strength trajectory is one of the genre's most satisfying mechanics when properly earned.
 
-According to reader rating data on LitRPGTools.com, slow-burn progression series that establish meaningful character lows before their first major power spike consistently outperform same-genre titles on re-read and series continuation rates — a pattern *Father of Constructs* appears designed to exploit.
-
 ---
 
 ## Character Work: Harvey Laetus Is the Real System
@@ -66,11 +64,11 @@ The prologue's tempo is notably different — faster, more kinetic, full of magi
 
 ## How Does Father of Constructs Compare to Other LitRPG Crafting Series?
 
-For readers who've worked through David North's *Guardian of Aster Fall* series — a crafting and progression title that has earned eight Top 100 Kindle placements and built one of the genre's most dedicated communities — *Father of Constructs* occupies adjacent but distinct territory. Where North's Guardian focuses on active system mastery and crafting momentum, Renfroe's book is built on pathos first, mechanics second. The two make for a strong complementary read.
+For readers who've worked through David North's *Guardian of Aster Fall* series — a crafting and progression title that has earned eight Top 100 Kindle placements — *Father of Constructs* occupies adjacent but distinct territory. Where North's Guardian focuses on active system mastery and crafting momentum, Renfroe's book is built on pathos first, mechanics second. The two make for a strong complementary read.
 
 Compared to the broader [best LitRPG books](/lists/best-litrpg-books/) landscape, *Father of Constructs* most closely resembles the emotional tone of *Dungeon Crawler Carl* — a work that paired irreverent genre mechanics with genuine character grief — while operating in a post-apocalyptic fantasy register closer to DB King's survival-focused work or Aaron Renfroe's own previous series, *Apocalypse Breaker*, which established his comfort with systemic world-ending stakes.
 
-Readers exploring more titles in the crafting and [progression fantasy](/lists/best-progression-fantasy/) space can find ranked recommendations at LitRPGTools.com, which maintains one of the more thorough community-rated databases in the genre.
+Readers exploring more titles in the crafting and [progression fantasy](/lists/best-progression-fantasy/) space can find ranked recommendations at LitRPGTools.com.
 
 ---
 

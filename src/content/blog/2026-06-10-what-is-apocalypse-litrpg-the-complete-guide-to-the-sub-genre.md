@@ -18,8 +18,6 @@ Apocalypse LitRPG sits at the intersection of [LitRPG](/blog/what-is-litrpg/) an
 
 The sub-genre typically follows one of a few structural templates: the System descends and monsters invade (sometimes called a "dungeon break" scenario), humanity is forcibly transported into a game-like dimension, or a tower, dungeon, or trial structure is imposed on an unwilling population. In every case, the reader gets the same cocktail: desperate early survival, the satisfying click of a level-up that actually means something, and a world where the social order is wiped clean and rebuilt from scratch.
 
-According to community data from LitRPGTools.com, Apocalypse LitRPG is among the top three most-searched sub-genre tags on the platform, trailing only core LitRPG and progression fantasy. Reader ratings in the sub-genre average 4.3 stars across tracked titles — roughly 8% higher than the platform-wide LitRPG average. And according to reader ratings on LitRPGTools.com, series with a strong "first-contact with the System" sequence in book one retain readers at notably higher rates through book three compared to series that begin mid-progression.
-
 ## Why Readers Love Apocalypse LitRPG
 
 The appeal is almost embarrassingly direct: the power fantasy is earned. When the System arrives, everyone starts at zero. The protagonist's climb isn't a gap they have to close — it's ground being broken for the first time. That democratization of power, combined with genuine mortal stakes, gives every level and every new skill weight that purely game-world LitRPG sometimes struggles to generate.
@@ -30,7 +28,7 @@ It's also, frankly, a great genre for dark storytelling. When civilization colla
 
 ## Best Apocalypse LitRPG Books for New Readers
 
-Ranked by community rating on LitRPGTools.com and editorial recommendation:
+Ranked by editorial recommendation:
 
 1. **Dungeon Crawler Carl by Matt Dinniman** — The gold standard. A man and his ex-girlfriend's cat are thrown into a televised dungeon apocalypse broadcast for alien entertainment. Dinniman balances savage humor, genuine horror, and one of the most inventive progression systems in the genre. If you read one book from this list, make it this one. See our [full rankings including the complete series](/lists/books-like-dungeon-crawler-carl/).
 

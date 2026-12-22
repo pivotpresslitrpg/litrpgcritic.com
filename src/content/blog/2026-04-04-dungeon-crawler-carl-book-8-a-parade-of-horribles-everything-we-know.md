@@ -42,13 +42,9 @@ The title is worth dwelling on. "Parade of horribles" is a legal rhetorical devi
 
 ## The Anticipation Signal
 
-The data is unambiguous. Across every metric tracked on [LitRPGTools.com](https://litrpgtools.com):
+For the first time in the genre's history, anticipation for a LitRPG release is registering in mainstream literary media — *Variety*, *Slate*, genre-crossing outlets that have never covered a web-serial-origin book before.
 
-- **Series continuation rate:** DCC posts the highest in the catalog. Readers who finish Book 1 return at rates that make every other series look leaky.
-- **Pre-release discussion volume:** Currently outpacing anything in the comparable window before Books 6 and 7, which themselves outpaced anything before them.
-- **Crossover signal:** For the first time in the genre's history, anticipation for a LitRPG release is registering in mainstream literary media — *Variety*, *Slate*, genre-crossing outlets that have never covered a web-serial-origin book before.
-
-The mainstream crossover matters. *A Parade of Horribles* will be the first DCC release with meaningful non-endemic marketing reach. That changes the numbers. It doesn't change whether the book is good.
+The mainstream crossover matters. *A Parade of Horribles* will be the first DCC release with meaningful non-endemic marketing reach. It doesn't change whether the book is good.
 
 ---
 
@@ -76,4 +72,4 @@ The title suggests he knows exactly what he's doing.
 
 ---
 
-**Dungeon Crawler Carl #1-7** are available now on [LitRPGTools.com](https://litrpgtools.com) with full ratings, reviews, and community data. Book 8 releases May 12, 2026.
+**Dungeon Crawler Carl #1-7** are available now on [LitRPGTools.com](https://litrpgtools.com) with full ratings and reviews. Book 8 releases May 12, 2026.

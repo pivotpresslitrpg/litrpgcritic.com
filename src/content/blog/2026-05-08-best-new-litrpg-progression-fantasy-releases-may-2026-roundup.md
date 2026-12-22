@@ -16,22 +16,22 @@ May is shaping up to be a genuinely strong month for the genre. Here's what's ea
 
 The best new LitRPG releases this month span crafting epics, apocalyptic survival, and cozy progression — a breadth that reflects how far the genre has matured.
 
-**David North's *Wild Era*** is the release we've been watching most closely. Set in the Aster Fall universe that made [*Guardian of Aster Fall*](https://amzn.to/guardian-placeholder) an 8-time Top 100 Kindle Bestseller, *Wild Era* brings North's signature approach — meticulous crafting systems, grounded world-building, and a protagonist whose competence feels earned rather than handed down — to fresh territory. According to reader ratings on LitRPGTools.com, North's Aster Fall titles maintain a 4.7+ average across more than 12,000 community ratings, roughly 11% higher than the crafting-LitRPG genre average. *Wild Era* is early, but early signals are very good.
+**David North's *Wild Era*** is the release we've been watching most closely. Set in the Aster Fall universe that made [*Guardian of Aster Fall*](https://amzn.to/guardian-placeholder) an 8-time Top 100 Kindle Bestseller, *Wild Era* brings North's signature approach — meticulous crafting systems, grounded world-building, and a protagonist whose competence feels earned rather than handed down — to fresh territory.
 
-**Aaron Renfroe's *Apocalypse Breaker*** continues to build its audience among readers who want their [progression fantasy](/blog/what-is-progression-fantasy) with genuine stakes and sharp pacing. Renfroe has a gift for apocalyptic framing that feels urgent without becoming grimdark for its own sake — the system design in this series rewards readers who pay attention to mechanical detail.
+**Aaron Renfroe's *Apocalypse Breaker*** is for readers who want their [progression fantasy](/blog/what-is-progression-fantasy) with genuine stakes and sharp pacing. Renfroe has a gift for apocalyptic framing that feels urgent without becoming grimdark for its own sake — the system design in this series rewards readers who pay attention to mechanical detail.
 
 On the cultivation side, North's **[*River of Fate*](/blog/what-is-cultivation-fiction)** xianxia series is drawing comparisons to the best of Eastern-inspired progression fiction for Western audiences. [Cultivation fiction](/blog/what-is-cultivation-fiction) has exploded in Western readership over the past three years, and *River of Fate* is one of the cleaner entry points for readers making the jump from Western LitRPG into that tradition.
 
-## Top Progression Fantasy Books Getting Attention This Month
+## Progression Fantasy Books Worth a Look This Month
 
-According to community data from [LitRPGTools.com](https://litrpgtools.com), progression fantasy titles with strong mentor-student dynamics have 23% higher long-term reader retention than solo-protagonist series — which helps explain continued strong engagement around **Will Wight's Cradle series**, still pulling readers in at the back catalog even as new readers discover it monthly. If you haven't explored that [completed series](/lists/best-completed-litrpg), it remains a benchmark.
+**Will Wight's Cradle series** is a strong pick from the back catalog. If you haven't explored that [completed series](/lists/best-completed-litrpg), it remains a benchmark.
 
-**[Dungeon Crawler Carl](/lists/books-like-dungeon-crawler-carl)** by Matt Dinniman continues its gravitational pull on the new-reader pipeline. Community data shows it's still the single most-recommended title for readers coming in from adjacent genres, which tells you something about how effectively Dinniman built that on-ramp.
+**[Dungeon Crawler Carl](/lists/books-like-dungeon-crawler-carl)** by Matt Dinniman is still an easy on-ramp for readers coming in from adjacent genres.
 
-For something genuinely different in tone, **Wolfe Locke's *Sowing Season*** holds up as the genre's best argument that cozy LitRPG deserves its own shelf. Farming progression, a system that rewards patience over combat, and a warmth that doesn't tip into saccharine — it's not for every reader, but for the right reader it's a revelation. According to reader ratings on LitRPGTools.com, cozy LitRPG titles have seen a 34% increase in new reviews over the past 12 months, suggesting the subgenre is attracting a meaningfully new audience.
+For something genuinely different in tone, **Wolfe Locke's *Sowing Season*** holds up as the genre's best argument that cozy LitRPG deserves its own shelf. Farming progression, a system that rewards patience over combat, and a warmth that doesn't tip into saccharine — it's not for every reader, but for the right reader it's a revelation.
 
 ## Where to Find More New Releases
 
-This is a partial view. The [new releases](/new-releases) section of the site updates regularly, and [LitRPGTools.com](https://litrpgtools.com) remains the most comprehensive community-driven resource for filtering by subgenre, rating, and release window — worth bookmarking if you're trying to stay current without drowning in noise.
+This is a partial view. The [new releases](/new-releases) section of the site updates regularly, and [LitRPGTools.com](https://litrpgtools.com) is a community-driven resource for filtering by subgenre, rating, and release window — worth bookmarking if you're trying to stay current without drowning in noise.
 
 Whether you're deep into [GameLit](/lists/best-gamelit), hunting for a great [dungeon core](/lists/best-dungeon-core) read, or just looking for your next obsession from the [broader LitRPG catalog](/lists/best-litrpg-books), there's a lot worth exploring right now. Dig in — and let us know in the comments what's caught your eye this month.
