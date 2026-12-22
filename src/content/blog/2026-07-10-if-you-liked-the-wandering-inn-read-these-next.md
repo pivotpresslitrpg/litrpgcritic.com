@@ -8,7 +8,7 @@ tags: ["LitRPG", "progression fantasy", "The Wandering Inn", "books like", "reco
 featured: false
 ---
 
-[LitRPG]((/blog/what-is-litrpg/)) is a genre defined by game-like mechanics embedded in narrative fiction — characters gain levels, assign stats, and grow through structured systems. At its best, it is characterized by deep progression arcs, immersive world-building, and character relationships that make you feel genuinely invested in outcomes.
+[LitRPG](/blog/what-is-litrpg/) is a genre defined by game-like mechanics embedded in narrative fiction — characters gain levels, assign stats, and grow through structured systems. At its best, it is characterized by deep progression arcs, immersive world-building, and character relationships that make you feel genuinely invested in outcomes.
 
 The Wandering Inn sits at the apex of that "best." Pirateaba's sprawling, endlessly inventive web serial — now one of the longest works of fiction in the English language — built its reputation on a peculiar kind of intimacy. Erin Solstice doesn't conquer the world; she runs an inn, collects misfits, and somehow changes everything around her through sheer force of personality. If you've finished what's available and you're staring at the wall wondering what to read next, this list is for you.
 

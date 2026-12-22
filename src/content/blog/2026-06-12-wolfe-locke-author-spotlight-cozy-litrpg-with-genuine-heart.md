@@ -8,7 +8,7 @@ tags: ["Wolfe Locke", "cozy LitRPG", "progression fantasy", "Sowing Season", "Ma
 featured: false
 ---
 
-[LitRPG]((/blog/what-is-litrpg/) is a genre defined by game-like mechanics — stats, levels, skill systems — embedded within a narrative framework. It is characterized by measurable character progression, transparent power systems, and the satisfying feedback loop of growth made visible. Within that broad definition, Wolfe Locke has carved out a distinctive corner: stories that keep those mechanical bones intact while wrapping them in warmth, community, and the quiet pleasures of building something that lasts.
+[LitRPG](/blog/what-is-litrpg/) is a genre defined by game-like mechanics — stats, levels, skill systems — embedded within a narrative framework. It is characterized by measurable character progression, transparent power systems, and the satisfying feedback loop of growth made visible. Within that broad definition, Wolfe Locke has carved out a distinctive corner: stories that keep those mechanical bones intact while wrapping them in warmth, community, and the quiet pleasures of building something that lasts.
 
 If you're tired of apocalypse-level stakes and protagonists who punch their way through every problem, Wolfe Locke might be exactly the author you've been missing.
 

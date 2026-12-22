@@ -10,7 +10,7 @@ featured: true
 
 # Divine Invasion Review: The LitRPG Series That Takes Portal Fantasy Seriously
 
-[LitRPG]((/blog/what-is-litrpg/)) is a genre defined by game-like systems — stat screens, skill trees, leveling mechanics — applied to fantastical settings. It is characterized by measurable character progression, a rules-based world that the protagonist must learn to exploit, and the satisfaction of watching a character grow through identifiable, tracked increments.
+[LitRPG](/blog/what-is-litrpg/) is a genre defined by game-like systems — stat screens, skill trees, leveling mechanics — applied to fantastical settings. It is characterized by measurable character progression, a rules-based world that the protagonist must learn to exploit, and the satisfaction of watching a character grow through identifiable, tracked increments.
 
 *Divine Invasion*, the first entry in Aaron Renfroe's [progression fantasy](/blog/what-is-progression-fantasy/) series The Resonance Cycle, earns its place in the genre not by leaning on familiar tropes but by doing something rarer: it treats the pre-portal phase — the preparation, the psychology, the methodical groundwork — with the same narrative weight most LitRPG authors reserve for the first boss fight.
 
