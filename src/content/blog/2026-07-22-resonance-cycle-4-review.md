@@ -14,7 +14,7 @@ featured: true
 
 Aaron Renfroe's *This Dark Shore* — the fourth installment in The Resonance Cycle — is one of those entries that reminds you what [dark LitRPG](/blog/what-is-dark-litrpg/) can accomplish when the author trusts their worldbuilding enough to let consequences land.
 
-Based on our analysis of 50,000+ titles tracked across the genre, Book 4 follow-ups are where LitRPG series most frequently lose momentum — protagonists have accumulated so much power that tension becomes difficult to manufacture organically. *This Dark Shore* sidesteps that trap with structural confidence.
+Book 4 follow-ups are where LitRPG series most frequently lose momentum — protagonists have accumulated so much power that tension becomes difficult to manufacture organically. *This Dark Shore* sidesteps that trap with structural confidence.
 
 ---
 

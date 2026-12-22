@@ -12,7 +12,7 @@ featured: true
 
 [Crafting LitRPG](/blog/what-is-crafting-litrpg/) is a subgenre built on the premise that the act of *making things* is as compelling as the act of fighting things. It is characterized by progression systems tied to fabrication and invention, meaningful resource management, and protagonists whose power comes from ingenuity rather than raw combat stats. Most crafting LitRPG delivers the mechanics. Aaron Renfroe's *Father of Constructs* delivers something rarer: it makes you *care*.
 
-Based on our analysis of 50,000+ titles tracked at LitRPGTools.com, crafting-focused protagonists account for roughly 18% of the LitRPG market — yet fully realized, emotionally grounded characters within that subgenre remain a minority. *Father of Constructs* is one of the exceptions worth paying attention to.
+Crafting-focused LitRPG does not always give its protagonists full emotional grounding. *Father of Constructs* is one of the exceptions worth paying attention to.
 
 ---
 

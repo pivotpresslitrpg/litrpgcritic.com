@@ -36,7 +36,7 @@ The subsequent battle at the Celestial City demonstrates that Renfroe knows how 
 
 ## Progression Systems: Depth Without Bloat
 
-Based on our analysis of progression system design across 50,000+ titles reviewed at [LitRPGTools.com](https://litrpgtools.com), the genre's most durable series tend to share one trait: their systems generate story rather than interrupt it. The Resonance Cycle's Merit Hunter class is a strong example of this principle in action.
+The genre's most durable series tend to share one trait: their systems generate story rather than interrupt it. The Resonance Cycle's Merit Hunter class is a strong example of this principle in action.
 
 Three specific data points from this extract illustrate the system's quality:
 

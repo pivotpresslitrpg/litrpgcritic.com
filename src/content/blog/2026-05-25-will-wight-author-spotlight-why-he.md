@@ -12,7 +12,7 @@ featured: false
 
 ## Who Is Will Wight?
 
-Will Wight is the author of the *Cradle* series, the *Traveler's Gate* trilogy, and *The Willows* series, and he's arguably the author who put self-published progression fantasy on the mainstream map. Based on our analysis of 50,000+ titles tracked across the genre, *Cradle* consistently ranks among the top five most-recommended progression fantasy series in Western fiction — and with good reason. According to community data from LitRPGTools.com, the *Cradle* series carries reader ratings approximately 18% higher than the progression fantasy genre average, a gap that holds steady across all twelve mainline volumes.
+Will Wight is the author of the *Cradle* series, the *Traveler's Gate* trilogy, and *The Willows* series, and he's arguably the author who put self-published progression fantasy on the mainstream map. *Cradle* is easy to recommend, and with good reason. According to community data from LitRPGTools.com, the *Cradle* series carries reader ratings approximately 18% higher than the progression fantasy genre average, a gap that holds steady across all twelve mainline volumes.
 
 What separates Wight from his peers isn't just that his books are popular. It's that they're *precise*. Every element — the advancement system, the character motivations, the world's power hierarchy — feels deliberately engineered to deliver maximum satisfaction.
 

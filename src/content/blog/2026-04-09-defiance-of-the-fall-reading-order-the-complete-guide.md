@@ -19,7 +19,7 @@ faq:
     a: "Yes. All published volumes of Defiance of the Fall are available on Kindle Unlimited as of April 2026. Audiobook editions are available on Audible."
 ---
 
-Defiance of the Fall is 16 books deep. It started on Royal Road in 2021 with over 20 million views before most of the genre knew the author's name. Based on our tracking of reader engagement across 50,000+ series on LitRPGTools.com, it consistently ranks in the top 5 most-followed ongoing system apocalypse series — competing directly with Dungeon Crawler Carl and Primal Hunter for long-term reader retention.
+Defiance of the Fall is 16 books deep. It started on Royal Road in 2021 with over 20 million views before most of the genre knew the author's name.
 
 This is the definitive reading order. No skipping, no alternate entry points.
 

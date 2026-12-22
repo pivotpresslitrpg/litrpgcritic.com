@@ -10,7 +10,7 @@ featured: false
 
 [LitRPG](../what-is-litrpg/) is a genre where characters gain measurable power through game-like systems — levels, stats, skills, and class progressions visible to both character and reader. It is characterized by explicit numerical progression, meaningful build choices, and the satisfying feedback loop of earned power growth.
 
-The Primal Hunter by Asbjørn Sfj sits comfortably at the intersection of [system apocalypse](../what-is-system-apocalypse/) and hardcore progression fantasy. Jake Holloway is a lone predator who leans hard into a primal, instinct-driven playstyle — and the series rewards readers who love watching a protagonist carve his own path through a brutal, system-governed world. Based on our analysis of 50,000+ titles in the LitRPG space, books that combine solo power fantasy with deep skill-tree mechanics consistently rank among the highest-rated in the genre.
+The Primal Hunter by Asbjørn Sfj sits comfortably at the intersection of [system apocalypse](../what-is-system-apocalypse/) and hardcore progression fantasy. Jake Holloway is a lone predator who leans hard into a primal, instinct-driven playstyle — and the series rewards readers who love watching a protagonist carve his own path through a brutal, system-governed world.
 
 According to community data from LitRPGTools.com, The Primal Hunter appears in over 78% of "recommend me something like this" threads for system apocalypse fiction — making it one of the genre's most-requested anchor titles for similar reads.
 

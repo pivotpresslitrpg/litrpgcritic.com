@@ -10,7 +10,7 @@ featured: false
 
 [LitRPG](/blog/what-is-litrpg/) is a subgenre of fantasy and science fiction in which characters navigate worlds governed by explicit game-like mechanics — levels, skills, stats, and system notifications. It is characterized by numerical character progression, interface-style storytelling elements, and narratives where mechanical mastery is inseparable from plot and character growth.
 
-May has delivered a genuinely strong slate. Based on our analysis of 50,000+ titles tracked across the genre, months that follow major Kindle Unlimited catalog refreshes tend to produce outsized debuts from mid-tier authors finally ready to break through — and that's exactly what we're seeing. Here's what's earning attention right now.
+May has delivered a genuinely strong slate. Here's what's earning attention right now.
 
 ## Best New LitRPG Releases This Month
 

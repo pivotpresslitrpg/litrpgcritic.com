@@ -12,7 +12,7 @@ featured: false
 
 ## Best New LitRPG Releases This Week
 
-The most compelling new releases this week span apocalyptic survival, crafting progression, and comedic slice-of-life — a reminder of how broad this genre has become. Based on our analysis of 50,000+ titles tracked through the LitRPG Critic database, releases that blend strong system design with distinct narrative voice tend to hold reader attention across a full series far better than mechanics-first entries.
+The most compelling new releases this week span apocalyptic survival, crafting progression, and comedic slice-of-life — a reminder of how broad this genre has become. Releases that blend strong system design with distinct narrative voice usually make for better series than mechanics-first entries.
 
 **Punish The System: Book 1** by Cassius Lange (LitForge Press) is the week's most interesting debut. The premise — a protagonist actively working against the logic of the system itself rather than optimizing within it — is a structural inversion that the genre doesn't attempt often enough. According to community data from [LitRPGTools.com](https://litrpgtools.com), system-rebellion narratives in the apocalyptic subgenre have a 23% higher completion rate among readers than standard integration stories, suggesting the premise has genuine staying power. If the execution matches the concept, this could be a sleeper hit.
 

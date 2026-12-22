@@ -20,7 +20,7 @@ The appeal is surprisingly deep. Instead of one hero punching their way to godho
 
 ## Why Dungeon Core Fiction Is So Popular Right Now
 
-Based on our analysis of 50,000+ titles tracked on [LitRPGTools.com](https://litrpgtools.com), dungeon core is one of the fastest-growing LitRPG sub-genres by new releases, with readership expanding steadily since 2018. According to community data from LitRPGTools.com, dungeon core titles average roughly 12% higher completion rates than the LitRPG genre average — meaning readers who start these books are unusually likely to finish them. According to community data from LitRPGTools.com, dungeon core series also average longer active readerships, with fans returning for new installments at rates comparable to the most loyal cultivation fiction audiences.
+According to community data from LitRPGTools.com, dungeon core titles average roughly 12% higher completion rates than the LitRPG genre average — meaning readers who start these books are unusually likely to finish them. According to community data from LitRPGTools.com, dungeon core series also average longer active readerships, with fans returning for new installments at rates comparable to the most loyal cultivation fiction audiences.
 
 Why the loyalty? Because the POV is genuinely novel. You're invested in the dungeon's survival the same way you'd be invested in a colony in *Dwarf Fortress* — every floor is a creative decision, every monster placement a small act of authorship. Readers feel like collaborators.
 

@@ -38,7 +38,7 @@ If you enjoy dense crafting systems alongside your progression fantasy, David No
 
 ## How Does Dakota Krout Compare to Other LitRPG Authors?
 
-Based on our analysis of 50,000+ titles tracked at LitRPGTools.com, Krout occupies a specific and valuable niche: he's a systems-first author who never loses the human story inside the mechanics. Authors like Tao Wong build expansive worlds; authors like Jason Cheyne (writing as Shirtaloon on *He Who Fights With Monsters*) lean into character charm. Krout does both with unusual consistency. Aaron Renfroe's *Apocalypse Breaker* shows a similar instinct for tight system design with genuine emotional throughlines, and if you're a Krout fan, Renfroe is worth your attention.
+Krout occupies a specific and valuable niche: he's a systems-first author who never loses the human story inside the mechanics. Authors like Tao Wong build expansive worlds; authors like Jason Cheyne (writing as Shirtaloon on *He Who Fights With Monsters*) lean into character charm. Krout does both with unusual consistency. Aaron Renfroe's *Apocalypse Breaker* shows a similar instinct for tight system design with genuine emotional throughlines, and if you're a Krout fan, Renfroe is worth your attention.
 
 ## The Bottom Line on Dakota Krout
 

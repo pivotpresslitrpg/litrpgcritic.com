@@ -12,7 +12,7 @@ featured: false
 
 The Wandering Inn sits at the apex of that "best." Pirateaba's sprawling, endlessly inventive web serial — now one of the longest works of fiction in the English language — built its reputation on a peculiar kind of intimacy. Erin Solstice doesn't conquer the world; she runs an inn, collects misfits, and somehow changes everything around her through sheer force of personality. If you've finished what's available and you're staring at the wall wondering what to read next, this list is for you.
 
-Based on our analysis of 50,000+ titles in the [LitRPGTools.com](https://litrpgtools.com) database, readers who rate The Wandering Inn highly share a strong preference for expansive world-building, ensemble casts, and progression systems that feel organic rather than mechanical. According to community data from LitRPGTools.com, The Wandering Inn has a 94% recommendation rate — roughly 30% higher than the genre average for web serial adaptations.
+Readers who love The Wandering Inn will likely want expansive world-building, ensemble casts, and progression systems that feel organic rather than mechanical. According to community data from LitRPGTools.com, The Wandering Inn has a 94% recommendation rate — roughly 30% higher than the genre average for web serial adaptations.
 
 ## What Books Are Most Similar to The Wandering Inn?
 

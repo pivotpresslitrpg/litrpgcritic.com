@@ -10,8 +10,6 @@ featured: false
 
 [Dungeon Crawler Carl](/lists/books-like-dungeon-crawler-carl) is not a subtle series. It announces itself loudly, it earns your investment through sheer force of character, and by book two it has you rearranging your reading schedule around it. If you haven't started yet, or if you're trying to figure out where a new reader should enter, this is the complete guide.
 
-Based on our analysis of 50,000+ titles tracked on [LitRPGTools.com](https://litrpgtools.com), Dungeon Crawler Carl holds one of the top ten series completion rates in the entire LitRPG catalog — meaning readers who start it finish it at an unusually high rate, and return for the next entry at rates that outpace nearly every comparable series. That tells you something important before you've read a single page.
-
 ---
 
 ## What Is Dungeon Crawler Carl?

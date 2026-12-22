@@ -44,8 +44,6 @@ Three specific design choices stand out:
 2. **The glass scale armor** — Harvey's use of amorphous solid physics to make esoteric replication work is the kind of applied-science reasoning that rewards attentive readers.
 3. **The Swarm Destroyer template** — acquired by defeating a World Boss, this template integrates organically into Harvey's insectoid class identity rather than feeling like a bolted-on power spike.
 
-Based on our analysis of 50,000+ titles tracked across the genre, progression systems that ground supernatural abilities in internally consistent material science consistently rank among the top factors readers cite when recommending crafting LitRPG to others.
-
 ---
 
 ## Character Development: The Apprentice Earns Her Moment

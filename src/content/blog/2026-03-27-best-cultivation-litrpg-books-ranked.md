@@ -12,8 +12,6 @@ featured: false
 
 The overlap with [LitRPG](/blog/what-is-litrpg/) is meaningful but not total. Pure cultivation fiction typically omits the stat-screen interface — progression is felt through narrative rather than quantified in character sheets. The best hybrid titles, however, layer cultivation-style power escalation onto explicit game-mechanical systems with results that rank among the most satisfying reading experiences in the genre.
 
-Based on our analysis of 50,000+ titles tracked on [LitRPGTools.com](https://litrpgtools.com), cultivation-adjacent progression fiction consistently produces the highest series completion rates in the entire LitRPG ecosystem — meaning once readers commit to a cultivation series, they finish it. The investment pays off.
-
 Here are the best cultivation novels worth your time, ranked.
 
 ---

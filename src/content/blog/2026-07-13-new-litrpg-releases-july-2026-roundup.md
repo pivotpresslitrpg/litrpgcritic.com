@@ -8,7 +8,7 @@ tags: ["LitRPG", "progression fantasy", "new releases", "cultivation", "isekai",
 featured: false
 ---
 
-[LitRPG]((/blog/what-is-litrpg/) is a genre defined by characters who level up, acquire skills, and navigate game-like systems as a core narrative mechanic. It is characterized by explicit stat screens, structured progression hierarchies, and world-building in which the rules of the system carry genuine dramatic weight. Based on our analysis of 50,000+ titles tracked across the genre, July 2026 is shaping up to be one of the stronger mid-year release windows in recent memory — with standouts across cultivation comedy, [base-building](/blog/what-is-base-building-litrpg/), and [isekai](/blog/what-is-isekai/) fiction.
+[LitRPG](/blog/what-is-litrpg/) is a genre defined by characters who level up, acquire skills, and navigate game-like systems as a core narrative mechanic. It is characterized by explicit stat screens, structured progression hierarchies, and world-building in which the rules of the system carry genuine dramatic weight. July 2026 is shaping up to be one of the stronger mid-year release windows in recent memory — with standouts across cultivation comedy, [base-building](/blog/what-is-base-building-litrpg/), and [isekai](/blog/what-is-isekai/) fiction.
 
 ## Best New LitRPG Books This Month
 

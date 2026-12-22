@@ -12,7 +12,7 @@ featured: false
 
 ## What Are the Best New LitRPG Releases This Month?
 
-The best new LitRPG releases this month span cyberpunk dystopias, vampire power fantasy, eldritch horror comedy, and apocalypse survival — a strong reminder that the genre's mechanical core is flexible enough to carry almost any setting. Based on our analysis of 50,000+ titles tracked across the community, April continues a trend we've observed since early 2025: readers are gravitating toward hybrid-genre entries that use LitRPG systems to deepen genre fiction rather than define it wholesale.
+The best new LitRPG releases this month span cyberpunk dystopias, vampire power fantasy, eldritch horror comedy, and apocalypse survival — a strong reminder that the genre's mechanical core is flexible enough to carry almost any setting. April leans toward hybrid-genre entries that use LitRPG systems to deepen genre fiction rather than define it wholesale.
 
 The release that's generated the most early buzz is **Welcome to the Blast: A Cyberpunk Adventure** by Plum Parrot, the first book in the Neon Dust series. Plum Parrot has built a loyal following for tight, kinetic prose and systems that feel genuinely integrated rather than bolted on, and early community response suggests this cyberpunk outing delivers both. If you've been waiting for a [GameLit](/lists/best-gamelit) title that takes the genre somewhere visually distinct, this one is worth jumping on early.
 

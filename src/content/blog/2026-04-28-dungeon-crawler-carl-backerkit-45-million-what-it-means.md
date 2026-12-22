@@ -29,8 +29,6 @@ Crowdfunding campaigns succeed at all kinds of numbers. $4.5 million is not a "p
 
 Readers buy books. Fans back campaigns. The distinction matters because fans are building something — an identity, a community, a relationship with a property that extends beyond the next volume. According to community data from [LitRPGTools.com](https://litrpgtools.com), Dungeon Crawler Carl consistently scores at or near the top of the platform's engagement metrics not just for ratings, but for review depth, list placements, and re-read behavior. That's a fandom, not just a readership. The BackerKit is what a fandom with $4.5 million looks like.
 
-For context: based on our analysis of 50,000+ titles in the LitRPG and progression fantasy catalog, approximately 3-4 series at any given time have the community depth to support ancillary product campaigns at meaningful scale. DCC just validated that claim at a level that's difficult to overstate.
-
 ## The Franchise Architecture Is Now Real
 
 Three things were true about Dungeon Crawler Carl simultaneously as of mid-April 2026:

@@ -19,8 +19,6 @@ faq:
 
 The Primal Hunter is, as of March 2026, one of the most prolific active LitRPG series in the market. Zogarth has published 15 books in roughly four years — a pace that would be remarkable from any author, and is extraordinary given the consistent quality signal the series has maintained across its run.
 
-Based on our analysis of 50,000+ titles tracked on [LitRPGTools.com](https://litrpgtools.com), The Primal Hunter holds one of the highest series continuation rates in the genre: readers who finish Book 1 come back for Books 2, 3, and beyond at rates that put it in the same tier as Dungeon Crawler Carl and He Who Fights with Monsters. That's meaningful data about what the series delivers.
-
 This guide gives you the reading order, arc structure, and what to expect from each phase of the series.
 
 ---

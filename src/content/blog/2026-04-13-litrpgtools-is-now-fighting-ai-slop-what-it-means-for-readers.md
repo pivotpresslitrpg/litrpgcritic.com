@@ -25,7 +25,7 @@ Amazon's self-publishing infrastructure is, by design, open to anyone. That open
 
 The pattern is consistent: a new author publishes 5-8 books in a month, each under 80 pages, priced at $0.99-$1.99, with keyword-stuffed titles and descriptions that sound like they were written by a prompt template. No author photo. No social presence. No Amazon reviews from real readers. The books exist to harvest page reads and appear in automated recommendation systems.
 
-Based on our analysis of over 50,000 titles tracked on LitRPGTools.com, this is not a marginal issue. The signal-to-noise ratio in certain subgenre searches — particularly apocalyptic LitRPG and dungeon core — has degraded significantly over the past 18 months.
+This is not a marginal issue. The signal-to-noise ratio in certain subgenre searches — particularly apocalyptic LitRPG and dungeon core — has degraded significantly over the past 18 months.
 
 ## How LitRPGTools.com's Slop Detection Works
 

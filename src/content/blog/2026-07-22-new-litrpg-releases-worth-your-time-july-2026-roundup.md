@@ -10,7 +10,7 @@ featured: false
 
 [LitRPG](/blog/what-is-litrpg/) is a subgenre of speculative fiction in which characters experience the world through game-like systems — stat screens, level-ups, skill trees, and quantified power. It is characterized by explicit numerical progression, a tight feedback loop between effort and reward, and a narrative structure that makes growth feel tangible and earned.
 
-Based on our analysis of 50,000+ titles tracked across the genre, July 2026 is shaping up to be a strong month for readers who like their progression systems either punishing or sprawling. Here's what we're watching.
+July 2026 is shaping up to be a strong month for readers who like their progression systems either punishing or sprawling. Here's what we're watching.
 
 ## Best New LitRPG Releases This Month
 

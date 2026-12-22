@@ -14,8 +14,6 @@ featured: false
 
 Matt Dinniman is the author of the *Dungeon Crawler Carl* series, widely regarded as one of the defining works of modern LitRPG. His background includes years of writing across different genres before landing in LitRPG, and that cross-genre experience shows. He writes with a novelist's instinct for character and a game designer's obsession with systemic coherence — a combination that's rarer than it should be in this space.
 
-Based on our analysis of 50,000+ titles tracked across the LitRPG community, *Dungeon Crawler Carl* consistently ranks among the top five most-recommended series for readers new to the genre.
-
 ## What Makes Dungeon Crawler Carl So Good?
 
 *Dungeon Crawler Carl* is the best entry point to Matt Dinniman's work, and it earns that position on nearly every front. The premise — Earth is demolished by an alien civilization, and the surviving humans are forced to compete in a televised, dungeon-crawling death sport watched by the rest of the universe — sounds like pulp setup. In Dinniman's hands, it becomes something sharper.

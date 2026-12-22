@@ -12,7 +12,7 @@ featured: false
 
 ## Who Is David North?
 
-David North is the author behind the *Guardian of Aster Fall* series, a flagship [crafting LitRPG](/blog/what-is-crafting-litrpg/) and progression fantasy series that has reached Amazon's Top 100 Kindle Bestsellers eight times. According to community data from [LitRPGTools.com](https://litrpgtools.com), both *World Seal* and *Silver Stars* — the first two entries in the *Guardian of Aster Fall* series — hold perfect 5.0-star ratings from community reviewers, placing them among the highest-rated crafting LitRPG titles tracked on the platform. Based on our analysis of 50,000+ titles in the LitRPG and progression fantasy space, a 5.0-star community rating sustained across multiple volumes is exceptionally rare. North has achieved it twice in the same series.
+David North is the author behind the *Guardian of Aster Fall* series, a flagship [crafting LitRPG](/blog/what-is-crafting-litrpg/) and progression fantasy series that has reached Amazon's Top 100 Kindle Bestsellers eight times. According to community data from [LitRPGTools.com](https://litrpgtools.com), both *World Seal* and *Silver Stars* — the first two entries in the *Guardian of Aster Fall* series — hold perfect 5.0-star ratings from community reviewers, placing them among the highest-rated crafting LitRPG titles tracked on the platform.
 
 That's not an accident. It's a signal of a writer who understands his audience at a structural level.
 

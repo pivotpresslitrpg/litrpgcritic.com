@@ -36,7 +36,7 @@ The dedication to anime and action cinema from the 90s and early 2000s is not ju
 
 ## Progression System: Intentional Design, Not Slot-Machine Fantasy
 
-Based on our analysis of [50,000+ titles tracked on LitRPGTools.com](https://litrpgtools.com), the most common failure mode in LitRPG openers is a progression system that feels either arbitrary or inflated — stats that exist to make the protagonist feel powerful rather than to create genuine mechanical tension.
+The most common failure mode in LitRPG openers is a progression system that feels either arbitrary or inflated — stats that exist to make the protagonist feel powerful rather than to create genuine mechanical tension.
 
 *Spite the Dark* avoids both traps. Kaden's starting character sheet is notably **grounded**: Strength 14, Discipline 17, Intuition 8. These numbers tell a story before the narrative does — this is a man of extraordinary self-control and physical capability who trusts instinct less than training. His Charisma and Diplomacy scores are low. He is not a hero built for coalition-building. He is a weapon.
 

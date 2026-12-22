@@ -8,7 +8,7 @@ tags: ["new releases", "LitRPG", "progression fantasy", "crafting LitRPG", "xian
 featured: false
 ---
 
-[LitRPG is a fiction genre in which characters experience game-like systems — levels, stats, skills, and notifications — as a literal part of their world.](/blog/what-is-litrpg/) It is characterized by quantified character progression, strategic decision-making within rule-bound systems, and a core power fantasy anchored in earned advancement. Based on our analysis of 50,000+ titles catalogued in the genre, the quality ceiling has never been higher — and this month's releases are a strong argument for that claim.
+[LitRPG is a fiction genre in which characters experience game-like systems — levels, stats, skills, and notifications — as a literal part of their world.](/blog/what-is-litrpg/) It is characterized by quantified character progression, strategic decision-making within rule-bound systems, and a core power fantasy anchored in earned advancement. The quality ceiling has never been higher — and this month's releases are a strong argument for that claim.
 
 ## Best New LitRPG Books This Month
 

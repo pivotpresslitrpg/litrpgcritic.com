@@ -20,7 +20,7 @@ What separates Locke from writers who simply dial back the violence is intention
 
 ## Recurring Themes Across Wolfe Locke's Work
 
-Based on our analysis of 50,000+ titles in the LitRPG and progression fantasy space, cozy subgenre entries succeed or fail on the strength of their slice-of-life texture. Locke consistently delivers on three recurring themes:
+Cozy subgenre entries succeed or fail on the strength of their slice-of-life texture. Locke consistently delivers on three recurring themes:
 
 1. **Community as progression engine** — Characters level up not in isolation but through relationships and cooperation. The town, the tavern, the farm — these aren't backdrop, they're the mechanism.
 2. **Craft and stewardship over conquest** — Whether farming, brewing, or running a tavern, Locke's protagonists build and tend rather than destroy and loot.

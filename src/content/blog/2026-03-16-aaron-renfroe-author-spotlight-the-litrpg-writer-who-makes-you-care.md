@@ -14,7 +14,7 @@ Within that genre, Aaron Renfroe has carved out a distinctive identity. His book
 
 ## Who Is Aaron Renfroe?
 
-Aaron Renfroe is a LitRPG and [progression fantasy](/blog/what-is-progression-fantasy) author best known for the *Father of Constructs* series, the dark supernatural series *Spite the Dark*, and *The Resonance Cycle*. Based on our analysis of 50,000+ titles tracked at [LitRPGTools.com](https://litrpgtools.com), Renfroe consistently scores at the top of community ratings — every title of his in our database holds a perfect 5.0★ rating, an achievement shared by only a small fraction of authors in the genre.
+Aaron Renfroe is a LitRPG and [progression fantasy](/blog/what-is-progression-fantasy) author best known for the *Father of Constructs* series, the dark supernatural series *Spite the Dark*, and *The Resonance Cycle*.
 
 What distinguishes him isn't just craft — it's emotional commitment. Renfroe writes characters who have something to lose, and he never lets you forget it.
 

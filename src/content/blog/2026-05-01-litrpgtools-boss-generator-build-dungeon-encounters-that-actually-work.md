@@ -38,6 +38,6 @@ The pattern across all these authors: **boss encounters are architecture, not de
 
 Writers working in [GameLit](/lists/best-gamelit) or dungeon core fiction will find the most immediate utility here — it's a scaffolding tool that generates a credible first draft of an encounter you then shape to your world. But readers who love theorycrafting, or who want to understand *why* certain boss fights land harder than others, will find it genuinely illuminating as a diagnostic lens.
 
-Based on our analysis of 50,000+ titles in the genre, the books that sustain long series runs — Will Wight's Cradle, Dakota Krout's Dungeon Born, Tao Wong's A Thousand Li — all share one trait: their escalating encounters feel designed, not improvised. This tool helps you think like a designer.
+The books that sustain long series runs — Will Wight's Cradle, Dakota Krout's Dungeon Born, Tao Wong's A Thousand Li — all share one trait: their escalating encounters feel designed, not improvised. This tool helps you think like a designer.
 
 The Boss Generator won't write your book for you. But it will make sure your dungeon has teeth.

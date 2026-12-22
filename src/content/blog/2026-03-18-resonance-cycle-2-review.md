@@ -10,7 +10,7 @@ featured: true
 
 [LitRPG is a genre defined by characters who level up, earn skills, and navigate game-like systems within a narrative framework.](/blog/what-is-litrpg/) It is characterized by visible stat progression, ability acquisition, and the deliberate use of game mechanics as a storytelling device. Within that framework, [progression fantasy](/blog/what-is-progression-fantasy) goes a step further — the arc *is* the growth, and the best books in the subgenre make you feel every step of it.
 
-*Theater of War*, the second entry in Aaron Renfroe's **The Resonance Cycle**, is that kind of book. Based on our analysis of 50,000+ titles tracked across the genre, stories that anchor mechanical progression to genuine character motivation consistently outperform those that treat stats as set dressing. This one does the work.
+*Theater of War*, the second entry in Aaron Renfroe's **The Resonance Cycle**, is that kind of book. Stories that anchor mechanical progression to genuine character motivation work far better than those that treat stats as set dressing. This one does the work.
 
 ---
 

@@ -40,8 +40,6 @@ The Renfroe-Oswald collaboration is tight. The prose doesn't sprawl, the stakes 
 
 This is [crafting LitRPG]((/blog/what-is-crafting-litrpg/)) adjacent, but with a summon/construct angle that keeps it feeling fresh. The mechanical hook is strong, but what elevates it is Renfroe's insistence on making the janitor in the title feel like a real person before he becomes a world-shaper. That character grounding is a hallmark across Renfroe's work.
 
-Based on our analysis of 50,000+ titles tracked through LitRPGTools.com, progression systems built around entity-crafting or construct-summoning represent one of the fastest-growing mechanical niches in the genre — and *Father of Constructs* is positioned at the leading edge of that trend.
-
 If you enjoy David North's *Guardian of Aster Fall* for its deep crafting and progression systems, or the inventive power mechanics Will Wight deploys in his work, *Father of Constructs* belongs on your list.
 
 ## How Aaron Renfroe Compares in the Genre

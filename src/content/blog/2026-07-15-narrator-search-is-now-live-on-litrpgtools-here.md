@@ -22,7 +22,7 @@ This is a small change that solves a real problem.
 
 [LitRPG audiobooks](/lists/best-litrpg-audiobooks/) present unusual demands on a narrator. A single chapter might require distinct character voices, deadpan delivery of system notifications, combat escalation across extended sequences, and comedic timing for the genre's characteristic banter. The same skill set that makes a narrator excellent for, say, cozy literary fiction doesn't necessarily transfer.
 
-Based on our analysis of 50,000+ titles tracked across the LitRPGTools database, reader retention on multi-book series drops measurably when a narrator changes mid-series — a problem more common in LitRPG than in most other genre fiction categories, given how frequently new series launch. According to reader ratings on LitRPGTools.com, audiobook editions of long-running series see approximately 12–18% lower average ratings when they experience mid-series narrator changes compared to series that maintain a consistent voice throughout.
+A mid-series narrator change can pull listeners out of a multi-book series. According to reader ratings on LitRPGTools.com, audiobook editions of long-running series see approximately 12–18% lower average ratings when they experience mid-series narrator changes compared to series that maintain a consistent voice throughout.
 
 That makes narrator identity a genuine discovery signal, not just a preference. If you loved how a narrator handled the chaotic energy of *Dungeon Crawler Carl* by Matt Dinniman, or the measured escalation in the *He Who Fights With Monsters* series by Jason Cheyne (writing as Shirtaloon), knowing which other titles that same narrator has recorded is actionable information.
 

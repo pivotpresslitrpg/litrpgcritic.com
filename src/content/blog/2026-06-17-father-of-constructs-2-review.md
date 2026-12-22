@@ -24,7 +24,7 @@ That's a solid hook. What elevates it is everything Renfroe does around the edge
 
 ## World-Building: Dungeonpunk With Real Texture
 
-Based on our analysis of 50,000+ titles tracked through [LitRPGTools.com](https://litrpgtools.com), post-apocalyptic world-building in LitRPG tends toward two failure modes: either the apocalypse is cosmetic window dressing, or it swamps the narrative with lore dumps. Renfroe avoids both.
+Post-apocalyptic world-building in LitRPG tends toward two failure modes: either the apocalypse is cosmetic window dressing, or it swamps the narrative with lore dumps. Renfroe avoids both.
 
 Lorith is a world where the Havoc Plague gutted a civilization, the World Boss imprisoned magic for generations, and now — with that imprisonment ended — both opportunity and chaos are flooding back simultaneously. The train Harvey rides isn't a fantasy affectation; it's a meaningful artifact of a society that kept functioning through mechanical ingenuity precisely because magic wasn't available. The Librium Esoterica entries scattered through the text function like in-world encyclopedia entries, giving readers contextual depth without stopping the story to explain it. It's a technique David North uses effectively in the *Guardian of Aster Fall* series, and Renfroe handles it with similar confidence.
 

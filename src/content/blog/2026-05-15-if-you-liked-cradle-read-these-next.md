@@ -10,7 +10,7 @@ featured: false
 
 [Progression fantasy](https://litrpgcritic.com/blog/what-is-progression-fantasy) is a subgenre defined by a protagonist's measurable, systematic growth in power over time. It is characterized by tiered advancement systems, deliberate training arcs, and a narrative engine driven by the question: *how strong can this person become?* Cradle by Will Wight is the gold standard — a series that took cultivation fiction out of its translated-webnovel niche and proved western audiences were hungry for it. If you've finished Reaper and are staring at an empty shelf, this list is for you.
 
-According to community data from LitRPGTools.com, readers who rate Cradle at 5 stars go on to complete an average of 6.3 additional progression fantasy series within twelve months — the highest cross-readership rate of any anchor title in our database. Based on our analysis of 50,000+ titles, the seven recommendations below overlap most strongly with Cradle's core appeal: meticulous power scaling, underdog-to-apex arcs, and world-building that rewards close attention.
+According to community data from LitRPGTools.com, readers who rate Cradle at 5 stars go on to complete an average of 6.3 additional progression fantasy series within twelve months — the highest cross-readership rate of any anchor title in our database. The seven recommendations below overlap most strongly with Cradle's core appeal: meticulous power scaling, underdog-to-apex arcs, and world-building that rewards close attention.
 
 ## What Books Are Similar to Cradle?
 

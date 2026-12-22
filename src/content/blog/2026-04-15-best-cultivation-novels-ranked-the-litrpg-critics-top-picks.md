@@ -1,6 +1,6 @@
 ---
 title: "Best Cultivation Novels Ranked: The LitRPG Critic's Top Picks for 2026"
-description: "Cultivation fiction is one of the fastest-growing subgenres in progression fantasy. Based on reader ratings from LitRPGTools.com and our own analysis of 50,000+ titles, here are the best cultivation novels worth reading right now."
+description: "Cultivation fiction is one of the fastest-growing subgenres in progression fantasy. Based on reader ratings from LitRPGTools.com, here are the best cultivation novels worth reading right now."
 date: "2026-04-15"
 type: "ranked_list"
 author: "The LitRPG Critic"

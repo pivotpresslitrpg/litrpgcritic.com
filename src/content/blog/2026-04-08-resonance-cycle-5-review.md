@@ -36,7 +36,7 @@ This is the kind of world-building that makes the best entries in [series like D
 
 ## Progression Systems: Mechanically Dense, Narratively Integrated
 
-Based on our analysis of 50,000+ titles on LitRPGTools.com, one of the most common failure modes in late-series LitRPG is mechanical inflation without mechanical meaning — numbers go up, but the reader stops caring why. *Torn Shroud* avoids this.
+One of the most common failure modes in late-series LitRPG is mechanical inflation without mechanical meaning — numbers go up, but the reader stops caring why. *Torn Shroud* avoids this.
 
 Ty's character sheet is dense — Strength 26, Agility 23, Spirit 17 with a Wild-attuned modifier, sixteen prism flavors, three fractal charges, eleven unspent merits — but Renfroe grounds every stat in active narrative consequence. When Ty asks his Arbiters whether the new Swordstaff of Assault will synergize with his touch-based powers, the answer is *no*, and the reason matters: it exceeds the transmit range that Alunite enables. That's not flavor text. That's a genuine constraint that shapes his next tactical decision — he hands the spear to Clarion instead.
 

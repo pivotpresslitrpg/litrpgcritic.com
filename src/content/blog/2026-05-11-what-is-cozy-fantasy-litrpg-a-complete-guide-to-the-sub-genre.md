@@ -16,7 +16,7 @@ If you've ever wanted the stat screens and level-ups of your favorite LitRPG nov
 
 Cozy Fantasy LitRPG is defined by what it deliberately chooses *not* to do. There's no apocalypse to prevent, no savage tower to climb, no cosmic entity threatening to unmake reality. Instead, the protagonist might be restoring a rundown inn, learning to cultivate enchanted herbs, building a community from scratch, or mastering a trade skill that everyone else has overlooked. The [progression fantasy](/blog/what-is-progression-fantasy) DNA is still there — characters grow, skills level up, systems reward effort — but the emotional register is closer to a warm kitchen on a rainy afternoon than a war room the night before battle.
 
-Based on our analysis of 50,000+ titles tracked across community platforms, cozy LitRPG represents one of the fastest-growing reader segments in the genre right now, with a year-over-year readership increase of roughly 40% between 2023 and 2025. According to community data from [LitRPGTools.com](https://litrpgtools.com), cozy and slice-of-life tagged titles average 14% higher completion rates than the broader LitRPG catalog — meaning readers who start these books almost always finish them. That's a meaningful signal about how deeply satisfying the format is for its audience.
+According to community data from [LitRPGTools.com](https://litrpgtools.com), cozy and slice-of-life tagged titles average 14% higher completion rates than the broader LitRPG catalog — meaning readers who start these books almost always finish them. That's a meaningful signal about how deeply satisfying the format is for its audience.
 
 ## Who Is Cozy Fantasy LitRPG For?
 

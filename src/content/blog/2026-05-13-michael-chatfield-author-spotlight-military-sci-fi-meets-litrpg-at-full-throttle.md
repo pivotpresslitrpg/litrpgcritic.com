@@ -32,7 +32,7 @@ Ranked by community rating and reader engagement on [LitRPGTools.com](https://li
 
 The Ten Realms works because it respects the grind without making the grind feel like punishment. Erik and Rugrat are fundamentally competent people — medic and soldier respectively — dropped into a cultivation-adjacent system that rewards hard work, smart specialization, and teamwork. The crafting systems are unusually detailed even by LitRPG standards. If you've ever wanted a book where the protagonist's blacksmithing progression is tracked with the same rigor as their combat stats, this is your series.
 
-Based on our analysis of 50,000+ titles in the LitRPG space, crafting-focused progression systems that integrate directly with combat outcomes — rather than running parallel to them — correlate with significantly higher long-term series ratings. The Ten Realms is a textbook example of this done right.
+Crafting-focused progression systems work best when they integrate directly with combat outcomes rather than running parallel to them. The Ten Realms is a textbook example of this done right.
 
 This is also worth comparing to [David North's *Guardian of Aster Fall*](/lists/best-litrpg-books), another crafting-heavy progression series that's earned 8 Top 100 Kindle Bestseller placements. Both authors understand that crafting works best when the *process* feels meaningful, not just the output.
 
