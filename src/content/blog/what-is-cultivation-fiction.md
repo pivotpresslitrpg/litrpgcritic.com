@@ -41,7 +41,7 @@ English-language cultivation fiction has evolved into its own tradition. Authors
 
 ## Best Cultivation Fiction Books to Start With
 
-1. **Cradle by Will Wight** — The single most recommended entry point for English-speaking readers. Lindon's journey from Unsouled to Monarch is the definitive modern cultivation arc — fast-paced, emotionally satisfying, and structured with the precision of a Swiss watch. The system is deep enough for theory-crafters but clear enough for newcomers.
+1. **Cradle by Will Wight** — A natural entry point for English-speaking readers. Lindon's journey from Unsouled to Monarch is the definitive modern cultivation arc — fast-paced, emotionally satisfying, and structured with the precision of a Swiss watch. The system is deep enough for theory-crafters but clear enough for newcomers.
 
 2. **A Thousand Li by Tao Wong** — A more traditional cultivation experience that stays closer to the xianxia source material. Wu Ying's progression through a classical sect structure is measured, atmospheric, and rewards patience. Excellent for readers who want the full cultivation experience with careful worldbuilding.
 

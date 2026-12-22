@@ -42,7 +42,7 @@ Ty's planning montage — eighty thousand dollars in loans and grants, a color-c
 
 The mystery file `GOTProphecy.uww` — uncopied, undeletable, unrecognized by any software — is a clean piece of world-building that also functions as a system tease. Something game-like is already operating. Ty just hasn't reached the tutorial screen yet.
 
-According to reader data from [LitRPGTools.com](https://litrpgtools.com), slow-burn progression openers that establish strong character voice before introducing formal game mechanics tend to perform approximately 23% better in long-term series completion rates than those that front-load stat screens. *Divine Invasion* is betting on that reader behavior, and the bet looks sound.
+*Divine Invasion* is betting that a strong character voice can carry readers before the formal game mechanics arrive, and the bet looks sound.
 
 ---
 
@@ -61,8 +61,6 @@ Compare this to the early characterization in Jason Cheyne's *He Who Fights With
 Renfroe's prose is clean and functional, which is exactly what this kind of story needs. He does not overwrite. The dream sequence is the most stylistically ambitious passage in the extract, and it earns its imagery: "Oily, winged shapes ripped free of the fissure, clawing from some distant universe and into his" is a strong line. The contrast between that cosmic dread and the domestic warmth of Blaire's cheese eggs is handled with an easy tonal confidence.
 
 Pacing in the pre-portal section is necessarily methodical. Readers who came in expecting the propulsive chapter hooks of *Dungeon Crawler Carl* or the immediate system introduction of Dakota Krout's *Dungeon Born* will need to calibrate their expectations. This is not a criticism — it is a reader-matching note. The pacing here is closer to Aaron Renfroe's own *Apocalypse Breaker* in its willingness to build character before building conflict.
-
-According to community ratings on [LitRPGTools.com](https://litrpgtools.com), portal fantasy LitRPG with extended preparation arcs scores highest among readers who identify as strategy and systems-focused — the same cohort that drives long-term series loyalty.
 
 ---
 

@@ -10,7 +10,7 @@ faq:
   - q: "How many Primal Hunter books are there?"
     a: "As of March 2026, The Primal Hunter series by Zogarth has 15 published books. Book 15 released March 25, 2026."
   - q: "Is The Primal Hunter finished?"
-    a: "No. The Primal Hunter is an ongoing series. Zogarth continues releasing new entries, maintaining a consistent publishing cadence that has kept the series in the top tier of tracked LitRPG series on LitRPGTools.com since Book 1."
+    a: "No. The Primal Hunter is an ongoing series. Zogarth continues releasing new entries, maintaining a consistent publishing cadence."
   - q: "Where did The Primal Hunter originate?"
     a: "The Primal Hunter originated as a web serial on Royal Road before transitioning to Amazon KDP. The web serial roots are reflected in its pacing structure — individual volumes cover contained arcs while building a cumulative power progression across the full series."
   - q: "What makes The Primal Hunter different from other LitRPG series?"
@@ -33,7 +33,7 @@ Read in publication order. The series is designed as a continuous progression �
 
 3. **The Primal Hunter 3** — The transition from tutorial to the main system universe. The scale shift is handled well; Zogarth doesn't treat the early books as a throwaway prologue.
 
-4. **The Primal Hunter 4** — Jake on the 93rd floor. Considered by many readers to be the book where the series solidifies its long-term structure. Based on tracked [LitRPGTools.com](https://litrpgtools.com) data, Book 4 is a retention high point — readers who reach it almost universally continue.
+4. **The Primal Hunter 4** — Jake on the 93rd floor. Considered by many readers to be the book where the series solidifies its long-term structure.
 
 5. **The Primal Hunter 5** — Tournament arc. The power scaling becomes more explicit as Jake's choices are tested against other top-tier hunters. The system design gets substantive elaboration here.
 
@@ -43,19 +43,19 @@ Read in publication order. The series is designed as a continuous progression �
 
 8. **The Primal Hunter 8** — Jake's trajectory toward legendary status. This is where the power fantasy payoff that was seeded in Book 1 starts delivering at scale.
 
-9. **The Primal Hunter 9** — The Treasure Hunt arc. High-stakes multi-faction competition. Community consensus rates this as one of the strongest entries in the series.
+9. **The Primal Hunter 9** — The Treasure Hunt arc. High-stakes multi-faction competition. One of the strongest entries in the series.
 
-10. **The Primal Hunter 10** — Milestone entry for the series. Zogarth uses the round-number volume to deliver on long-seeded promises. The community reception for Book 10 was among the most positive in the series' history.
+10. **The Primal Hunter 10** — Milestone entry for the series. Zogarth uses the round-number volume to deliver on long-seeded promises.
 
 11. **The Primal Hunter 11** — Post-Book 10 arc. The consequences of the milestone events play out. Pacing is deliberately more deliberate here — think of it as a breath before the next escalation.
 
 12. **The Primal Hunter 12** — World expansion continues. Jake's path intersects more directly with system-level events rather than regional ones.
 
-13. **The Primal Hunter 13** — One of the most action-dense entries in the later series. Community tracking on [LitRPGTools.com](https://litrpgtools.com) shows a retention spike at this book among readers who had been on the fence about continuing.
+13. **The Primal Hunter 13** — One of the most action-dense entries in the later series.
 
 14. **The Primal Hunter 14** — The escalation before the Book 15 arc. Zogarth's release cadence means the cliffhanger structure is functional — the wait between 14 and 15 was manageable.
 
-15. **The Primal Hunter 15** — Released March 25, 2026. Early community ratings are running at 9.2+, consistent with recent series performance. The March 2026 window dropped this in the same release period as Chrysalis 8, creating the strongest two-week bracket for long-running series releases in 2026 so far.
+15. **The Primal Hunter 15** — Released March 25, 2026. The March 2026 window dropped this in the same release period as Chrysalis 8, creating the strongest two-week bracket for long-running series releases in 2026 so far.
 
 ---
 
@@ -77,7 +77,7 @@ Verdict: **Yes, with clear expectations set.**
 
 The series is 15 books long and ongoing. That is a commitment. But the Royal Road origin means Zogarth writes with binge-reading in mind — individual volumes are designed to flow into each other, and readers with reading time have reported completing the first five books in a week without the pacing ever dragging.
 
-Based on [LitRPGTools.com](https://litrpgtools.com) data, The Primal Hunter is in the top five most-recommended series for readers who finish [Dungeon Crawler Carl](/blog/2026-03-25-dungeon-crawler-carl-reading-order), [He Who Fights with Monsters](/blog/2026-03-19-if-you-liked-he-who-fights-with-monsters-read-these-next/), and Defiance of the Fall. If you've completed any of those and want more, the hunter is waiting.
+If you've finished [Dungeon Crawler Carl](/blog/2026-03-25-dungeon-crawler-carl-reading-order), [He Who Fights with Monsters](/blog/2026-03-19-if-you-liked-he-who-fights-with-monsters-read-these-next/), or Defiance of the Fall and want more, the hunter is waiting.
 
 ---
 

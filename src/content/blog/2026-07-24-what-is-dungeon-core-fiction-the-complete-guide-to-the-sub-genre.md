@@ -16,13 +16,11 @@ If that premise sounds a little strange, good. That's exactly the point.
 
 A dungeon core is the living heart of a fantasy dungeon — a crystalline, spiritual, or magical consciousness that spawns monsters, shapes architecture, and grows more powerful by absorbing the mana or essence of those who die within its walls. The core doesn't go on quests. It *is* the quest. Heroes enter its halls, the core tries to kill them (or occasionally befriend them), and both sides level up in the process.
 
-The appeal is surprisingly deep. Instead of one hero punching their way to godhood, you're managing an entire world — ecology, economy, trap logic, monster evolution, even inter-faction politics. It scratches the same itch as city-builders and tower-defense games, filtered through a fantasy progression lens. Readers who love [crafting LitRPG](/blog/what-is-crafting-litrpg/) and [base-building](/blog/what-is-base-building-litrpg/) almost universally find dungeon core irresistible.
+The appeal is surprisingly deep. Instead of one hero punching their way to godhood, you're managing an entire world — ecology, economy, trap logic, monster evolution, even inter-faction politics. It scratches the same itch as city-builders and tower-defense games, filtered through a fantasy progression lens. If you love [crafting LitRPG](/blog/what-is-crafting-litrpg/) and [base-building](/blog/what-is-base-building-litrpg/), dungeon core is worth a look.
 
 ## Why Dungeon Core Fiction Is So Popular Right Now
 
-According to community data from LitRPGTools.com, dungeon core titles average roughly 12% higher completion rates than the LitRPG genre average — meaning readers who start these books are unusually likely to finish them. According to community data from LitRPGTools.com, dungeon core series also average longer active readerships, with fans returning for new installments at rates comparable to the most loyal cultivation fiction audiences.
-
-Why the loyalty? Because the POV is genuinely novel. You're invested in the dungeon's survival the same way you'd be invested in a colony in *Dwarf Fortress* — every floor is a creative decision, every monster placement a small act of authorship. Readers feel like collaborators.
+The POV is genuinely novel. You're invested in the dungeon's survival the same way you'd be invested in a colony in *Dwarf Fortress* — every floor is a creative decision, every monster placement a small act of authorship. Readers feel like collaborators.
 
 ## Who Is Dungeon Core For?
 
@@ -38,7 +36,7 @@ It's also a strong entry point for fantasy readers who are dungeon-curious but h
 
 ## The Best Dungeon Core Books to Start With
 
-Our [full ranked list of the best dungeon core books](/lists/best-dungeon-core/) goes deep on the genre, but here are the essential starting points — ranked by overall community reception and accessibility for new readers.
+Our [full ranked list of the best dungeon core books](/lists/best-dungeon-core/) goes deep on the genre, but here are the essential starting points — ranked by accessibility for new readers.
 
 1. **Dungeon Born by Dakota Krout (The Divine Dungeon, Book 1)** — The book that launched the modern dungeon core genre as we know it. Cal the dungeon core is earnest, curious, and surprisingly funny. Krout's system is clean, his progression is satisfying, and the human-dungeon relationship at the heart of the series gives it genuine emotional weight. Start here, full stop.
 
@@ -58,6 +56,6 @@ Our [full ranked list of the best dungeon core books](/lists/best-dungeon-core/)
 
 The dungeon core sub-genre rewards patient exploration. Once you've found your footing with one of the titles above, you'll develop strong instincts about whether you prefer combat-heavy builds (Krout), cozy and intellectual builds (Sofaer), or something more structurally experimental (Elliott).
 
-Our [full dungeon core reading list](/lists/best-dungeon-core/) is updated regularly with new releases and community ratings. If you want to track your reading, discover hidden gems, or filter by sub-genre tags, [LitRPGTools.com](https://litrpgtools.com) is the most comprehensive community database the genre has — and it's free to use.
+Our [full dungeon core reading list](/lists/best-dungeon-core/) is updated regularly with new releases and community ratings. If you want to track your reading, discover hidden gems, or filter by sub-genre tags, [LitRPGTools.com](https://litrpgtools.com) is a community catalog for the genre, and it's free to use.
 
 The dungeon is waiting. Walk in.

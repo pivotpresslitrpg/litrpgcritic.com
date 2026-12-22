@@ -20,7 +20,7 @@ The writing balances three things that few LitRPG authors manage simultaneously:
 
 The answer here is simple: start with *He Who Fights With Monsters Book 1*. The series is a direct sequential read, and the early books do exactly what an entry point should — they establish character voice, build the rule set of the world's essence and ability system, and deliver enough early wins to hook you before the complexity layers in.
 
-According to community data from [LitRPGTools.com](https://litrpgtools.com), *He Who Fights With Monsters* consistently ranks among the top 5 most-rated progression fantasy series on the platform, with reader engagement scores roughly 30% higher than the genre average for long-running series. The audiobook editions — narrated by Heath Miller — are particularly beloved, making this one of the strongest recommendations on our [best LitRPG audiobooks](/lists/best-litrpg-audiobooks/) list.
+The audiobook editions — narrated by Heath Miller — are particularly beloved, making this one of the strongest recommendations on our [best LitRPG audiobooks](/lists/best-litrpg-audiobooks/) list.
 
 For readers already familiar with the genre, expect the power curve to feel deliberately measured. Shirtaloon does not rush Jason's growth. If you've come from Matt Dinniman's *Dungeon Crawler Carl* and you're used to explosive, anarchic escalation, Shirtaloon's pacing is more patient — but the payoff when a major threshold hits lands hard precisely because of that patience.
 
@@ -39,7 +39,5 @@ The LitRPG and progression fantasy space has never been richer. Authors like Dak
 If you're building a ranked reading list, the [best progression fantasy](/lists/best-progression-fantasy/) page on our site is a good place to benchmark where *He Who Fights With Monsters* sits relative to its peers.
 
 ## The Bottom Line on Shirtaloon
-
-According to reader ratings tracked on [LitRPGTools.com](https://litrpgtools.com), *He Who Fights With Monsters* maintains an average rating in the top 3% of all tracked progression fantasy titles, with series completion rates — readers who start Book 1 and continue to Book 3 or beyond — that are among the highest in the genre. Those numbers tell you what the word-of-mouth already will: Shirtaloon built something that holds onto readers.
 
 Start with Book 1. Clear your weekend. You'll understand the reputation quickly.

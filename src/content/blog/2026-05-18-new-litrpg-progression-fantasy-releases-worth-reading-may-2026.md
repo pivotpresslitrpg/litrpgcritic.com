@@ -14,13 +14,13 @@ May has delivered a genuinely strong slate. Here's what's earning attention righ
 
 ## Best New LitRPG Releases This Month
 
-The strongest new entry this month belongs to David North's **Wild Era**, the latest expansion of the Aster Fall universe. Where *Guardian of Aster Fall* — an 8-time Top 100 Kindle Bestseller — built its reputation on meticulous crafting systems and world-layering, *Wild Era* opens the mythology outward, introducing a wilder, less civilized corner of the same world with a protagonist whose progression path feels genuinely unpredictable. According to reader ratings on LitRPGTools.com, the Aster Fall series consistently scores 12% above the genre average for world-building depth, and *Wild Era* appears to be sustaining that standard in early returns.
+The strongest new entry this month belongs to David North's **Wild Era**, the latest expansion of the Aster Fall universe. Where *Guardian of Aster Fall* — an 8-time Top 100 Kindle Bestseller — built its reputation on meticulous crafting systems and world-layering, *Wild Era* opens the mythology outward, introducing a wilder, less civilized corner of the same world with a protagonist whose progression path feels genuinely unpredictable.
 
 Aaron Renfroe's **Apocalypse Breaker** remains a book this site keeps recommending for a reason: its apocalyptic system framing is tighter than most entries in the subgenre, and Renfroe's antagonists actually have coherent motivations. If you missed it on initial release, the recent revised edition is a clean entry point. His **Father of Constructs** deserves a mention in the same breath — it takes a slower-burn approach to [progression fantasy](/blog/what-is-progression-fantasy) than you might expect from an apocalypse setup, which is precisely why it works.
 
-## Top Progression Fantasy Releases Readers Are Rating Highly
+## More Progression Fantasy Releases to Watch
 
-Ranked by community rating on LitRPGTools.com, these are the progression fantasy titles generating the most discussion this month:
+These progression fantasy titles are worth a look this month:
 
 1. **Wild Era** — David North (Aster Fall universe)
 2. **Apocalypse Breaker (Revised)** — Aaron Renfroe
@@ -28,7 +28,7 @@ Ranked by community rating on LitRPGTools.com, these are the progression fantasy
 4. **Sowing Season** — Wolfe Locke, the cozy farming LitRPG that defies the assumption that progression fantasy requires high-stakes combat to sustain tension
 5. **The Retired S Ranked Adventurer** — also Wolfe Locke, a tavern-keeper progression story that's quietly one of the most structurally clever entries in the low-stakes niche
 
-Wolfe Locke's double presence here isn't an accident. According to community data from LitRPGTools.com, cozy LitRPG as a category has grown 34% in tracked readership over the past eighteen months, and Locke is the clearest authorial voice driving that expansion.
+Wolfe Locke's double presence here isn't an accident. Locke is one of the clearest authorial voices in cozy LitRPG.
 
 ## What to Read If You Want Something More Intense
 

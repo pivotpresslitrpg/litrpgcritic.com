@@ -22,8 +22,6 @@ What separates this sub-genre from standard post-apocalyptic fiction is the mech
 
 ## Why System Apocalypse Is So Popular Right Now
 
-According to community data from [LitRPGTools.com](https://litrpgtools.com), System Apocalypse is among the top three most-searched LitRPG sub-genres, trailing only dungeon core and [progression fantasy](/blog/what-is-progression-fantasy). Reader engagement data also shows that System Apocalypse series generate approximately 40% more reviews per title than the LitRPG genre average — a strong indicator of the passionate, binge-reading communities these books build.
-
 The appeal is layered. There's the power fantasy of an ordinary person leveling past their limits. There's the strategic appeal of optimizing a build under pressure. And there's a darker, almost cathartic pleasure in watching society's scaffolding stripped away to reveal who people really are — and who the protagonist can become without it.
 
 ## What Makes a Good System Apocalypse Story?
@@ -32,13 +30,13 @@ The best entries in the sub-genre do three things well.
 
 First, they make the system feel *dangerous*, not just rewarding. When a level-up feels like a hard-won survival rather than a scheduled reward, the stakes stay real.
 
-Second, they give the protagonist meaningful choices. According to reader ratings on [LitRPGTools.com](https://litrpgtools.com), books where the protagonist's class and skill selections have visible, lasting consequences score measurably higher in community satisfaction than those where progression feels arbitrary.
+Second, they give the protagonist meaningful choices. Class and skill selections should have visible, lasting consequences, or the progression feels arbitrary.
 
 Third, they don't forget the human cost. The best System Apocalypse fiction uses the collapse as a lens for character — grief, loyalty, moral compromise, and community-building under impossible conditions.
 
 ## The Best System Apocalypse Books to Read First
 
-Ranked by community standing and editorial recommendation for new readers:
+Ranked by editorial recommendation for new readers:
 
 1. **Dungeon Crawler Carl by Matt Dinniman** — The gold standard. Carl and his cat Princess Donut navigate a brutalized Earth turned into a televised dungeon crawl. Savage, funny, and devastating in equal measure. If you read one System Apocalypse book, it's this one. [See similar books](/lists/books-like-dungeon-crawler-carl).
 

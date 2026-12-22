@@ -1,6 +1,6 @@
 ---
 title: "What Is LitRPG? The Complete Guide to the Genre"
-description: "LitRPG is one of the fastest-growing fiction genres in the world. Here's exactly what it is, why readers can't put it down, and the best gateway books to start with."
+description: "Here's exactly what LitRPG is, why readers can't put it down, and the best gateway books to start with."
 date: "2026-07-06"
 type: "genre_explainer"
 author: "The LitRPG Critic"
@@ -20,13 +20,13 @@ This is also what separates LitRPG from its close cousin, [progression fantasy](
 
 ## Who Is LitRPG For?
 
-LitRPG attracts three overlapping audiences: lifelong RPG and MMO players who want fiction that replicates that progression dopamine; fantasy readers who want a tighter feedback loop than traditional epic fantasy provides; and audiobook listeners who commute or work out. The genre also skews toward readers who finish series — community data shows LitRPG series readers complete an average of 4.2 books per series, compared to 2.6 across general fantasy.
+LitRPG attracts three overlapping audiences: lifelong RPG and MMO players who want fiction that replicates that progression dopamine; fantasy readers who want a tighter feedback loop than traditional epic fantasy provides; and audiobook listeners who commute or work out.
 
-The subgenres are enormous. There's [system apocalypse](/blog/what-is-system-apocalypse/) (Earth gets colonized by a galactic RPG system), [dungeon core](/blog/what-is-dungeon-core/) (you *are* the dungeon), [isekai](/blog/what-is-isekai/) (transported to a game world), [tower climbing](/blog/what-is-tower-climbing/), [cultivation fiction](/blog/what-is-cultivation-fiction/), [crafting LitRPG](/blog/what-is-crafting-litrpg/), and more. According to community data from LitRPGTools.com, system apocalypse and dungeon core titles represent the two highest-rated subcategories by average reader score, while cozy and slice-of-life LitRPG has seen the steepest growth in new releases over the past three years.
+The subgenres are enormous. There's [system apocalypse](/blog/what-is-system-apocalypse/) (Earth gets colonized by a galactic RPG system), [dungeon core](/blog/what-is-dungeon-core/) (you *are* the dungeon), [isekai](/blog/what-is-isekai/) (transported to a game world), [tower climbing](/blog/what-is-tower-climbing/), [cultivation fiction](/blog/what-is-cultivation-fiction/), [crafting LitRPG](/blog/what-is-crafting-litrpg/), and more.
 
 ## The 7 Best LitRPG Books for New Readers
 
-Ranked by community rating and gateway accessibility on [LitRPGTools.com](https://litrpgtools.com):
+Ranked by gateway accessibility:
 
 1. **Dungeon Crawler Carl by Matt Dinniman** — The gold standard entry point. Carl and his cat Princess Donut navigate a lethal, televised dungeon with absurdist humor, genuine heart, and one of the most cleverly constructed game systems in the genre. If you read one LitRPG in your life, make it this one. Browse more titles like it on our [books like Dungeon Crawler Carl](/lists/books-like-dungeon-crawler-carl/) list.
 
@@ -36,7 +36,7 @@ Ranked by community rating and gateway accessibility on [LitRPGTools.com](https:
 
 4. **Beneath the Dragoneye Moons by Selkie Myth** — A sprawling, ambitious LitRPG that takes the genre's conventions seriously while interrogating them. The protagonist's healer class is a brilliant inversion of typical power fantasy, and the world feels lived-in from page one.
 
-5. **Carl's Doomsday Scenario (Dungeon Crawler Carl, Book 7) by Matt Dinniman** — Listed separately because series veterans consistently rate this as the pinnacle of the entire run. If you've read the earlier books, this is essential.
+5. **Carl's Doomsday Scenario (Dungeon Crawler Carl, Book 7) by Matt Dinniman** — Listed separately as a high point of the run. If you've read the earlier books, this is essential.
 
 6. **The Wandering Inn by Pirateaba** — Technically a web serial, technically free, and technically one of the longest works of fiction in the English language. It's also essential genre reading. An innkeeper in a game world, systems that feel genuinely alien, and prose that keeps improving across millions of words.
 

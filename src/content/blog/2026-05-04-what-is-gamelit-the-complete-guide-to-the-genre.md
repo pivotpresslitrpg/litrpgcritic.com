@@ -1,6 +1,6 @@
 ---
 title: "What Is GameLit? The Complete Guide to the Genre"
-description: "GameLit is one of the fastest-growing sub-genres in fantasy fiction. Here's what it is, how it differs from LitRPG, and the best books to start with."
+description: "Here's what GameLit is, how it differs from LitRPG, and the best books to start with."
 date: "2026-05-04"
 type: "genre_explainer"
 author: "The LitRPG Critic"
@@ -20,15 +20,13 @@ GameLit relaxes that requirement. A GameLit story might have a character who gai
 
 Think of it this way: every LitRPG novel is also GameLit, but not every GameLit novel is LitRPG.
 
-According to community data from [LitRPGTools.com](https://litrpgtools.com), GameLit titles that lean toward character-driven narrative rather than heavy stat display tend to attract a significantly broader readership — including readers who bounce off traditional LitRPG's number-heavy format.
+GameLit titles that lean toward character-driven narrative rather than heavy stat display can suit readers who bounce off traditional LitRPG's number-heavy format.
 
 ## What Makes GameLit Appealing
 
 The appeal is accessibility without sacrifice. You get the satisfying bones of progression fantasy — the power growth, the skill acquisition, the strategic decision-making — without needing to parse a wall of numbers mid-chapter. GameLit keeps the dopamine loop of leveling up while trusting the prose to carry it.
 
 This makes it an ideal entry point for readers curious about the genre but intimidated by LitRPG's more mechanical presentations. It's also the landing zone for fans of [progression fantasy](/blog/what-is-progression-fantasy) who want the game-world flavor without committing to full system-heavy storytelling.
-
-According to reader ratings on [LitRPGTools.com](https://litrpgtools.com), GameLit titles score an average of 4.3 stars across the platform — about 0.2 stars higher than the LitRPG category average — which suggests the slightly softer mechanical approach resonates broadly.
 
 ## Who Is GameLit For?
 
@@ -63,6 +61,6 @@ These are our top recommended gateway books — a mix of landmark titles and hid
 
 ## The Bottom Line
 
-GameLit is the genre for readers who want the heart of LitRPG — the progression, the systems, the game-world logic — without the overhead. According to community data from [LitRPGTools.com](https://litrpgtools.com), it represents the fastest-growing segment of the broader LitRPG/progression fantasy space, with new title submissions up over 40% year-over-year. The genre is diverse enough to include brutal apocalypse fiction, cozy farming stories, dungeon crawls, and epic world-building — all united by the idea that game logic makes for genuinely compelling narrative structure.
+GameLit is the genre for readers who want the heart of LitRPG — the progression, the systems, the game-world logic — without the overhead. The genre is diverse enough to include brutal apocalypse fiction, cozy farming stories, dungeon crawls, and epic world-building — all united by the idea that game logic makes for genuinely compelling narrative structure.
 
 If you're not sure where to start, Dungeon Crawler Carl or He Who Fights With Monsters will tell you within a chapter whether this is your genre. It almost certainly is.

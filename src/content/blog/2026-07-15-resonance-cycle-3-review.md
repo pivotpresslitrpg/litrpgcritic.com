@@ -74,7 +74,7 @@ Readers searching for **books like Dungeon Crawler Carl** for the emotional stak
 
 For readers who've explored Aaron Renfroe's other work — particularly *Apocalypse Breaker* or *Spite the Dark* — this series represents his most structurally ambitious project. The explicit arc structure, the appendix, the carry-forward character sheets: these are the choices of a writer who wants readers to be able to live in a series, not just visit it.
 
-You can find community ratings and reader comparisons for The Resonance Cycle at [LitRPGTools.com](https://litrpgtools.com), alongside the [best LitRPG books](/lists/best-litrpg-books/) currently tracked by the genre community.
+You can find community ratings and reader comparisons for The Resonance Cycle at [LitRPGTools.com](https://litrpgtools.com), alongside our [best LitRPG books](/lists/best-litrpg-books/) list.
 
 ---
 

@@ -14,7 +14,7 @@ featured: false
 
 Sean Oswald is a LitRPG and [progression fantasy](/blog/what-is-progression-fantasy) author best known for the *Welcome to the Multiverse* series and his collaborative work on the *Apocalypse BREAKER* series alongside Aaron Renfroe. His fiction sits firmly in the apocalyptic subgenre — the kind of story where a [system](blog/what-is-litrpg) descends on an unsuspecting world and ordinary people are forced to adapt or die. What separates Oswald from the crowd is a deliberate attention to how those systems *feel* from the inside. His protagonists don't just accumulate power; they puzzle through it, making choices that reflect genuine engagement with the rules of their world.
 
-According to community data from [LitRPGTools.com](https://litrpgtools.com), *Apocalypse BREAKER 2* — co-authored with Aaron Renfroe — holds a perfect 5.0★ rating in the community database, making it one of the highest-rated LitRPG apocalypse titles tracked on the platform. The first book in the *Welcome to the Multiverse* series, *Induction*, carries a solid 4.0★, a score that represents strong reader satisfaction for a debut entry in a new series. A collaborative series that opens at 5.0 stars by its second volume is a meaningful signal — it means the authors found their rhythm fast.
+*Apocalypse BREAKER 2*, co-authored with Aaron Renfroe, is where that collaboration shows the authors finding their rhythm. The first book in the *Welcome to the Multiverse* series, *Induction*, is a strong debut entry for a new series.
 
 ## What Makes Sean Oswald's Writing Distinctive?
 
@@ -30,9 +30,7 @@ This places his work in good company with titles like [Dungeon Crawler Carl](/li
 
 ## The Apocalypse BREAKER Series (with Aaron Renfroe)
 
-The *Apocalypse BREAKER* series is Sean Oswald's highest-rated work, and it benefits enormously from the collaboration with Aaron Renfroe, who brings his own well-developed instincts for world-building to the table. Renfroe is also the author behind *Father of Constructs*, *Spite the Dark*, and *The Resonance Cycle* — a body of work known for inventive magic and power systems — and that sensibility elevates *Apocalypse BREAKER* beyond a standard system-drops-on-Earth premise. The co-authorship produces something that feels genuinely engineered: the mechanics are tight, the pacing is purposeful, and the second volume's perfect community rating suggests the series hits its stride rather than losing momentum.
-
-According to reader ratings on [LitRPGTools.com](https://litrpgtools.com), *Apocalypse BREAKER 2* outperforms the average second-book rating in the LitRPG apocalypse subgenre — a category where series frequently dip as novelty fades.
+The *Apocalypse BREAKER* series is a highlight of Sean Oswald's work, and it benefits enormously from the collaboration with Aaron Renfroe, who brings his own well-developed instincts for world-building to the table. Renfroe is also the author behind *Father of Constructs*, *Spite the Dark*, and *The Resonance Cycle* — a body of work known for inventive magic and power systems — and that sensibility elevates *Apocalypse BREAKER* beyond a standard system-drops-on-Earth premise. The co-authorship produces something that feels genuinely engineered: the mechanics are tight, the pacing is purposeful, and the series hits its stride rather than losing momentum.
 
 ## Welcome to the Multiverse: The Induction Entry Point
 
@@ -40,7 +38,7 @@ For readers who want to start with Oswald's solo voice, *Induction: A LitRPG Apo
 
 ## Recommended Reading Order for Sean Oswald
 
-Ranked by accessibility for new readers, according to community data on [LitRPGTools.com](https://litrpgtools.com):
+Ranked by accessibility for new readers:
 
 1. *Induction* (Welcome to the Multiverse, Book 1) — best solo entry point
 2. *Apocalypse BREAKER* (Book 1, with Aaron Renfroe) — start here for the co-authored series

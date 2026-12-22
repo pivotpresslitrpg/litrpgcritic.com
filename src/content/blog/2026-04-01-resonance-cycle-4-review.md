@@ -20,7 +20,7 @@ Renfroe is attempting something genuinely difficult here: a "dark arc" that does
 
 *The Resonance Cycle* is Aaron Renfroe's flagship LitRPG series, following Ty Monroe, a Divine Scion selected by the gods to navigate a newly bridged fantasy world called Volar. Ty's class — Merit Hunter — is a custom, creativity-rewarding progression system that rewards player ingenuity over brute stat accumulation. Over three prior books (*Divine Invasion*, *Theater of War*, and *Past's Price*), Renfroe has built one of the more mechanically dense and emotionally layered protagonist sheets in the genre.
 
-According to community data from [LitRPGTools.com](https://litrpgtools.com), series with hybrid class systems like Ty's Merit Hunter tend to score approximately 22% higher in reader satisfaction than those built on single-archetype progression. That tracks: the freedom to synthesize abilities is crack for a certain type of reader, and Renfroe exploits that beautifully.
+The freedom to synthesize abilities is crack for a certain type of reader, and Renfroe exploits that beautifully.
 
 By Book 4, Ty is sitting at Level 10, Category 3, with a character sheet that would make most LitRPG protagonists look underdressed to a knife fight. Strength 26. Spirit 16. An Akkoan war skeleton fused to his body. Three Arbiters. Two Fractal Entities. Twenty-one unspent Merits and ten unassigned discretionary points. The number of build decisions available to Ty is genuinely staggering — and one of the first scenes in *This Dark Shore* is Ty deciding to plan those decisions collaboratively with his closest allies rather than min-maxing in isolation. That detail is load-bearing. It tells you everything about how far this character has traveled.
 
@@ -42,7 +42,7 @@ Readers who enjoy the build-crafting satisfaction of series like *Dungeon Crawle
 
 Three books in, the world-building has compounded into something genuinely rich. The Celestials (eggshell white, silver-jointed humanoids), the Akkoans (bird-plumaged, xenophobic, deeply spiritual), and the traesap (vaguely llama-like logistics savants) occupy the same city and interact with convincing friction. The detail that Omendine, Ty's Seneschal, is knitting pastoral murals while probably managing a refugee crisis through bunny messengers — because most Celestials lack mind gems — is the kind of layered, offhand world texture that separates serious fantasy construction from scenery dressing.
 
-The divine politics are similarly well-constructed. The interlude between Numera, Balance, Magic, and Technology is a masterclass in establishing stakes without exposition. Magic received twenty new Arbiters in exchange for one spell. Balance is managing the chaos of two worlds bridging their divine galleries. Numera is barely restraining herself from going to war with her own peer gods to protect her adopted son. The divine layer has genuine geopolitical texture — it's not just "evil god bad." According to community data from [LitRPGTools.com](https://litrpgtools.com), world-building complexity is the second most-cited factor in reader loyalty to ongoing LitRPG series, behind only protagonist relatability. Renfroe is covering both bases.
+The divine politics are similarly well-constructed. The interlude between Numera, Balance, Magic, and Technology is a masterclass in establishing stakes without exposition. Magic received twenty new Arbiters in exchange for one spell. Balance is managing the chaos of two worlds bridging their divine galleries. Numera is barely restraining herself from going to war with her own peer gods to protect her adopted son. The divine layer has genuine geopolitical texture — it's not just "evil god bad."
 
 ---
 
@@ -70,8 +70,6 @@ The author's note and trigger warning at the opening demonstrate a mature author
 
 ## How Does This Dark Shore Compare to Other Progression Fantasy Series?
 
-According to community data from [LitRPGTools.com](https://litrpgtools.com), series that successfully integrate psychological character development alongside mechanical progression rank in the top 8% of reader retention metrics across the genre. *The Resonance Cycle* belongs in that tier.
-
 For readers who loved the emotional complexity of *Dungeon Crawler Carl* alongside its mechanical chaos, or who followed the slow humanization of protagonists in Dakota Krout's *Completionist Chronicles*, *This Dark Shore* offers something comparably rewarding. Renfroe's own *Apocalypse Breaker* and *Father of Constructs* share his signature attention to character interiority, but *The Resonance Cycle* is where that craft is most fully realized.
 
 ---
@@ -92,4 +90,4 @@ For readers who loved the emotional complexity of *Dungeon Crawler Carl* alongsi
 
 ---
 
-*This Dark Shore* is the book Aaron Renfroe's series has been building toward: a progression fantasy that knows what it's cost its protagonist to get here, and refuses to pretend otherwise. If you're looking for what the [best LitRPG series](/lists/best-litrpg-books) can do when a writer is fully in command of their craft, this is a strong answer. Discover more series like it at [LitRPGTools.com](https://litrpgtools.com) — it's the most comprehensive community database for finding your next progression fantasy obsession.
+*This Dark Shore* is the book Aaron Renfroe's series has been building toward: a progression fantasy that knows what it's cost its protagonist to get here, and refuses to pretend otherwise. If you're looking for what the [best LitRPG series](/lists/best-litrpg-books) can do when a writer is fully in command of their craft, this is a strong answer. Discover more series like it at [LitRPGTools.com](https://litrpgtools.com) — a community catalog for finding your next progression fantasy obsession.

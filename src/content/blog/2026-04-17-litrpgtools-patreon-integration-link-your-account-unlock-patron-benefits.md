@@ -39,7 +39,7 @@ LitRPGTools.com is not a corporate product. It's a genre-specific tool built by 
 
 The problem with voluntary donation models is that they're invisible. You can Patreon-support a platform and have no presence inside it — no signal to yourself that it's doing anything, no recognition from others that you're contributing. The integration fixes that asymmetry. Patron support becomes visible: on your profile, in the platform's understanding of who its core users are, and in the tier-matched benefits you receive.
 
-Based on our analysis of the LitRPG community's relationship with platforms like this, reader investment tends to track directly with feature velocity. Platforms with stronger patron communities ship faster because they can justify the development time. The catalog maintenance, slop detection, reading order tools, and community ratings that make LitRPGTools.com useful don't happen for free.
+Platforms with stronger patron communities ship faster because they can justify the development time. The catalog maintenance, slop detection, reading order tools, and community ratings that make LitRPGTools.com useful don't happen for free.
 
 The Patreon integration connects the people most invested in seeing those features improve with the platform's ability to build them.
 

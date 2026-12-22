@@ -47,7 +47,7 @@ The [dungeon-core](/lists/best-dungeon-core) and [game-lit](/lists/best-gamelit)
 
 ### Defiance of the Fall *(Stopped at Book 6)*
 
-[Defiance of the Fall](https://litrpgtools.com) sits in the top tier of tracked series ratings on LitRPGTools.com — not because it's overrated, but because it genuinely has an enormous audience and earns those ratings for those readers. The system design is meticulous. Zac's progression feels earned. The author updates consistently and the community engagement is exceptional.
+[Defiance of the Fall](https://litrpgtools.com) is not overrated. It genuinely has an enormous audience and earns its place with those readers. The system design is meticulous. Zac's progression feels earned. The author updates consistently.
 
 **Where it lost me:** Volume. Specifically, the length of individual entries and the density of stat windows by book six. I track how much of my attention is held within individual chapters, and I found myself skimming cultivation calculations rather than engaging with them — which is a signal I've learned to respect. When you're skimming a series whose main appeal is the stat progression, the fit is off.
 

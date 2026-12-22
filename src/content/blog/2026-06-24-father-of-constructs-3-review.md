@@ -20,7 +20,7 @@ Renfroe opens with a stark epigraph dedicating the book to L.E. Modesitt Jr., an
 
 *The Eldritch Artisan* picks up with Harvey Laetus, a 62-year-old legendary-class construct artificer, in the aftermath of devastating events at Crystal Bay. Forced back toward the city of Saito to find allies who have gone missing near the Vodul crater, Harvey travels alongside his ward Tabitha, his sentient forge-construct Reacher, and his partner Wren — the Mistress of Spies. Meanwhile, a shadowy organization is mobilizing to capture Harvey and coerce him into completing weapons research he wants nothing to do with. It is, in the best possible framing, a story about a brilliant old man being chased by people who have badly underestimated him.
 
-According to reader ratings on [LitRPGTools.com](https://litrpgtools.com), crafting-focused LitRPG titles with strong mentor-apprentice dynamics score approximately 18% higher in reader retention than the subgenre average — and you can feel exactly why that is when reading the dynamic between Harvey and Tabitha.
+A strong mentor-apprentice dynamic pays off, and you can feel exactly why when reading the dynamic between Harvey and Tabitha.
 
 ---
 

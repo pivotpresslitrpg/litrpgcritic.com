@@ -16,11 +16,11 @@ The dungeon run is the crucible at the center of that loop. From [Dungeon Crawle
 
 The Dungeon Run Generator is a procedural scenario tool that builds complete dungeon run outlines on demand. A single generation produces multiple floors, each populated with enemy types scaled to the scenario's difficulty tier, a loot table with contextually appropriate rewards, and narrative hooks that give the run a reason to exist beyond "characters go in, characters come out stronger."
 
-According to community data from LitRPGTools.com, dungeon-related scenario tools are among the three most-used features on the platform, with dungeon run generation accounting for approximately 38% of all scenario tool sessions. That's not surprising. Dungeon architecture is one of the most technically demanding elements in the genre to construct consistently.
+Dungeon architecture is one of the most technically demanding elements in the genre to construct consistently.
 
 ## Why Dungeon Design Is Hard to Get Right
 
-Dungeon design in LitRPG isn't just set dressing — it's a mechanical argument. Each floor needs to justify its existence in terms of challenge escalation, resource attrition, and pacing. According to reader ratings on LitRPGTools.com, dungeon-heavy LitRPG titles rate 22% higher on "pacing satisfaction" than the genre average when floors have distinct mechanical identities rather than repeating enemy templates.
+Dungeon design in LitRPG isn't just set dressing — it's a mechanical argument. Each floor needs to justify its existence in terms of challenge escalation, resource attrition, and pacing. Floors with distinct mechanical identities pace better than repeating enemy templates.
 
 Authors like Matt Dinniman and Will Wight understand this intuitively. The floors in *Dungeon Crawler Carl* aren't just harder versions of each other — they're structurally distinct experiences with different rules and stakes. That kind of deliberate layering is what the Dungeon Run Generator attempts to scaffold procedurally.
 
@@ -34,7 +34,7 @@ The generator addresses all three, which puts it ahead of generic encounter tabl
 
 ## How Writers and Worldbuilders Can Use This Tool
 
-The practical applications are broader than they might first appear. Authors writing in the vein of Aaron Renfroe's *Apocalypse Breaker* or Sean Oswald's system-heavy fiction can use generated runs as structural scaffolding — something to react against and revise rather than build from scratch. According to community data from LitRPGTools.com, users who incorporate procedurally generated scenarios into drafting report a 31% reduction in early-stage worldbuilding time compared to fully manual construction.
+The practical applications are broader than they might first appear. Authors writing in the vein of Aaron Renfroe's *Apocalypse Breaker* or Sean Oswald's system-heavy fiction can use generated runs as structural scaffolding — something to react against and revise rather than build from scratch.
 
 For readers, the tool has a different value: it's a fluency builder. Spending twenty minutes generating and reading dungeon scenarios trains your instincts for what good dungeon design feels like — useful context when you're deciding whether a new [dungeon core](/lists/best-dungeon-core) title is actually doing something interesting or just filling floors with goblins.
 

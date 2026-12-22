@@ -14,7 +14,7 @@ April brought a genuinely varied slate of new entries across the genre's major s
 
 ## Best New LitRPG Releases – April 2026
 
-The strongest releases this month, ranked by initial community reception according to reader ratings on [LitRPGTools.com](https://litrpgtools.com):
+The strongest releases this month:
 
 1. **Breaking the Heavens with Science** by Yaruzo
 2. **Fool's Play** (System Apocalypse: Kismet) by Tao Wong & David R. Packer
@@ -25,19 +25,19 @@ The strongest releases this month, ranked by initial community reception accordi
 
 ## What Is Breaking the Heavens with Science?
 
-*Breaking the Heavens with Science* is a [cultivation fiction](/blog/what-is-cultivation-fiction) novel that deliberately weaponizes the genre's own tropes against itself, and it's one of the more interesting debut-style entries we've seen this year. Yaruzo's premise — a protagonist applying rigorous scientific methodology to a xianxia progression system — plays out with genuine wit and mechanical creativity. Where most cultivation novels ask you to accept mystical logic on faith, this one interrogates it. According to community data from LitRPGTools.com, xianxia-adjacent [progression fantasy](/blog/what-is-progression-fantasy) titles with a comedic or subversive angle perform roughly 22% better on initial reader retention than straight-faced cultivation entries. That tracks here.
+*Breaking the Heavens with Science* is a [cultivation fiction](/blog/what-is-cultivation-fiction) novel that deliberately weaponizes the genre's own tropes against itself, and it's one of the more interesting debut-style entries we've seen this year. Yaruzo's premise — a protagonist applying rigorous scientific methodology to a xianxia progression system — plays out with genuine wit and mechanical creativity. Where most cultivation novels ask you to accept mystical logic on faith, this one interrogates it.
 
 ## System Apocalypse Fans – Fool's Play Delivers
 
-Tao Wong, one of the genre's most reliable architects — whose work sits comfortably alongside Matt Dinniman's [Dungeon Crawler Carl](/lists/books-like-dungeon-crawler-carl) in terms of community staying power — returns with the Kismet spinoff line. *Fool's Play* co-written with David R. Packer expands the System Apocalypse universe laterally rather than continuing the main trunk, and that's a smart structural choice. New readers get a real entry point. Long-time fans get fresh POV and setting without retreading familiar ground. According to community data from LitRPGTools.com, spinoff entries in established LitRPG universes account for over 30% of series re-engagement among lapsed readers.
+Tao Wong, one of the genre's most reliable architects — whose work sits comfortably alongside Matt Dinniman's [Dungeon Crawler Carl](/lists/books-like-dungeon-crawler-carl) in terms of community staying power — returns with the Kismet spinoff line. *Fool's Play* co-written with David R. Packer expands the System Apocalypse universe laterally rather than continuing the main trunk, and that's a smart structural choice. New readers get a real entry point. Long-time fans get fresh POV and setting without retreading familiar ground.
 
 ## Dungeon Core Readers – The Bee Dungeon Book 5 Continues to Shine
 
-[Dungeon core](/lists/best-dungeon-core) as a subgenre rewards authors who commit to a consistent internal logic, and Icalos has done exactly that across five books now. *Bee-friending New Neighbors?* maintains the ecological world-building and colony-management systems that made the series a community favorite. It is genuinely one of the more original dungeon core conceits in the current market — the hive-mind progression mechanics reward patient readers who've followed from book one.
+[Dungeon core](/lists/best-dungeon-core) as a subgenre rewards authors who commit to a consistent internal logic, and Icalos has done exactly that across five books now. *Bee-friending New Neighbors?* maintains the ecological world-building and colony-management systems that set the series apart. It is genuinely one of the more original dungeon core conceits in the current market — the hive-mind progression mechanics reward patient readers who've followed from book one.
 
 ## Cozy LitRPG Is Having a Moment
 
-*Nothing But Brew Skies* (Beers and Beards Book 4) by JollyJupiter is further evidence of what Wolfe Locke's *Beers and Beards*-adjacent cozy LitRPG boom has demonstrated: there's a substantial, underserved readership that wants progression systems without relentless combat loops. According to community data from LitRPGTools.com, cozy LitRPG titles have grown to represent nearly 18% of new series launches in 2025-2026, up from under 8% in 2022. JollyJupiter's brewing-craft progression system remains one of the most satisfying low-stakes skill trees in the genre.
+*Nothing But Brew Skies* (Beers and Beards Book 4) by JollyJupiter is for readers who want progression systems without relentless combat loops. JollyJupiter's brewing-craft progression system remains one of the most satisfying low-stakes skill trees in the genre.
 
 ## Also Worth Your Time
 

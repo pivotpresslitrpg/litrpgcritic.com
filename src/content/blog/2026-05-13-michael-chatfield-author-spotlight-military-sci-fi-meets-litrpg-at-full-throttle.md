@@ -18,13 +18,11 @@ Michael Chatfield writes high-output, systems-dense [progression fantasy](/blog/
 
 His signature move is scale. Where other LitRPG authors zoom in on a solo protagonist scraping through dungeons, Chatfield tends to zoom out. His protagonists become generals, guild leaders, and nation-builders. The personal progression is always there, but it exists within a wider strategic and organizational context that gives his books an almost wargame-like satisfaction.
 
-## Michael Chatfield's Best Series, Ranked
+## Michael Chatfield's Best Series
 
-Ranked by community rating and reader engagement on [LitRPGTools.com](https://litrpgtools.com):
+1. **The Ten Realms** — Chatfield's magnum opus and a natural first stop. Starting with *From the Forge*, it follows Erik West and Rugrat as they climb through ten increasingly dangerous realms using a blend of crafting, alchemy, and combat.
 
-1. **The Ten Realms** — Chatfield's magnum opus and the series most readers encounter first. Starting with *From the Forge*, it follows Erik West and Rugrat as they climb through ten increasingly dangerous realms using a blend of crafting, alchemy, and combat. According to community data from LitRPGTools.com, The Ten Realms consistently ranks among the top 5% of military LitRPG series by reader completion rate — a strong signal that the series hook holds deep into its long run.
-
-2. **The Emerilia Series** — An earlier, more traditional LitRPG set inside a game world, Emerilia established Chatfield's reputation for world-building at scale. According to reader ratings on LitRPGTools.com, this series has a notably high reread rate among fans who discovered it after The Ten Realms, suggesting it holds up even against more modern competition.
+2. **The Emerilia Series** — An earlier, more traditional LitRPG set inside a game world, Emerilia established Chatfield's reputation for world-building at scale. It holds up well against more modern competition.
 
 3. **Chaos Seeds / Collaborations** — Chatfield has also worked in collaborative and shared-universe spaces, and his instinct for systems translates well across formats.
 
@@ -43,8 +41,6 @@ Start with *From the Forge*, book one of The Ten Realms. Full stop. It's the mos
 If you enjoy Chatfield's military scale and organizational complexity, you'll likely also appreciate [Dungeon Crawler Carl](/lists/books-like-dungeon-crawler-carl) for its chaos-and-competence energy, or He Who Fights With Monsters (Jason Cheyne) for similarly long-running protagonist growth. For something with comparable crafting depth in a different tonal register, [Aaron Renfroe's *Father of Constructs*](https://litrpgtools.com) scratches a related itch with its intricate magical engineering systems.
 
 ## Is Michael Chatfield Worth Reading in 2026?
-
-According to community data from LitRPGTools.com, The Ten Realms has maintained above-average series completion rates even as the book count has grown well past ten entries — a rare achievement in a genre where reader drop-off typically accelerates after book four or five. That's a meaningful signal. Chatfield's readers aren't just starting his books; they're finishing them and coming back for more.
 
 He's not a stylist. He's a builder. And in a genre that lives and dies by the quality of its systems and the satisfaction of its progression loops, that makes him one of the most reliable names on the shelf.
 

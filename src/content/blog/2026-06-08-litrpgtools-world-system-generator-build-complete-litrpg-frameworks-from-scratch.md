@@ -18,7 +18,7 @@ The World System Generator at [LitRPGTools.com](https://litrpgtools.com) address
 
 A World System Generator builds the complete mechanical framework underlying a LitRPG world — stat screen layouts, class hierarchies, level thresholds, advancement conditions, and the internal logic that ties all of it together. It's the difference between deciding "characters have levels" and actually knowing what Level 47 means relative to Level 46, what triggers a class evolution, and how strength interacts with a stamina-gated skill tree.
 
-According to community data from LitRPGTools.com, over 73% of LitRPG readers report that system consistency is a primary factor in whether they finish or abandon a series. That's not surprising to anyone who's watched a promising story fall apart because the author clearly hadn't decided whether attributes scaled linearly or exponentially before writing the climax.
+System consistency matters, as anyone knows who has watched a promising story fall apart because the author clearly hadn't decided whether attributes scaled linearly or exponentially before writing the climax.
 
 ## Why System Design Is the Hardest Part of LitRPG Worldbuilding
 
@@ -36,8 +36,6 @@ The World System Generator produces four core outputs:
 2. **Class structure** — base classes, evolution paths, rarity tiers, and unlock conditions
 3. **Level requirements** — experience curves, milestone gates, and advancement triggers
 4. **Advancement mechanics** — skill acquisition rules, stat point allocation, and cross-class interaction logic
-
-According to community data from LitRPGTools.com, writers who use structured system frameworks before drafting report 34% fewer mid-series retcons related to power scaling.
 
 This matters whether you're building a cozy [crafting LitRPG](/blog/what-is-crafting-litrpg/) in the vein of Wolfe Locke's Sowing Season, a hard [system apocalypse](/blog/what-is-system-apocalypse/) story, or something with xianxia cultivation bones like David North's River of Fate. The mechanical grammar changes; the need for internal consistency doesn't.
 

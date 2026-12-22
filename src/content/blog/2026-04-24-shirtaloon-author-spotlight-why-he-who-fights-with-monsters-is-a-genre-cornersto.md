@@ -12,7 +12,7 @@ featured: false
 
 ## Who Is Shirtaloon?
 
-Shirtaloon is the author behind *He Who Fights With Monsters*, one of the most widely read LitRPG series currently publishing. Travis Deverell began posting the story on Royal Road before it transitioned into a full commercial release, a trajectory that mirrors the web-serial-to-novel pipeline that has produced some of the genre's most beloved titles. According to community data from LitRPGTools.com, *He Who Fights With Monsters* consistently ranks among the top-rated long-running LitRPG series on the platform — with Book 9 earning a rare 5.0-star community rating, placing it in the top 1% of tracked titles by reader satisfaction.
+Shirtaloon is the author behind *He Who Fights With Monsters*, one of the most widely read LitRPG series currently publishing. Travis Deverell began posting the story on Royal Road before it transitioned into a full commercial release, a trajectory that mirrors the web-serial-to-novel pipeline that has produced some of the genre's most beloved titles.
 
 ## What Makes He Who Fights With Monsters Distinctive?
 
@@ -40,9 +40,7 @@ New readers should begin at Book 1 and read in publication order. The series rew
 
 1. *He Who Fights With Monsters* (Book 1) — Start here, full stop
 2. Books 2–4 — The core arc solidifies; Jason's voice hits its stride
-3. Books 5–9 — The series expands in scope and ambition; Book 9's 5.0-star rating reflects a series operating at full power
-
-According to community data from LitRPGTools.com, readers who complete Book 3 have a completion rate for the full series that is approximately 73% higher than the genre average for long-running LitRPG titles — a strong signal that Shirtaloon earns and keeps reader investment.
+3. Books 5–9 — The series expands in scope and ambition, and Book 9 shows it operating at full power
 
 ## Where Shirtaloon Sits in the Genre Landscape
 

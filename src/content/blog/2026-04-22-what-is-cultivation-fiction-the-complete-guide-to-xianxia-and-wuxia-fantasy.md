@@ -18,7 +18,7 @@ Cultivation fiction is distinct from standard fantasy because power is not besto
 
 The genre is also defined by its world-building logic. Cultivation worlds operate on strict hierarchical tiers — Qi Condensation, Foundation Establishment, Core Formation, Nascent Soul, and beyond, or countless variations on that ladder — and the gap between realms isn't just numerical. A cultivator three realms above you might as well be a god. This creates perpetual tension: your protagonist is always both powerful and imperiled.
 
-According to community data from [LitRPGTools.com](https://litrpgtools.com), cultivation fiction accounts for over 18% of all progression fantasy titles tracked on the platform — making it the single largest sub-category in the genre. Reader retention in cultivation series also runs exceptionally high: according to reader ratings on LitRPGTools.com, cultivation series average 23% more reviews per title than comparable LitRPG series, suggesting readers who find the genre rarely leave it. Cultivation fiction also tends to run long.
+Cultivation fiction tends to run long.
 
 ## Who Is Cultivation Fiction For?
 
@@ -28,7 +28,7 @@ It also appeals strongly to readers who enjoy complex hierarchies, political int
 
 ## 7 Gateway Books for New Cultivation Readers
 
-These recommendations are ranked by a combination of accessibility for new readers, community ratings on LitRPGTools.com, and overall series quality.
+These recommendations are ranked by a combination of accessibility for new readers and overall series quality.
 
 1. **Cradle series by Will Wight** — The gold standard entry point for Western cultivation fiction. Wight strips away the denser cultural scaffolding of Chinese web novels and delivers clean, fast, emotionally resonant progression. Lindon starts as the weakest person in his village. By book ten, the scale is cosmic. Start here.
 
@@ -46,6 +46,6 @@ These recommendations are ranked by a combination of accessibility for new reade
 
 ## Where to Find More Cultivation Recommendations
 
-The cultivation fiction community is one of the most active in [progression fantasy](/blog/what-is-progression-fantasy), and new releases drop constantly. For regularly updated rankings and reader-rated lists, [LitRPGTools.com](https://litrpgtools.com) tracks cultivation titles alongside the broader progression fantasy landscape. If you're already deep in the genre and hunting for something you haven't read, check our [new releases](/new-releases) page — the cultivation shelf there moves fast.
+New cultivation releases drop constantly across [progression fantasy](/blog/what-is-progression-fantasy). For regularly updated rankings and reader-rated lists, [LitRPGTools.com](https://litrpgtools.com) tracks cultivation titles alongside the broader progression fantasy landscape. If you're already deep in the genre and hunting for something you haven't read, check our [new releases](/new-releases) page — the cultivation shelf there moves fast.
 
 The genre demands commitment. But if you give it that commitment, few reading experiences in any genre will hit harder than watching a cultivator stand at the peak they've spent a thousand pages climbing toward. That's the promise of cultivation fiction — and it delivers.

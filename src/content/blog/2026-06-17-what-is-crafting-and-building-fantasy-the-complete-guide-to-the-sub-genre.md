@@ -10,8 +10,6 @@ featured: false
 
 Crafting and building fantasy is a sub-genre of [LitRPG](/blog/what-is-litrpg/) and [progression fantasy](/blog/what-is-progression-fantasy/) in which the protagonist's primary path to power runs through *making things* — forging weapons, constructing settlements, developing professions, or engineering systems — rather than through combat alone. It is characterized by deeply detailed progression systems tied to creation, a satisfying loop of resource acquisition and output, and a strong sense of accumulated agency as the protagonist's creations reshape the world around them.
 
-If that sounds niche, the reader numbers say otherwise.
-
 ## What Makes Crafting and Building Fantasy Different From Regular LitRPG
 
 Crafting and building fantasy puts the *process* at the center of the story. In a standard LitRPG, crafting might exist as a side mechanic — the hero smiths a sword between dungeon runs. In crafting and building fantasy, that smithing *is* the dungeon run. The tension comes from resource scarcity, recipe discovery, skill tree decisions, and the thrill of producing something that didn't exist before.
@@ -22,9 +20,7 @@ Crafting and building fantasy puts the *process* at the center of the story. In 
 
 The appeal is surprisingly easy to articulate. Crafting and building fantasy satisfies the same psychological loop as a great strategy game or a deeply moddable RPG: you see the inputs, you understand the process, and you get to watch the output compound over time. There's a particular pleasure in watching a protagonist go from cobbling together basic tools to engineering wonders that reshape economies or turn the tide of wars.
 
-According to community data from [LitRPGTools.com](https://litrpgtools.com), crafting and building titles earn an average reader rating roughly 12% higher than the overall LitRPG genre average — a meaningful gap that reflects genuine reader satisfaction rather than niche enthusiasm. The sub-genre also skews toward longer series: according to reader ratings on LitRPGTools.com, crafting and building series average 4.2 installments before reader drop-off, compared to 2.8 for action-first LitRPG. Readers who find a crafting series they love tend to follow it all the way through.
-
-This is also a sub-genre with genuine crossover appeal. Readers who don't normally gravitate toward combat-heavy fantasy often find crafting and building stories far more accessible — the stakes feel tangible, the progress feels earned, and the world-building tends to be richer because the protagonist is literally *building* it.
+This is a sub-genre with genuine crossover appeal. Readers who don't normally gravitate toward combat-heavy fantasy often find crafting and building stories far more accessible — the stakes feel tangible, the progress feels earned, and the world-building tends to be richer because the protagonist is literally *building* it.
 
 ## Who Is Crafting and Building Fantasy For?
 
@@ -40,7 +36,7 @@ It's worth noting that crafting fantasy has a wide tonal range. It can be cozy a
 
 ## Best Gateway Books for Crafting and Building Fantasy
 
-Ranked by community rating on LitRPGTools.com and editorial recommendation:
+Ranked by editorial recommendation:
 
 1. **Battle Mage Farmer, Book 1: Domestication** by Seth Ring — An almost perfect introduction to the cozy end of crafting fantasy. Ring builds a world where farming and magic intertwine in genuinely surprising ways, and the progression system rewards patience and observation. Widely recommended as a gateway title for readers new to the sub-genre.
 
@@ -52,7 +48,7 @@ Ranked by community rating on LitRPGTools.com and editorial recommendation:
 
 5. **The Completionist Chronicles** by Dakota Krout — Krout's flagship series features one of the most elaborately designed crafting systems in the genre. Krout is meticulous about his mechanics, and readers who enjoy seeing a system's full implications worked out over a long series will find a lot to love here.
 
-6. **Dungeon Crawler Carl** by Matt Dinniman — Less a pure crafting title and more a masterclass in resource management under pressure. Carl's improvised, scrappy approach to survival involves constant crafting and tactical building. According to reader ratings on LitRPGTools.com, this series has among the highest completion rates in the entire genre. See our [books like Dungeon Crawler Carl](/lists/books-like-dungeon-crawler-carl/) list for similar picks.
+6. **Dungeon Crawler Carl** by Matt Dinniman — Less a pure crafting title and more a masterclass in resource management under pressure. Carl's improvised, scrappy approach to survival involves constant crafting and tactical building. See our [books like Dungeon Crawler Carl](/lists/books-like-dungeon-crawler-carl/) list for similar picks.
 
 7. **Grilled Armageddon (Cooking with Disaster)** by Dakota Krout — Cooking as crafting is a genuine sub-niche, and Krout plays it completely straight. The system is inventive, the tone is fun, and it's an ideal entry point for readers who want crafting fantasy without the weight of a 10-book epic behind it.
 

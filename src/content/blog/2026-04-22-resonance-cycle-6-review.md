@@ -40,7 +40,7 @@ The system design here is sophisticated without being opaque. Ty's progression i
 2. **The Law/Chaos mana interaction system** — used tactically to shatter restraints, fry electronics, and break magical locks, with specific mana costs noted
 3. **The Boon of Gravity / Telekinesis dual-layer** — a beautifully clean example of ability stacking with genuine tradeoffs (one arm rendered useless during Telekinesis use)
 
-According to community data from [LitRPGTools.com](https://litrpgtools.com), series that maintain mechanical coherence across six-plus books rank approximately 40% higher in long-term reader retention than those that retcon or inflate systems arbitrarily. Renfrew's system holds. The hard cap on Strength at 30 without divine attribute access, the cost-doubling for Intellect and Spirit increases, the specific newton-based force calculation on Boon of Gravity — these feel like a designer's choices, not a writer papering over power creep.
+Mechanical coherence matters across six-plus books, and Renfrew's system holds. The hard cap on Strength at 30 without divine attribute access, the cost-doubling for Intellect and Spirit increases, the specific newton-based force calculation on Boon of Gravity — these feel like a designer's choices, not a writer papering over power creep.
 
 For readers who love [Dungeon Crawler Carl](/lists/books-like-dungeon-crawler-carl) for its inventive ability use in desperate situations, the escape sequence in Chapter 1 delivers comparable satisfaction. Ty doesn't punch his way out — he reads his environment, layers Law mana into a chaos attack, absorbs a divine artifact through an emerging rib of Living Essence, and ghosts ahead using his kestrel familiar's senses to scout teleport destinations. It's tactical, it's weird, and it earns every beat.
 
@@ -93,4 +93,4 @@ For readers coming from [He Who Fights With Monsters](https://litrpgcritic.com/l
 
 ---
 
-Discover more [progression fantasy recommendations](/lists/best-litrpg-books) and track new releases across the genre at [LitRPGTools.com](https://litrpgtools.com) — the community data there is genuinely useful for finding what to read after you finish this one.
+Discover more [progression fantasy recommendations](/lists/best-litrpg-books) and track new releases across the genre at [LitRPGTools.com](https://litrpgtools.com) — the community ratings there are genuinely useful for finding what to read after you finish this one.

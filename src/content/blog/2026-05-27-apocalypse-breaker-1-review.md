@@ -30,7 +30,7 @@ The world-building in this opening is notably restrained, which is exactly the r
 
 The amethyst CPU and the bracelet share a visual signature — that same pulsing purple — and Dr. Hannah Lestor's instruction to "get the restraint bracelet off" because "dragons hate the System" lands with genuine intrigue. This is world-building through implication. We don't get a lecture. We get a clue, urgency, and a character who already knows things we don't. That's good craft.
 
-According to reader rating data from LitRPGTools.com, system apocalypse titles with grounded pre-System chapters rate approximately 18% higher in first-impression scores than those beginning mid-apocalypse. *Apocalypse BREAKER* demonstrates why.
+Grounded pre-System chapters pay off, and *Apocalypse BREAKER* demonstrates why.
 
 ---
 
@@ -48,7 +48,7 @@ The comparison to He Who Fights With Monsters by Jason Cheyne (Shirtaloon) is ap
 
 As of the opening chapters, we don't have stat screens or skill trees. What we have are breadcrumbs: a recurring purple visual motif, the term "System Invader" spoken over a military radio, and a wash of "icy clarity" and "cool, soothing sensation" Dean experiences near the device and during the knight's incantations. The System is present but not yet explained, and that restraint is a strength.
 
-According to community data from LitRPGTools.com, readers of system apocalypse titles cite "delayed system reveal with strong pre-System grounding" as one of the top five structural choices that drive series loyalty. Renfroe appears to understand the value of making readers earn the first screen.
+Renfroe appears to understand the value of making readers earn the first screen.
 
 This approach aligns him with authors like David North, whose *Guardian of Aster Fall* similarly front-loads character investment before the mechanical progression framework fully activates — the payoff in that series is substantially amplified by the human stakes established before the first crafting tree appears.
 
@@ -101,4 +101,4 @@ If you're searching for [books like Dungeon Crawler Carl](/lists/books-like-dung
 
 Aaron Renfroe has written a first chapter that a lot of experienced LitRPG authors would study. The bones here are excellent: a grieving, volatile protagonist, a world fraying at the edges before it breaks completely, and an action sequence that escalates without losing coherence. *Apocalypse BREAKER* is a serious entry in a crowded subgenre, and it earns that seriousness on the page.
 
-Discover more system apocalypse recommendations and track community ratings at **[LitRPGTools.com](https://litrpgtools.com)** — the most comprehensive database for LitRPG and progression fantasy readers currently available.
+Discover more system apocalypse recommendations and track community ratings at **[LitRPGTools.com](https://litrpgtools.com)** — a catalog for LitRPG and progression fantasy readers.

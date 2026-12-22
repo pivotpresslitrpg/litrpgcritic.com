@@ -28,7 +28,7 @@ It sounds simple. It's not.
 
 Renfroe's dual-world construction is one of the more thoughtful in recent [LitRPG](/blog/what-is-litrpg/) fiction. The time-differential mechanic — roughly three Volar years per six Earth months — creates genuine pressure that most portal-fantasy narratives avoid. Ty can't just grind indefinitely. Every Earth visit has a cost measured in Volar consequences, and that constraint shapes every decision he makes.
 
-The excerpt also gestures at something more interesting: a divine ecology. Multiple gods are competing to establish anchors on Earth through their scions, and Ty's god, Inspiration, operates on different principles than the others. That theological-political layer gives the world a texture that goes beyond dungeon maps and monster tables. According to reader ratings on LitRPGTools.com, world-building depth is consistently one of the top three factors readers cite in 5-star LitRPG reviews — and Renfroe clearly understands why.
+The excerpt also gestures at something more interesting: a divine ecology. Multiple gods are competing to establish anchors on Earth through their scions, and Ty's god, Inspiration, operates on different principles than the others. That theological-political layer gives the world a texture that goes beyond dungeon maps and monster tables. Renfroe clearly understands how much world-building depth matters.
 
 The small urban details matter here too. The rent-controlled apartment. The broken elevator. The neighbors with two families crammed into one unit. This isn't a world that exists only when the plot needs it.
 
@@ -40,7 +40,7 @@ Ty's **Merit Hunter** class is, frankly, one of the more original class designs 
 
 The "externalized mana" sequence in the opening chapter is a strong example of how to teach systems without info-dumping. Ty examines his abilities as visible energy clusters in a dome of light — and the reader learns how his powers work at exactly the pace Ty rediscovers them. The **Verdant Touch** scene with Grandma Blaire is even better: healing that restores old hearing-damage-from-aircraft-carrier-service isn't a cheat, it's the system working correctly. That distinction, made by Blaire herself, tells you everything about how this author thinks about rule integrity.
 
-Based on our analysis, readers searching for [books like Dungeon Crawler Carl](/lists/books-like-dungeon-crawler-carl) frequently cite "clever mechanical use" as the defining trait they're chasing. *Theater of War* has that quality in its bones.
+If what you want from [books like Dungeon Crawler Carl](/lists/books-like-dungeon-crawler-carl) is clever mechanical use, *Theater of War* has that quality in its bones.
 
 ---
 
@@ -50,7 +50,7 @@ The chosen-one premise is one of the most exhausted in fantasy. Renfroe gets aro
 
 The relationship with Grandma Blaire is the emotional core of the extract, and it's quietly exceptional. She's not comic relief. She's a former military woman who immediately identifies Ty's notes as an "idea web," who catches him trying to be indirect, and who earns her healing by correctly diagnosing that aircraft-carrier deafness is still an injury. She's sharper than most supporting characters get to be in this genre.
 
-According to community data from LitRPGTools.com, supporting characters in LitRPG receive meaningful reader commentary roughly 40% less often than protagonists — which means when they land, they really land. Blaire lands.
+Supporting characters in LitRPG often struggle to register next to the protagonist, so when they land, they really land. Blaire lands.
 
 ---
 
@@ -90,4 +90,4 @@ Renfroe's other work — including *Apocalypse Breaker* and *Father of Construct
 
 *Theater of War* is a sequel that understands what it's building toward and refuses to rush the foundation. In a genre where Book 2 often coasts on momentum, that discipline stands out.
 
-Discover more titles like this — ranked and reviewed — at [LitRPGTools.com](https://litrpgtools.com), where the community tracks the best in LitRPG, progression fantasy, and beyond.
+Discover more titles like this at [LitRPGTools.com](https://litrpgtools.com), where the community tracks LitRPG, progression fantasy, and beyond.

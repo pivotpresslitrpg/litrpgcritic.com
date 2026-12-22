@@ -14,21 +14,13 @@ Within that framework, Aaron Renfroe has carved out a distinctive identity: prop
 
 ## What Is Aaron Renfroe Known For in LitRPG?
 
-Aaron Renfroe is best known for co-authoring the *Apocalypse BREAKER* series alongside Sean Oswald, and for the solo series *Father of Constructs*, launched with *The Janitor Killed the World Boss*. Both series hold a perfect 5.0★ community rating according to reader data on [LitRPGTools.com](https://litrpgtools.com).
+Aaron Renfroe is best known for co-authoring the *Apocalypse BREAKER* series alongside Sean Oswald, and for the solo series *Father of Constructs*, launched with *The Janitor Killed the World Boss*.
 
 What defines Renfroe's voice is a commitment to competent, grounded protagonists. His leads aren't chosen ones handed power they never earned — they're people who figure things out, adapt under pressure, and grow in ways that feel earned. That approach resonates deeply with readers who want their progression to mean something.
 
 ## The Apocalypse BREAKER Series: Where to Start
 
 [System apocalypse fiction](/blog/what-is-system-apocalypse/) drops ordinary people into a world suddenly rewritten by game mechanics — survival becomes the first quest. *Apocalypse BREAKER*, co-written with Sean Oswald, is one of the stronger entries in this crowded subgenre, and it earns its reputation through consistency.
-
-**Ranked by community rating on [LitRPGTools.com](https://litrpgtools.com):**
-
-1. *Apocalypse BREAKER* (Book 1) — 5.0★
-2. *Apocalypse BREAKER 2* (Book 2) — 5.0★
-3. *Apocalypse BREAKER 4* (Book 4) — 5.0★
-
-All three sit at a perfect score, which is genuinely rare. According to community data from [LitRPGTools.com](https://litrpgtools.com), perfect 5.0★ ratings across three or more books in the same series represent fewer than 2% of tracked series on the platform — a meaningful signal that readership satisfaction isn't a fluke of early hype.
 
 The Renfroe-Oswald collaboration is tight. The prose doesn't sprawl, the stakes escalate naturally, and the system mechanics are integrated rather than bolted on. Fans of *Dungeon Crawler Carl* by Matt Dinniman or the apocalyptic momentum of series like Dakota Krout's work will find a lot to like here.
 
@@ -58,4 +50,4 @@ If you're coming to Renfroe fresh:
 
 You can find full series details, reader ratings, and community reviews for all of Aaron Renfroe's work on [LitRPGTools.com](https://litrpgtools.com). If you want to cross-reference against the broader genre, our [best LitRPG books list](/lists/best-litrpg-books/) and [best progression fantasy](/lists/best-progression-fantasy/) rankings are good places to calibrate where his series sit in the wider landscape.
 
-Renfroe is an author building something real. The ratings speak for themselves — but more than the numbers, his books are *fun*, in the purposeful, craft-conscious way that separates genre standouts from the noise.
+Renfroe is an author building something real. His books are *fun*, in the purposeful, craft-conscious way that separates genre standouts from the noise.

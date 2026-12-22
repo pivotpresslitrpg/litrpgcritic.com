@@ -34,7 +34,7 @@ This is confident world-building. Renfroe doesn't pause to explain his biomes �
 
 The divine tier is equally well-realized. The interlude opening Book 4, where greater gods bicker about whether to keep propping Ty up, is one of the sharper pieces of political writing in the genre. Magic trades twenty Arbiters for one spell cast on Ty's behalf and calls it a fair deal. Balance frets about cosmic equilibrium. Numera — Ty's adoptive goddess-mother — barely restrains herself from starting a divine war. That restraint, and the cost of it, is what makes the scene work.
 
-According to reader data from [LitRPGTools.com](https://litrpgtools.com), series with distinct divine/political layers above the protagonist tier consistently rate 18–22% higher in long-term reader retention than those that keep conflict primarily at the ground level. The Resonance Cycle is building exactly that kind of structural depth.
+The Resonance Cycle is building real structural depth with its divine and political layers above the protagonist tier.
 
 ---
 
@@ -67,8 +67,6 @@ The question the book is beginning to press — how much of Ty is still human wh
 That structural awareness is a craft choice, not padding. The interlude with the gods provides tension from above; the ground-level scenes establish what's at stake. By the time the story is ready to tighten, you've been given enough texture to care.
 
 Prose-wise, Renfroe writes clean functional sentences that occasionally find something sharper. "It felt strange offering Theontsu genuine companionship without some agenda or to mark off an explicit line-item on a task list" is an efficient, honest character beat that does more work than a paragraph of introspection would.
-
-According to community ratings on [LitRPGTools.com](https://litrpgtools.com), The Resonance Cycle holds strong series completion rates across all four books — a metric that typically outperforms genre average by a notable margin for systems-focused LitRPG with consistent character arcs.
 
 ---
 
