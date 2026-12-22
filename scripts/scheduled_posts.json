@@ -186,6 +186,14 @@
       "manifest": "research_sources/december-litrpg-releases.json",
       "status": "published",
       "published_at": "2026-12-18"
+    },
+    {
+      "publish_date": "2026-12-23",
+      "slug": "dungeon-crawler-carl-movie-good-news-for-litrpg",
+      "post_type": "critical_opinion",
+      "draft": "scheduled_posts/dungeon-crawler-carl-movie-good-news-for-litrpg.md",
+      "manifest": "research_sources/dungeon-crawler-carl-movie-good-news-for-litrpg.json",
+      "status": "scheduled"
     }
   ]
 }
