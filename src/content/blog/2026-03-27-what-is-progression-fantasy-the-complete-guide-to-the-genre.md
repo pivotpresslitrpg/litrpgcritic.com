@@ -1,6 +1,6 @@
 ---
 title: "What Is Progression Fantasy? The Complete Guide to the Genre"
-description: "Here's exactly what it is, why readers can't put it down, and the best books to start with."
+description: "Here's exactly what progression fantasy is, why readers can't put it down, and the best books to start with."
 date: "2026-03-27"
 type: "genre_explainer"
 author: "The LitRPG Critic"
