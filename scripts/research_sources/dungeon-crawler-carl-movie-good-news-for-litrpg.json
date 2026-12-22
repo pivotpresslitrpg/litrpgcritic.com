@@ -1,0 +1,32 @@
+{
+  "researched_at": "2026-12-22",
+  "source_artifacts": [
+    {
+      "label": "discovery-1222/dinniman-facts.md",
+      "sha256": "6386f838cad5a71f6a7b486238ef148ba7897573d6ce7dd379e39b6ddb9a45cf"
+    }
+  ],
+  "allowed_numbers": [
+    "21",
+    "2026",
+    "2020",
+    "2023",
+    "2027"
+  ],
+  "required_phrases": [
+    "in the works",
+    "in our view",
+    "none of this is guaranteed"
+  ],
+  "forbidden_phrases": [
+    "greenlit",
+    "confirmed film"
+  ],
+  "required_links": [
+    "https://www.thewrap.com/creative-content/movies/dungeon-crawler-carl-film-taika-waititi-to-direct-universal/",
+    "https://www.yahoo.com/entertainment/movies/articles/dungeon-crawler-carl-officially-gets-194009689.html",
+    "https://screenrant.com/dungeon-crawler-carl-movie-taika-waititi-adaptation/",
+    "https://www.inverse.com/entertainment/dungeon-crawler-carl-movie-tv-show-overlap",
+    "https://litrpgtools.com"
+  ]
+}
