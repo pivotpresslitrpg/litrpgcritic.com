@@ -26,7 +26,7 @@ In conventional fantasy, power is often static or arrives in convenient bursts. 
 
 ## Who Is Progression Fantasy For?
 
-Progression fantasy attracts three distinct reader types, and based on our analysis of 50,000+ titles and reader reviews, the overlap between these groups is enormous:
+Progression fantasy attracts three distinct reader types:
 
 1. **Gamers and former gamers** who understand the pleasure of a well-designed leveling curve and want to feel that in prose form.
 2. **Readers burned out on grimdark** who want protagonists who *win* — not necessarily easily, but eventually and convincingly.

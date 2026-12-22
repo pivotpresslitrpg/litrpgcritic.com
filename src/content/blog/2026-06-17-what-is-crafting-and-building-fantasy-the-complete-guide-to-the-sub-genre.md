@@ -16,7 +16,7 @@ If that sounds niche, the reader numbers say otherwise.
 
 Crafting and building fantasy puts the *process* at the center of the story. In a standard LitRPG, crafting might exist as a side mechanic — the hero smiths a sword between dungeon runs. In crafting and building fantasy, that smithing *is* the dungeon run. The tension comes from resource scarcity, recipe discovery, skill tree decisions, and the thrill of producing something that didn't exist before.
 
-[Base building LitRPG](/blog/what-is-base-building-litrpg/) is a closely related branch, where the emphasis shifts from individual crafted items toward constructing and managing a location — a town, a dungeon, a fortress, a farm. The two often overlap: a character might craft the tools needed to build the settlement, and build the settlement that funds the crafting. Based on our analysis of 50,000+ titles in the LitRPG and progression fantasy space, books that combine both elements consistently outperform pure-combat titles in long-term reader retention and series completion rates.
+[Base building LitRPG](/blog/what-is-base-building-litrpg/) is a closely related branch, where the emphasis shifts from individual crafted items toward constructing and managing a location — a town, a dungeon, a fortress, a farm. The two often overlap: a character might craft the tools needed to build the settlement, and build the settlement that funds the crafting.
 
 ## Why Readers Love This Sub-Genre
 

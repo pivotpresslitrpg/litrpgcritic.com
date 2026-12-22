@@ -14,7 +14,7 @@ Sean Oswald is one of the authors working squarely in that tradition, and doing 
 
 ## Who Is Sean Oswald?
 
-Sean Oswald is a LitRPG author best known for co-writing the **Apocalypse BREAKER** series alongside Aaron Renfroe. Based on our analysis of 50,000+ titles in the [LitRPG](/blog/what-is-litrpg/) space, co-authored series in this genre tend to succeed when both writers share a tightly unified creative vision — and the Apocalypse BREAKER books are a clear example of that working at its best. The series reads with a single, confident voice rather than the seams you sometimes notice in collaborative fiction.
+Sean Oswald is a LitRPG author best known for co-writing the **Apocalypse BREAKER** series alongside Aaron Renfroe. Co-authored series in this genre tend to succeed when both writers share a tightly unified creative vision — and the Apocalypse BREAKER books are a clear example of that working at its best. The series reads with a single, confident voice rather than the seams you sometimes notice in collaborative fiction.
 
 ## What Makes the Apocalypse BREAKER Series Stand Out?
 

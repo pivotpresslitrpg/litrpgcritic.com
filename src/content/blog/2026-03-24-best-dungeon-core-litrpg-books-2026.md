@@ -10,7 +10,7 @@ featured: false
 
 [Dungeon core](/blog/what-is-dungeon-core) is the LitRPG subgenre that flips the formula: instead of a hero fighting their way through a dungeon, the protagonist *is* the dungeon. You're building traps, designing floors, evolving monsters, and managing an ecosystem of threats — all while adventurers throw themselves at your walls trying to raid you for loot. It is, when done right, one of the most satisfying expressions of [progression fantasy](/blog/what-is-progression-fantasy) that the genre has produced.
 
-Based on our analysis of 50,000+ titles tracked on LitRPGTools.com, dungeon core consistently ranks as one of the top three LitRPG subgenres by reader retention — meaning people don't just start these series, they finish them and immediately search for more. The subgenre rewards readers who love strategic thinking, system-building that compounds over time, and that particular pleasure of watching something you've constructed become more than the sum of its parts.
+The subgenre rewards readers who love strategic thinking, system-building that compounds over time, and that particular pleasure of watching something you've constructed become more than the sum of its parts.
 
 Here are the best dungeon core LitRPG books worth your time in 2026, ranked by community rating and editorial judgment.
 

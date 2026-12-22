@@ -62,7 +62,7 @@ The intercutting structure — Ty's escape, Francis and Simmons at the monitors,
 
 The Hadarken sequence in particular is well-constructed antagonist work. The Vat Master Ormwell — terrified, ink-stained, clearly coerced — is more interesting in three paragraphs than many LitRPG villains manage across a volume. His forced activation of the orb, draining his own life to crack Law's Domain, gives the siege its mechanical justification while making the power dynamics among the Monster god's forces immediately legible.
 
-Based on our analysis of 50,000+ titles in the genre, pacing failures in books five and six of ongoing LitRPG series most commonly present as extended exposition dumps or inflation of stakes without character cost. *Knight Unleashed* shows neither symptom in its opening movement.
+Pacing failures in books five and six of ongoing LitRPG series most commonly present as extended exposition dumps or inflation of stakes without character cost. *Knight Unleashed* shows neither symptom in its opening movement.
 
 ---
 

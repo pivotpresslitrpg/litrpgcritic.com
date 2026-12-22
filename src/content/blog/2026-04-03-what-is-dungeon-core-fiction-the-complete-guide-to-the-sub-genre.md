@@ -18,7 +18,7 @@ Dungeon core flips the fundamental dynamic of fantasy adventure. In most [progre
 
 This creates a distinct reading experience: part tower-defense game, part god-simulator, part monster-collecting RPG. Readers who love systems, optimization puzzles, and the satisfaction of watching something they've built survive adversity tend to gravitate here strongly.
 
-Based on our analysis of reader behavior across 50,000+ titles in the LitRPG and progression fantasy space, dungeon core consistently ranks as one of the top three most-searched sub-genre terms — trailing only core LitRPG and cultivation fiction. According to community data from [LitRPGTools.com](https://litrpgtools.com), dungeon core titles receive an average reader rating approximately 8% higher than the broader LitRPG genre average, suggesting the audience is passionate and the niche is well-served by its best authors. That same data shows dungeon core series have a completion rate — meaning readers finish the first book and continue the series — that runs roughly 15% above the genre norm.
+According to community data from [LitRPGTools.com](https://litrpgtools.com), dungeon core titles receive an average reader rating approximately 8% higher than the broader LitRPG genre average, suggesting the audience is passionate and the niche is well-served by its best authors. That same data shows dungeon core series have a completion rate — meaning readers finish the first book and continue the series — that runs roughly 15% above the genre norm.
 
 In other words: readers who find dungeon core tend to *stay* in dungeon core.
 

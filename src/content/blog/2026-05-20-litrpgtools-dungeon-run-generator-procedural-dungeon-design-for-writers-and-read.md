@@ -24,7 +24,7 @@ Dungeon design in LitRPG isn't just set dressing — it's a mechanical argument.
 
 Authors like Matt Dinniman and Will Wight understand this intuitively. The floors in *Dungeon Crawler Carl* aren't just harder versions of each other — they're structurally distinct experiences with different rules and stakes. That kind of deliberate layering is what the Dungeon Run Generator attempts to scaffold procedurally.
 
-Based on our analysis of 50,000+ titles across the [LitRPG and progression fantasy](/blog/what-is-progression-fantasy) spectrum, the most memorable dungeon sequences share three structural features:
+The most memorable dungeon sequences share three structural features:
 
 1. **A mechanical surprise per floor** — an enemy ability, environmental rule, or constraint the reader didn't anticipate
 2. **A loot reward that creates a new decision** — not just power gain, but a choice about how to use it

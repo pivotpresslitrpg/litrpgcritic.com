@@ -22,7 +22,7 @@ Related sub-genres worth knowing: [cultivation fiction](/blog/what-is-cultivatio
 
 ## Why Is Progression Fantasy So Popular Right Now?
 
-According to community data from [LitRPGTools.com](https://litrpgtools.com), progression fantasy titles account for over 40% of all reader ratings submitted to the platform — the single largest slice of the LitRPG and adjacent genre ecosystem. Based on our analysis of 50,000+ titles tracked across the platform, progression fantasy books average a 4.3★ community rating, approximately 12% higher than the broader fantasy genre average on the same platform.
+According to community data from [LitRPGTools.com](https://litrpgtools.com), progression fantasy titles account for over 40% of all reader ratings submitted to the platform — the single largest slice of the LitRPG and adjacent genre ecosystem.
 
 The appeal isn't complicated. Progression fantasy delivers something deeply satisfying on a psychological level: visible, measurable improvement. Every chapter, the protagonist is (usually) a little stronger, a little wiser, a little closer to the next tier. According to reader survey data from LitRPGTools.com, 68% of progression fantasy readers cite "watching the protagonist grow" as their primary draw — above plot, romance, or worldbuilding.
 

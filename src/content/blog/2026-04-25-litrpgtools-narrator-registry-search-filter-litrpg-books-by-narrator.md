@@ -30,7 +30,7 @@ LitRPG is uniquely well-suited to the audiobook format, and narrator-matching is
 
 **Long series reward narrator loyalty.** According to reader ratings on LitRPGTools.com, the average LitRPG series tracked on the platform runs to 6+ volumes. Readers who start a series in audio format expect to stay in audio for the entire run. Being able to verify that the narrator they love is confirmed across all books — or being warned early that a narrator change happens at Book 4 — is genuinely valuable information.
 
-**Community preferences are consistent.** Based on our analysis of 50,000+ titles in the LitRPG and progression fantasy catalog, certain narrators develop strong community followings within the genre. Finding a narrator whose delivery you love is effectively a discovery filter: if they narrated one series you rated 5 stars, there's a high probability you'll rate their other work similarly. The registry makes that correlation explorable.
+**Community preferences are consistent.** Certain narrators develop strong community followings within the genre. Finding a narrator whose delivery you love is effectively a discovery filter: if they narrated one series you rated 5 stars, there's a high probability you'll rate their other work similarly. The registry makes that correlation explorable.
 
 ## How to Use the Narrator Search
 

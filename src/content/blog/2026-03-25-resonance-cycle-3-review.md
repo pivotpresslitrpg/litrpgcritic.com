@@ -70,7 +70,7 @@ The Celestial City battle sequence moves with genuine cinematic velocity. The hy
 
 Renfroe's prose doesn't reach for poetry, but it earns respect through precision. "Liquid metal magnetized upwards, surrounding the body" is clean and visual. "Gritting his teeth in a rictus grin" during the werewolf fight is the right detail in the right place. The dialogue, particularly between Clarion and Seeker, has a quality of lived wit — the god's performative nonchalance against the angel's earnest directness creates genuine texture.
 
-Based on our analysis of 50,000+ titles tracked across the genre, series that maintain distinct narrative voices for divine/cosmic characters versus mortal protagonists — as Renfroe does here — score consistently higher in reader engagement ratings according to community data from [LitRPGTools.com](https://litrpgtools.com). The Clarion voice and the Ty voice are genuinely different instruments.
+Keeping distinct narrative voices for divine/cosmic characters and mortal protagonists, as Renfroe does here, is a real strength. The Clarion voice and the Ty voice are genuinely different instruments.
 
 ---
 

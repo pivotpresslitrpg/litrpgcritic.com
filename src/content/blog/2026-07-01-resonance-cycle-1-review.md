@@ -10,7 +10,7 @@ featured: true
 
 # Divine Invasion Review: The LitRPG Series That Takes Portal Fantasy Seriously
 
-[LitRPG]((/blog/what-is-litrpg/)) is a genre defined by game-like systems — stat screens, skill trees, leveling mechanics — applied to fantastical settings. It is characterized by measurable character progression, a rules-based world that the protagonist must learn to exploit, and the satisfaction of watching a character grow through identifiable, tracked increments.
+[LitRPG](/blog/what-is-litrpg/) is a genre defined by game-like systems — stat screens, skill trees, leveling mechanics — applied to fantastical settings. It is characterized by measurable character progression, a rules-based world that the protagonist must learn to exploit, and the satisfaction of watching a character grow through identifiable, tracked increments.
 
 *Divine Invasion*, the first entry in Aaron Renfroe's [progression fantasy](/blog/what-is-progression-fantasy/) series The Resonance Cycle, earns its place in the genre not by leaning on familiar tropes but by doing something rarer: it treats the pre-portal phase — the preparation, the psychology, the methodical groundwork — with the same narrative weight most LitRPG authors reserve for the first boss fight.
 
@@ -36,7 +36,7 @@ This is smart construction. Rather than front-loading exposition, Renfroe builds
 
 ## Progression System: Pre-Game Optimization as Narrative Device
 
-Based on our analysis of 50,000+ titles tracked on [LitRPGTools.com](https://litrpgtools.com), the vast majority of LitRPG openers place their protagonist inside the system within the first chapter. *Divine Invasion* takes the opposite approach, and it works precisely because the preparation IS the system, at least for now.
+LitRPG openers usually place their protagonist inside the system within the first chapter. *Divine Invasion* takes the opposite approach, and it works precisely because the preparation IS the system, at least for now.
 
 Ty's planning montage — eighty thousand dollars in loans and grants, a color-coded training spreadsheet, fencing lessons, fight gym membership, historical martial arts study, hunting and fishing instruction — reads like a character build screen rendered in prose. He is allocating resources, prioritizing skills, calculating opportunity costs. For readers who enjoy the optimization layer of LitRPG as much as the combat, this is deeply satisfying.
 

@@ -44,7 +44,7 @@ Two quieter changes that we suspect matter more than they look. First, **Upcomin
 
 Here's the part most readers will never see but every working professional should: LitRPGTools.com now runs a consent-first **application funnel for industry professionals** — narrators can claim their books, cover artists can apply with galleries, publishers get a proper review process — feeding **public professional pages** so the people who make these books findable are, themselves, findable. Authors get **Vault performance reports** on their dashboards, and publishers get a dedicated command center for their catalogs.
 
-Based on our analysis of the platform's 50,000+ tracked titles, no other genre database is even attempting this: treating narrators, artists, and publishers as first-class citizens of the ecosystem rather than strings in a metadata field. If it holds up under real use, it's infrastructure the genre will build on for years.
+Treating narrators, artists, and publishers as first-class citizens of the ecosystem rather than strings in a metadata field is the right call. If it holds up under real use, it's infrastructure the genre will build on for years.
 
 ## The Verdict
 

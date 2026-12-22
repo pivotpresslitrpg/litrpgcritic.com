@@ -10,7 +10,7 @@ featured: false
 
 [LitRPG](/ blog/what-is-litrpg/) is a genre of speculative fiction in which characters navigate worlds governed by explicit game-like systems — stat screens, leveling mechanics, skill trees, and numerical progression. It is characterized by transparent power scaling, system-driven conflict, and a reader experience that mirrors the satisfaction of watching a character build toward mastery.
 
-Based on our analysis of 50,000+ titles tracked across the genre, new release velocity in LitRPG and [progression fantasy](/blog/what-is-progression-fantasy/) continues to accelerate — and separating signal from noise is genuinely hard right now. Here's what caught our eye this week.
+The flow of new LitRPG and [progression fantasy](/blog/what-is-progression-fantasy/) releases is not slowing down — and separating signal from noise is genuinely hard right now. Here's what caught our eye this week.
 
 ## Best New LitRPG Dungeon Core Books This Month
 

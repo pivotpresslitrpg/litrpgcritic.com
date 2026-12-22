@@ -18,7 +18,7 @@ featured: true
 
 *The Resonance Cycle* is a long-form [progression fantasy](/blog/what-is-progression-fantasy) series following Ty Monroe, a Merit Hunter who has grown from capable fighter to something approaching a cosmic actor. By *Ignite the Dark*, Ty carries the title of Divine Scion of the Wild, holds a Tri-Herald status, wields a Fractal Awakening with multiple resonance threads, and is navigating relationships with literal akkoan gods stored in a shattered Arbiter. The series is ambitious in scope and uncompromising in its complexity — qualities that reward readers who've followed from the beginning and signal, clearly, that this is not a series to jump into mid-run.
 
-Based on our analysis of 50,000+ titles tracked across LitRPG community spaces, multi-book series with consistent mechanical escalation — rather than power resets or soft reboots — retain significantly higher reader engagement past book five. *The Resonance Cycle* is a textbook case of that pattern holding.
+Multi-book series with consistent mechanical escalation — rather than power resets or soft reboots — tend to hold up better past book five. *The Resonance Cycle* is a textbook case.
 
 ---
 

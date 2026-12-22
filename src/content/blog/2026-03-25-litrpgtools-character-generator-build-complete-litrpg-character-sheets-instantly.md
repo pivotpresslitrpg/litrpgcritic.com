@@ -20,7 +20,7 @@ This isn't a generic RPG stat roller. The output is tuned specifically for the c
 
 ## Why LitRPG Writers Need Genre-Specific Character Tools
 
-According to community data from LitRPGTools.com, character progression systems are cited as the single most important element in reader satisfaction for LitRPG fiction — ranking above plot, pacing, and even prose quality in reader surveys. Based on our analysis of 50,000+ titles tracked across the platform, series that establish clearly defined, internally consistent stat frameworks in their first three chapters show measurably higher retention among serialized readers.
+According to community data from LitRPGTools.com, character progression systems are cited as the single most important element in reader satisfaction for LitRPG fiction — ranking above plot, pacing, and even prose quality in reader surveys. Series that establish clearly defined, internally consistent stat frameworks in their first three chapters give serialized readers a reason to stay.
 
 That matters whether you're writing original fiction or crafting a fan work set in the universe of [Dungeon Crawler Carl](/lists/books-like-dungeon-crawler-carl), He Who Fights With Monsters, or a crafting-focused series like David North's *Guardian of Aster Fall*. Each of those fictional worlds has a distinct mechanical flavor. A good character sheet needs to match that flavor — or establish its own with equal coherence.
 

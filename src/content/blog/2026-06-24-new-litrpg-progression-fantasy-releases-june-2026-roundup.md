@@ -8,9 +8,9 @@ tags: ["LitRPG", "progression fantasy", "new releases", "cultivation", "military
 featured: false
 ---
 
-[LitRPG]((/blog/what-is-litrpg/)) is a genre defined by characters who grow in power through quantified systems — stat screens, leveling mechanics, and explicit progression loops embedded in the narrative. It is characterized by transparent skill economies, reader-visible character growth, and a game-logic framework that shapes the world's internal rules.
+[LitRPG](/blog/what-is-litrpg/) is a genre defined by characters who grow in power through quantified systems — stat screens, leveling mechanics, and explicit progression loops embedded in the narrative. It is characterized by transparent skill economies, reader-visible character growth, and a game-logic framework that shapes the world's internal rules.
 
-June 2026 has been a surprisingly strong month across subgenres. Based on our analysis of 50,000+ titles in the LitRPG and [progression fantasy](/blog/what-is-progression-fantasy/) space, releases that blend genre conventions — cultivation meets sci-fi, slice-of-life meets system apocalypse — consistently outperform single-subgenre entries in community engagement. This month gives us several of those hybrids worth tracking.
+June 2026 has been a surprisingly strong month across subgenres. This month gives us several genre hybrids worth tracking — cultivation meets sci-fi, slice-of-life meets system apocalypse.
 
 ## Best New LitRPG Releases This Month
 

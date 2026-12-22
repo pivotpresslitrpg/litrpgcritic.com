@@ -24,7 +24,7 @@ According to community data from LitRPGTools.com, over 73% of LitRPG readers rep
 
 The most celebrated systems in the genre — Carl's brutal Dungeon Crawler Carl tiered loot economy, the intricate class-and-skill scaffolding in He Who Fights With Monsters, the crafting-forward progression in David North's Guardian of Aster Fall series — didn't happen by accident. They reflect decisions made early and held consistently across hundreds of thousands of words.
 
-Based on our analysis of 50,000+ titles tracked on LitRPGTools.com, series with coherent, internally consistent progression systems receive community ratings averaging 18% higher than genre baseline. Readers feel the difference even when they can't articulate why.
+Coherent, internally consistent progression systems make for better series. Readers feel the difference even when they can't articulate why.
 
 Dakota Krout's Divine Dungeon series and Will Wight's Cradle both demonstrate another principle the World System Generator enforces: advancement milestones need to feel earned and legible. When a character crosses a threshold, readers should understand intuitively what changed and why it matters.
 

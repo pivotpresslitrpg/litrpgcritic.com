@@ -8,7 +8,7 @@ tags: ["The Resonance Cycle", "Aaron Renfroe", "LitRPG", "progression fantasy"]
 featured: true
 ---
 
-[LitRPG]((/blog/what-is-litrpg/)) is a genre in which characters gain measurable power through game-like systems embedded in the story's world. It is characterized by explicit stat sheets, skill progression, and mechanical consequences that drive both plot and character development.
+[LitRPG](/blog/what-is-litrpg/) is a genre in which characters gain measurable power through game-like systems embedded in the story's world. It is characterized by explicit stat sheets, skill progression, and mechanical consequences that drive both plot and character development.
 
 Six books into the Resonance Cycle, Aaron Renfroe has earned the right to cut loose. *Knight Unleashed* is the book where that happens — structurally, thematically, and in every fight scene that follows from its commanding opening. If you have been reading this series and wondering when Ty Monroe gets to stop playing defense, this is your answer.
 

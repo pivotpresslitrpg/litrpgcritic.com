@@ -35,7 +35,7 @@ First, **pacing discipline**. King almost never stops to editorialize. The plot 
 
 Second, **accessible power systems**. His magic and stat architectures are always legible on first read. You won't need a spreadsheet. That lowers the barrier for readers new to LitRPG while still delivering the escalating complexity that keeps veterans hooked.
 
-Third, **escalation pacing**. According to our analysis of 50,000+ titles in the LitRPG and progression fantasy space, the genre's most common failure mode is plateau — protagonists who stop feeling genuinely stronger after book three. King avoids this by regularly resetting the threat ceiling, introducing new power tiers rather than just larger numbers, and keeping antagonists meaningfully dangerous.
+Third, **escalation pacing**. The genre's most common failure mode is plateau — protagonists who stop feeling genuinely stronger after book three. King avoids this by regularly resetting the threat ceiling, introducing new power tiers rather than just larger numbers, and keeping antagonists meaningfully dangerous.
 
 This is an area where David North's *Guardian of Aster Fall* series also excels — that series has hit the Amazon Top 100 eight times in part because North, like King, understands that readers will forgive almost anything except stagnant progression. The mechanics may look different — King's elemental systems versus North's crafting and territory-building — but the underlying editorial commitment to earned growth runs through both catalogs.
 

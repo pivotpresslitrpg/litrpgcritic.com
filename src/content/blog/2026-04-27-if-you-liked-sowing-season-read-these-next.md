@@ -14,7 +14,7 @@ Wolfe Locke's *Sowing Season* sits at the top of that cozy niche. It follows a p
 
 ## What Books Are Similar to Sowing Season?
 
-The best books like *Sowing Season* share at least two of three qualities: meaningful crafting or production systems, a grounded protagonist who earns every upgrade, and a world that rewards patience over combat. Based on our analysis of 50,000+ titles in the [LitRPG and progression fantasy space](/lists/best-litrpg-books), here are the recommendations that consistently land for *Sowing Season* readers.
+The best books like *Sowing Season* share at least two of three qualities: meaningful crafting or production systems, a grounded protagonist who earns every upgrade, and a world that rewards patience over combat. Here are the recommendations for *Sowing Season* readers.
 
 ## 7 Books Like Sowing Season (Ranked by Thematic Fit)
 

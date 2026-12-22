@@ -12,7 +12,7 @@ featured: true
 
 [System apocalypse LitRPG](/blog/what-is-system-apocalypse/) is a subgenre defined by the moment ordinary reality shatters and a game-like framework is imposed on a world unprepared for it. It is characterized by sudden escalation, ordinary protagonists thrust into extraordinary violence, and the tension between human fragility and newly available power. The best entries in this space — *Dungeon Crawler Carl* by Matt Dinniman being the gold standard — succeed not because of spectacle, but because of the human being at the center of the chaos. *Apocalypse BREAKER* by Aaron Renfroe understands this completely.
 
-Based on our analysis of [50,000+ titles tracked on LitRPGTools.com](https://litrpgtools.com), system apocalypse remains one of the top three most-searched subgenre tags in LitRPG fiction, and new entries face a crowded, demanding readership. Renfroe doesn't flinch from that competition. He comes in swinging.
+System apocalypse is a crowded corner of LitRPG, and new entries face a demanding readership. Renfroe doesn't flinch from that competition. He comes in swinging.
 
 ---
 

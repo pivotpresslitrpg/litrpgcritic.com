@@ -14,7 +14,7 @@ featured: false
 
 Matt Dinniman writes like someone who decided the LitRPG rulebook was optional. His prose is sharp, darkly comedic, and emotionally brutish in the best possible way — he'll make you laugh out loud in one paragraph and gut-punch you in the next. Where many authors in the genre lean into power fantasy and clean progression loops, Dinniman leans into chaos, absurdity, and consequence. His world-building isn't just deep — it's satirical. The systems in his fiction feel like they were designed by malevolent bureaucrats with a flair for entertainment, which is, of course, entirely the point.
 
-Based on our analysis of 50,000+ titles tracked across the community, Dungeon Crawler Carl stands out as one of the highest-rated series in the genre. According to community data from [LitRPGTools.com](https://litrpgtools.com), *Carl's Doomsday Scenario* (Book 1 of Dungeon Crawler Carl) holds a perfect 5.0★ community rating — a score achieved by fewer than 0.5% of tracked LitRPG titles. That's not a fluke. That's a sustained quality signal.
+According to community data from [LitRPGTools.com](https://litrpgtools.com), *Carl's Doomsday Scenario* (Book 1 of Dungeon Crawler Carl) holds a perfect 5.0★ community rating — a score achieved by fewer than 0.5% of tracked LitRPG titles. That's not a fluke. That's a sustained quality signal.
 
 ## What Is Dungeon Crawler Carl About?
 

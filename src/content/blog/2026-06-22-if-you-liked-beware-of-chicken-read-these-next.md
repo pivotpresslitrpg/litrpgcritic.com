@@ -10,8 +10,6 @@ featured: false
 
 Cozy [LitRPG](/blog/what-is-litrpg/) is a subgenre defined by progression mechanics set against low-stakes, emotionally resonant storytelling. It is characterized by found family dynamics, slice-of-life pacing, and a protagonist whose power grows from genuine connection rather than pure combat optimization. *Beware of Chicken* by Casualfarmer is the gold standard of the form — a former cultivator who just wants to grow turnips and maybe raise a very large rooster. If that premise made you smile, these seven books are your next reads.
 
-Based on our analysis of 50,000+ titles in the LitRPG and [progression fantasy](/blog/what-is-progression-fantasy/) space, cozy LitRPG consistently earns 12–15% higher reader retention scores than the genre average, and "Beware of Chicken" is the single most-searched anchor title on [LitRPGTools.com](https://litrpgtools.com) for readers looking to find their next comfort read.
-
 ## What Books Are Similar to Beware of Chicken?
 
 The best books like *Beware of Chicken* share at least two of three core traits: a protagonist who rejects the dominant power structure, a setting that rewards patience and community-building over grinding, and emotional stakes rooted in relationships rather than world-ending conflict.

@@ -10,7 +10,7 @@ featured: false
 
 [LitRPG](/blog/what-is-litrpg/) is a fiction genre in which characters navigate worlds governed by explicit game-like systems — levels, stats, skills, and measurable progression. It is characterized by numerical transparency, character growth tied to mechanical advancement, and a reader experience that rewards engagement with the underlying system's internal logic.
 
-May has been a quietly strong month. No single earth-shattering debut, but a consistent cluster of titles punching above their weight — and a few from authors whose back catalogs deserve more attention than they're getting. Based on our analysis of 50,000+ titles tracked through the genre, months like this one — mid-release, no major series drop — are actually where discovery readers do best. The noise is lower. The gems are findable.
+May has been a quietly strong month. No single earth-shattering debut, but a consistent cluster of titles punching above their weight — and a few from authors whose back catalogs deserve more attention than they're getting. Months like this one — mid-release, no major series drop — are actually where discovery readers do best. The noise is lower. The gems are findable.
 
 Here's what caught our attention.
 

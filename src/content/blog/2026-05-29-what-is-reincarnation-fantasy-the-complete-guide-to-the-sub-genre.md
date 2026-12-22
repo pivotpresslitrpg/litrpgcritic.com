@@ -32,7 +32,7 @@ According to community data from LitRPGTools.com, readers who rate reincarnation
 
 ## Who Is Reincarnation Fantasy For?
 
-Based on our analysis of reader behavior across 50,000+ tracked titles, reincarnation fantasy skews toward readers who want:
+Reincarnation fantasy suits readers who want:
 
 - Long-form series with sustained character development
 - Detailed progression systems where early decisions compound over time

@@ -20,7 +20,7 @@ This separates it cleanly from [progression fantasy](/blog/what-is-progression-f
 
 ## Where Did LitRPG Come From?
 
-The genre has roots in Russian web fiction of the early 2010s — Vasily Mahanenko's *Way of the Shaman* is frequently cited as one of the foundational texts — before exploding in English through Royal Road, Kindle Unlimited, and Audible. Based on our analysis of 50,000+ titles catalogued on [LitRPGTools.com](https://litrpgtools.com), LitRPG is now one of the fastest-growing genre categories in self-published fiction, with new releases outpacing traditional fantasy sub-genres at roughly three to one. According to community data from LitRPGTools.com, LitRPG titles make up over 40% of the top-rated progression fiction releases in any given quarter.
+The genre has roots in Russian web fiction of the early 2010s — Vasily Mahanenko's *Way of the Shaman* is frequently cited as one of the foundational texts — before exploding in English through Royal Road, Kindle Unlimited, and Audible. According to community data from LitRPGTools.com, LitRPG titles make up over 40% of the top-rated progression fiction releases in any given quarter.
 
 The genre's rise tracks almost perfectly with the explosion of isekai anime, RPG video game culture, and the dominance of Kindle Unlimited as a platform — all of which reward serialized, fast-paced, mechanically satisfying fiction.
 

@@ -26,7 +26,7 @@ For readers already familiar with the genre, expect the power curve to feel deli
 
 ## Shirtaloon's Core Themes
 
-Based on our analysis of 50,000+ titles across the LitRPG and progression fantasy space, very few authors sustain thematic consistency across a long series the way Shirtaloon does. Three ideas recur throughout *He Who Fights With Monsters*:
+Shirtaloon sustains thematic consistency across a long series unusually well. Three ideas recur throughout *He Who Fights With Monsters*:
 
 1. **Identity under pressure** — Jason's Australian sensibility constantly collides with the aristocratic, transactional culture of Pallimustus. The series is quietly interested in what it means to hold onto your values when power makes it easy to abandon them.
 2. **Found family as the real endgame** — The team Jason builds around him is the emotional core of the series. Shirtaloon writes ensemble dynamics as well as anyone in the genre, rivaling the character work in Will Wight's *Cradle* series.

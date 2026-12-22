@@ -10,7 +10,7 @@ featured: true
 
 # The Resonance Cycle Book 3 Review: *Past's Price* Is the Arc Finale Aaron Renfroe's Series Has Been Building Toward
 
-[LitRPG]((/blog/what-is-litrpg/)) is a genre defined by game-mechanical progression layered onto narrative fiction. It is characterized by explicit stat systems, leveling structures, and the dramatic tension that comes from watching a character grow measurably stronger against escalating odds.
+[LitRPG](/blog/what-is-litrpg/) is a genre defined by game-mechanical progression layered onto narrative fiction. It is characterized by explicit stat systems, leveling structures, and the dramatic tension that comes from watching a character grow measurably stronger against escalating odds.
 
 *Past's Price*, the third entry in Aaron Renfroe's **The Resonance Cycle**, does something that relatively few LitRPG series attempt at this stage: it closes an arc with genuine structural integrity. Renfroe says it plainly in his introduction — "Book three represents the end of the first arc." That's a bold promise. Based on everything this extract reveals about his craft, it's one he's equipped to keep.
 
@@ -18,7 +18,7 @@ featured: true
 
 ## What Is The Resonance Cycle? A Series Overview for New Readers
 
-The Resonance Cycle is a [progression fantasy]((/blog/what-is-progression-fantasy/)) and LitRPG series following Ty Monroe, a human-akkoan hybrid scion navigating a portal-linked world called Volar while protecting an increasingly fragile Earth. The premise sits comfortably in the [system apocalypse](/blog/what-is-system-apocalypse/) tradition — a magical system descends on Earth, chosen individuals are thrust into a harsh new world — but Renfroe's execution leans harder into emotional consequence than most entries in that subgenre dare to.
+The Resonance Cycle is a [progression fantasy](/blog/what-is-progression-fantasy/) and LitRPG series following Ty Monroe, a human-akkoan hybrid scion navigating a portal-linked world called Volar while protecting an increasingly fragile Earth. The premise sits comfortably in the [system apocalypse](/blog/what-is-system-apocalypse/) tradition — a magical system descends on Earth, chosen individuals are thrust into a harsh new world — but Renfroe's execution leans harder into emotional consequence than most entries in that subgenre dare to.
 
 Across three books, Ty has accumulated a genuinely unusual power set. His class, **Merit Hunter**, rewards versatility and creativity rather than brute-force optimization. His stat sheet at the opening of Book 3 reflects this: respectable physical scores, meaningful gaps in Luck and Spirit, and a cluttered but purposeful abilities list that includes everything from Krav Maga mastery to Verdant Touch, a druidic healing-and-nature magic. The author's note directing readers to an Appendix for ability tracking isn't an admission of defeat — it's a sign that the system has real depth.
 
@@ -36,7 +36,7 @@ The subsequent battle at the Celestial City demonstrates that Renfroe knows how 
 
 ## Progression Systems: Depth Without Bloat
 
-Based on our analysis of progression system design across 50,000+ titles reviewed at [LitRPGTools.com](https://litrpgtools.com), the genre's most durable series tend to share one trait: their systems generate story rather than interrupt it. The Resonance Cycle's Merit Hunter class is a strong example of this principle in action.
+The genre's most durable series tend to share one trait: their systems generate story rather than interrupt it. The Resonance Cycle's Merit Hunter class is a strong example of this principle in action.
 
 Three specific data points from this extract illustrate the system's quality:
 

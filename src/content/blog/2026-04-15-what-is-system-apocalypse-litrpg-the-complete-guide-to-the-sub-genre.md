@@ -24,8 +24,6 @@ What separates this sub-genre from standard post-apocalyptic fiction is the mech
 
 According to community data from [LitRPGTools.com](https://litrpgtools.com), System Apocalypse is among the top three most-searched LitRPG sub-genres, trailing only dungeon core and [progression fantasy](/blog/what-is-progression-fantasy). Reader engagement data also shows that System Apocalypse series generate approximately 40% more reviews per title than the LitRPG genre average — a strong indicator of the passionate, binge-reading communities these books build.
 
-Based on our analysis of 50,000+ titles in the LitRPG space, System Apocalypse series also boast some of the highest series completion rates among readers who start them. Once you're in, you finish.
-
 The appeal is layered. There's the power fantasy of an ordinary person leveling past their limits. There's the strategic appeal of optimizing a build under pressure. And there's a darker, almost cathartic pleasure in watching society's scaffolding stripped away to reveal who people really are — and who the protagonist can become without it.
 
 ## What Makes a Good System Apocalypse Story?

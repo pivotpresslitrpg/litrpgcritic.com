@@ -48,7 +48,7 @@ Ranked by community rating on LitRPGTools.com and editorial recommendation:
 
 ## Who Should Read Apocalypse LitRPG?
 
-Based on our analysis of 50,000+ titles and reader preference data, Apocalypse LitRPG over-indexes with readers who enjoy post-apocalyptic fiction, military science fiction, and survival games. If you've ever wanted *The Road* to have a skill tree, or wished *World War Z* had level-up notifications, this sub-genre was designed for you.
+Apocalypse LitRPG will appeal to readers who enjoy post-apocalyptic fiction, military science fiction, and survival games. If you've ever wanted *The Road* to have a skill tree, or wished *World War Z* had level-up notifications, this sub-genre was designed for you.
 
 It also functions as a strong entry point for readers new to LitRPG more broadly — the real-world starting point removes the "I don't play games" barrier that sometimes keeps readers from diving in. You can find a broader gateway reading list at our [best LitRPG books](/lists/best-litrpg-books/) page, and track new releases in the sub-genre at [LitRPGTools.com](https://litrpgtools.com), which maintains one of the more comprehensive databases of tagged apocalypse titles.
 

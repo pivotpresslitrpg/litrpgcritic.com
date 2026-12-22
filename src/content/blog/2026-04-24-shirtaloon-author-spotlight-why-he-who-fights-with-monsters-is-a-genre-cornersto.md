@@ -20,7 +20,7 @@ Shirtaloon is the author behind *He Who Fights With Monsters*, one of the most w
 
 The protagonist, Jason Cheyne, is one of the genre's most genuinely funny leads. Shirtaloon writes wit that actually lands — dry, self-aware, occasionally absurdist — without undermining the emotional stakes or the weight of Jason's growth. This is harder than it sounds. Many authors mistake quippiness for character, but Shirtaloon roots Jason's humor in a coherent worldview that evolves meaningfully across nine books.
 
-The magic and progression system deserves special attention. Jason's ability kit — built around curses, afflictions, and soul-based powers — is mechanically unusual by genre standards. Rather than leaning on the familiar sword-and-numbers school of LitRPG combat, Shirtaloon constructs encounters around status effects, timing, and strategic patience. Based on our analysis of 50,000+ titles catalogued at LitRPGTools.com, affliction-based progression systems represent fewer than 8% of LitRPG combat frameworks — making Shirtaloon's approach a genuine outlier worth paying attention to.
+The magic and progression system deserves special attention. Jason's ability kit — built around curses, afflictions, and soul-based powers — is mechanically unusual by genre standards. Rather than leaning on the familiar sword-and-numbers school of LitRPG combat, Shirtaloon constructs encounters around status effects, timing, and strategic patience. That makes Shirtaloon's approach worth paying attention to.
 
 ## Recurring Themes in Shirtaloon's Work
 

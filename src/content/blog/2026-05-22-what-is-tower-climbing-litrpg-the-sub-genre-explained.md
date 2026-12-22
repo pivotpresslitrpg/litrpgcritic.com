@@ -26,7 +26,7 @@ Three things drive the format's popularity:
 
 **Clarity of progress.** In tower climbing, you always know where you stand. Floor 12 is harder than Floor 11. The protagonist is stronger than they were fifty pages ago. That legibility is deeply satisfying in a way that sprawling open-world narratives sometimes aren't.
 
-**Escalating stakes.** Each new floor raises the danger ceiling. Readers can feel momentum even when the protagonist is struggling — especially when they're struggling. Based on our analysis of 50,000+ titles in the progression fantasy space, consistent difficulty escalation is one of the top three factors readers cite when explaining why they binged a series in a single weekend.
+**Escalating stakes.** Each new floor raises the danger ceiling. Readers can feel momentum even when the protagonist is struggling — especially when they're struggling.
 
 **Natural story structure.** Floors act like chapters with their own mini-arcs. This gives tower climbing fiction a rhythm that's particularly well-suited to serialized formats — which is part of why the sub-genre thrives on platforms like Royal Road and Kindle Unlimited.
 

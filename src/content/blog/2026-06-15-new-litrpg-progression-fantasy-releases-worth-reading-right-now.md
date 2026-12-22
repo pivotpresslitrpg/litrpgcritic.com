@@ -8,7 +8,7 @@ tags: ["new releases", "LitRPG", "progression fantasy", "dungeon core", "cozy fa
 featured: false
 ---
 
-[LitRPG](https://litrpgtools.com/blog/what-is-litrpg/) is a fiction genre that blends role-playing game mechanics with narrative storytelling, placing characters inside worlds governed by stats, levels, and skill systems. It is characterized by explicit progression tracking, meaningful power scaling, and reader investment in a character's mechanical growth alongside their personal arc. Based on our analysis of 50,000+ titles tracked across the genre, the space has never been more varied — and this release window reflects exactly that range.
+[LitRPG](https://litrpgtools.com/blog/what-is-litrpg/) is a fiction genre that blends role-playing game mechanics with narrative storytelling, placing characters inside worlds governed by stats, levels, and skill systems. It is characterized by explicit progression tracking, meaningful power scaling, and reader investment in a character's mechanical growth alongside their personal arc. The space has never been more varied — and this release window reflects exactly that range.
 
 ## What Are the Best New LitRPG Releases Right Now?
 

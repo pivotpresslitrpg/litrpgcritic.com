@@ -8,7 +8,7 @@ tags: ["Wolfe Locke", "cozy LitRPG", "progression fantasy", "Sowing Season", "Ma
 featured: false
 ---
 
-[LitRPG]((/blog/what-is-litrpg/) is a genre defined by game-like mechanics — stats, levels, skill systems — embedded within a narrative framework. It is characterized by measurable character progression, transparent power systems, and the satisfying feedback loop of growth made visible. Within that broad definition, Wolfe Locke has carved out a distinctive corner: stories that keep those mechanical bones intact while wrapping them in warmth, community, and the quiet pleasures of building something that lasts.
+[LitRPG](/blog/what-is-litrpg/) is a genre defined by game-like mechanics — stats, levels, skill systems — embedded within a narrative framework. It is characterized by measurable character progression, transparent power systems, and the satisfying feedback loop of growth made visible. Within that broad definition, Wolfe Locke has carved out a distinctive corner: stories that keep those mechanical bones intact while wrapping them in warmth, community, and the quiet pleasures of building something that lasts.
 
 If you're tired of apocalypse-level stakes and protagonists who punch their way through every problem, Wolfe Locke might be exactly the author you've been missing.
 
@@ -20,7 +20,7 @@ What separates Locke from writers who simply dial back the violence is intention
 
 ## Recurring Themes Across Wolfe Locke's Work
 
-Based on our analysis of 50,000+ titles in the LitRPG and progression fantasy space, cozy subgenre entries succeed or fail on the strength of their slice-of-life texture. Locke consistently delivers on three recurring themes:
+Cozy subgenre entries succeed or fail on the strength of their slice-of-life texture. Locke consistently delivers on three recurring themes:
 
 1. **Community as progression engine** — Characters level up not in isolation but through relationships and cooperation. The town, the tavern, the farm — these aren't backdrop, they're the mechanism.
 2. **Craft and stewardship over conquest** — Whether farming, brewing, or running a tavern, Locke's protagonists build and tend rather than destroy and loot.

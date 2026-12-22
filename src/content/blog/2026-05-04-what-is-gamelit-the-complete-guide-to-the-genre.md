@@ -20,7 +20,7 @@ GameLit relaxes that requirement. A GameLit story might have a character who gai
 
 Think of it this way: every LitRPG novel is also GameLit, but not every GameLit novel is LitRPG.
 
-According to community data from [LitRPGTools.com](https://litrpgtools.com), GameLit titles that lean toward character-driven narrative rather than heavy stat display tend to attract a significantly broader readership — including readers who bounce off traditional LitRPG's number-heavy format. In our analysis of 50,000+ titles and reader reviews, roughly 35% of self-identified GameLit readers on the platform came from general fantasy backgrounds rather than gaming communities, compared to about 18% for strict LitRPG readers.
+According to community data from [LitRPGTools.com](https://litrpgtools.com), GameLit titles that lean toward character-driven narrative rather than heavy stat display tend to attract a significantly broader readership — including readers who bounce off traditional LitRPG's number-heavy format.
 
 ## What Makes GameLit Appealing
 

@@ -1,6 +1,6 @@
 ---
 title: "Cradle Reading Order: The Complete Guide to Will Wight's Series"
-description: "Cradle by Will Wight is 12 books deep and fully complete. Here's the definitive reading order, arc breakdown, and where it ranks against the field — based on our analysis of 50,000+ titles on LitRPGTools.com."
+description: "Cradle by Will Wight is 12 books deep and fully complete. Here's the definitive reading order, arc breakdown, and where it ranks against the field."
 date: "2026-04-07"
 type: "reading_order"
 author: "The LitRPG Critic"
@@ -20,8 +20,6 @@ faq:
 ---
 
 Cradle is complete. Twelve books, starting with *Unsouled* and ending with *Reaper*, all published between 2016 and 2023. If you've been waiting to start a series before it finishes — this is yours.
-
-Based on our analysis of 50,000+ titles tracked on [LitRPGTools.com](https://litrpgtools.com), Cradle occupies a singular position in the data: it's one of the few long-running progression fantasy series where both the critical consensus *and* the completion rate *and* the final-book rating are all high simultaneously. That's not normal. Long series typically win on two of those three. Cradle wins on all three.
 
 This is the reading guide.
 
