@@ -6,7 +6,7 @@ type: "guide"
 tags: ["Tools desk", "Scriptorium"]
 ---
 
-Happy New Year. If you've been telling people the book is almost finished since October, [Scriptorium](https://www.litrpgtools.com/scriptorium?utm_source=litrpgcritic.com) might help. It's the manuscript workspace on [LitRPG Tools](https://litrpgtools.com). You can open the sample book today. Working on your own book takes an approved author account.
+Happy New Year. If you've been telling people the book is almost finished since October, [Scriptorium](https://www.litrpgtools.com/scriptorium?utm_source=litrpgcritic.com) might help. It's the manuscript workspace on [LitRPG Tools](https://litrpgtools.com). Anyone can poke around the sample book today. Once your author account is approved, you can bring in your own manuscript.
 
 Pivot Press Publishing owns both this site and LitRPG Tools, so read this as a tour from the people who built it.
 
@@ -14,15 +14,15 @@ Pivot Press Publishing owns both this site and LitRPG Tools, so read this as a t
 
 Upload a DOCX, EPUB or plain text file up to 15 MB. Scriptorium splits it into chapters and asks you to confirm the split before you import. If chapter twelve swallowed chapter thirteen, you catch it there.
 
-Then run Wingman Lite across the full book. It checks spelling, grammar and prose patterns, and each finding links back to its chapter. Your stat boxes stay out of the prose check, so “STR 14” won't be flagged as a sentence fragment forty times. You can teach it your invented words too.
+Then run Wingman Lite across the full book. It checks spelling, grammar and prose patterns, and each finding links back to its chapter. Your stat boxes stay out of the prose check, so “STR 14” won't be flagged as a sentence fragment forty times. You can add your invented words to the book's dictionary, too.
 
-If you already know your bad habit, use Director mode. Try “just then.” Add the phrase, scan the book and see how many times you leaned on it.
+Already know your favorite crutch phrase? Put “just then” or “he nodded” into Director mode, scan the book and see how often you leaned on it.
 
 ## Give those stat boxes some breathing room
 
 Quest rewards and level gains need to stand apart from the story without breaking the page. The stat box tool gives them their own blocks. Check the spacing in Preview, then open the exported file on your reader.
 
-From the same workspace you can download an EPUB, build the paperback interior and lay out the full cover wrap. If you're releasing the first three books together, the box set builder gathers their chapters into an omnibus you can prepare for ebook export.
+From the same workspace you can download an EPUB, build the paperback interior and lay out the full cover wrap. If you're releasing the first three books together as an ebook, the box set builder gathers their chapters into one omnibus.
 
 ## Check the shelf before you launch
 
