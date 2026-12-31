@@ -1,14 +1,16 @@
 ---
 title: "From a dungeon roll to a door worth opening"
 description: "Compare a Dungeon Run recap with the Cartomyth Dungeon Dive preview and build a room where loot changes a decision."
-date: "2027-01-04"
+date: "2027-01-14"
 type: "guide"
 tags: ["Tools desk", "Dungeon Run Generator"]
 ---
 
+Generate a [dungeon recap](https://www.litrpgtools.com/tools/dungeon-run?utm_source=litrpgcritic.com) by choosing Roll Dungeon Run. You get three free runs. Compare yours with the early access [Dungeon Dive footage](https://cartomyth.com/dungeon-dive/?utm_source=litrpgcritic.com).
+
 The worst treasure in a dungeon novel is the sword that arrives after the fight and goes straight into storage. Give me a pair of heavy boots five minutes before the floor gives way.
 
-You can draft that kind of problem with the [Dungeon Run Generator](https://www.litrpgtools.com/tools/dungeon-run?utm_source=litrpgcritic.com) at [LitRPG Tools](https://litrpgtools.com). It rolls a short session recap, complete with a setting, a boss, loot and an event. The pleasure for a player is seeing how much of a disastrous evening fits into a few lines. For a writer, the fun starts when you change the order.
+You can draft that kind of problem with the Dungeon Run Generator at [LitRPG Tools](https://litrpgtools.com). It rolls a short session recap, complete with a setting, a boss, loot and an event. The pleasure for a player is seeing how much of a disastrous evening fits into a few lines. For a writer, the fun starts when you change the order.
 
 ## Read a roll backward
 
@@ -20,7 +22,7 @@ Now the player has a choice. Put them on and go for the winch, or leave them and
 
 ## Watch what the room tells you
 
-For a different take on dungeon pacing, look at [Cartomyth's Dungeon Dive](https://cartomyth.com/dungeon-dive/?utm_source=litrpgcritic.com). The early access project shows development footage ahead of public demo access. The preview presents procedural rooms, painted creatures, elite encounters and beams marking loot.
+For a different take on dungeon pacing, look at Cartomyth's Dungeon Dive. The early access project shows development footage ahead of public demo access. The preview presents procedural rooms, monsters, elite encounters and beams marking loot. Cartomyth says, “Preview artwork includes AI-generated assets. As funding and membership goals are reached, we plan to replace them with handcrafted art.”
 
 Watch where your eyes go when a reward draws attention across a room. I'd happily risk a detour for a prize I can see while there's still a monster between us. Finding out whether I can get there is half the appeal of playing.
 

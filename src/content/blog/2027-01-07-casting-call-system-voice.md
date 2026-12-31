@@ -1,16 +1,18 @@
 ---
 title: "How to cast a system voice that can interrupt a fight"
 description: "Write a narrator brief with a short audition scene, a compensation category and a test for keeping system messages clear."
-date: "2026-12-30"
+date: "2027-01-07"
 type: "guide"
 tags: ["Tools desk", "Casting Calls"]
 ---
+
+Post a narrator brief in [Casting Calls](https://www.litrpgtools.com/casting-calls?utm_source=litrpgcritic.com). Sign in to post. Narrators can filter by role. If the board is empty, choose Browse professionals.
 
 Try saying “Bleeding has stopped” in the middle of a sentence about a falling bridge. Now say it again as a bored clerk who has processed nine hundred injuries since breakfast. Which version lets the listener hear the bridge go?
 
 That's the audition I'd want for a LitRPG novel with a talkative system. A fine monster roar tells me very little about how a narrator will handle the voice that interrupts every fight.
 
-[Casting Calls](https://www.litrpgtools.com/casting-calls?utm_source=litrpgcritic.com) on [LitRPG Tools](https://litrpgtools.com) lists paid requests and volunteer collaborations. Authors sign in to open a call. Narrators looking for a project can filter by role and compensation and sort by deadline. A useful brief saves both sides a recording session.
+Casting Calls on [LitRPG Tools](https://litrpgtools.com) lists paid requests and volunteer collaborations. Narrators looking for a project can also filter by compensation and sort by deadline. A useful brief saves both sides a recording session.
 
 ## Give the narrator a problem to solve
 

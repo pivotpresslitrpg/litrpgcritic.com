@@ -1,14 +1,16 @@
 ---
 title: "A stat box should change the next decision"
 description: "Format a skill upgrade in Scriptorium, then check whether the cost still makes sense on a small screen."
-date: "2026-12-29"
+date: "2027-01-05"
 type: "guide"
 tags: ["Tools desk", "Scriptorium"]
 ---
 
+Format a skill upgrade in [Scriptorium](https://www.litrpgtools.com/scriptorium/capabilities/litrpg-stat-boxes?utm_source=litrpgcritic.com). Approved authors can choose a book. New writers can select Apply as an author.
+
 A shield spell costs eight mana. The hero has seven. If I learn those two facts before the ogre swings, I'm leaning forward. If I have to turn back six pages to check the cost, the ogre can take his time.
 
-A good LitRPG stat box lets the reader play along. For approved authors on [LitRPG Tools](https://litrpgtools.com), [Scriptorium's stat box editor](https://www.litrpgtools.com/scriptorium/capabilities/litrpg-stat-boxes?utm_source=litrpgcritic.com) gives system messages a distinct place on the page. The hard part is deciding how much of a character sheet belongs in that space.
+A good LitRPG stat box lets the reader play along. On [LitRPG Tools](https://litrpgtools.com), Scriptorium's stat box editor gives system messages a distinct place on the page. The hard part is deciding how much of a character sheet belongs in that space.
 
 ## Start with the wrong answer
 
@@ -38,4 +40,4 @@ Open the exported book in the reader you expect your audience to use. Increase t
 
 Give the draft to a reader and stop at the box. Ask what they would buy. If they think a larger mana pool stays empty until the next rest, you have a rules problem to solve before the ogre arrives.
 
-Our [tools desk](/tools/) collects more ways to test progression fiction before it reaches readers.
+Our [tools desk](/tools/) continues with an audition scene where a system message interrupts a fight.

@@ -1,16 +1,18 @@
 ---
 title: "Two system panels at once in the LitRPG Con Planner"
 description: "Use a real conflict from the 2026 program to plan a reading list around panels and the authors behind them."
-date: "2027-01-02"
+date: "2027-01-11"
 type: "guide"
 tags: ["Tools desk", "Con Planner"]
 ---
+
+Find panelists in the [2026 Con Planner](https://www.litrpgtools.com/con-planner?utm_source=litrpgcritic.com). Open the past schedule for July 11, then try Author discovery.
 
 “The World Ended and All I Got Was This System” and “When the System Chooses You” sound like a terrific double feature. The LitRPG Con 2026 schedule gave them the same start time on July 11.
 
 That's a better test of a convention planner than counting how many panels it lists. What can you learn about the session you missed?
 
-Open the [2026 Con Planner](https://www.litrpgtools.com/con-planner?utm_source=litrpgcritic.com) from [LitRPG Tools](https://litrpgtools.com). This is a past program. I use the schedule and author discovery pages as a reading list, especially when I'm tired of recommendations that describe every book as a fresh take on leveling.
+The planner on [LitRPG Tools](https://litrpgtools.com) still holds the 2026 program. I use the schedule and author discovery pages as a reading list, especially when I'm tired of recommendations that describe every book as a fresh take on leveling.
 
 ## Pick the question first
 
