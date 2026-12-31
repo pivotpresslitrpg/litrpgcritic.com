@@ -8,7 +8,7 @@ tags: ["litrpgtools.com", "platform features", "audiobooks", "narrators", "autho
 featured: true
 ---
 
-[LitRPGTools.com](https://litrpgtools.com) is the largest community-driven database for [LitRPG](/blog/what-is-litrpg/) and [progression fantasy](/blog/what-is-progression-fantasy/) — reader ratings, series tracking, curated lists, and world-building generators for the genre. We cover its releases the way we cover books: on the merits. And the July 2026 wave of upgrades has real merits, so let's review it properly.
+[LitRPGTools.com](https://litrpgtools.com) is a community-driven database for [LitRPG](/blog/what-is-litrpg/) and [progression fantasy](/blog/what-is-progression-fantasy/) — reader ratings, series tracking, curated lists, and world-building generators for the genre. We cover its releases the way we cover books: on the merits. And the July 2026 wave of upgrades has real merits, so let's review it properly.
 
 ## What Did LitRPGTools.com Ship in July 2026?
 
@@ -18,15 +18,13 @@ In roughly two weeks, LitRPGTools.com shipped narrator-first audiobook discovery
 
 Before the feature list, the field test. LitRPGTools.com built and ran the official schedule planner for LitRPG Con 2026 (July 10–12) — a standalone mobile experience with the full panel and signing schedule, saved personal agendas with conflict resolution, notes and reminders, a venue map, con quests, and a shareable QR "Adventurer Card," all engineered to hold up on overloaded convention Wi-Fi. It also did something only a book database could: every panel and signing linked straight to the authors' books, turning the schedule itself into a discovery surface.
 
-**More than 30% of attendees used it.** For anyone who has watched official event apps go ignored, that number is remarkable — typical convention-app adoption is a fraction of that. It's the clearest evidence yet for the thesis this platform keeps betting on: build genuinely useful infrastructure for this genre's community and the community shows up.
-
 ## Narrator Discovery Is the Feature LitRPG Deserved
 
-LitRPG is an audio-first genre in practice — a huge share of the readership discovered it through Audible — and yet narrators have always been second-class metadata everywhere. This update fixes that with unusual thoroughness.
+LitRPG is an audio-first genre in practice, and yet narrators have always been second-class metadata everywhere. This update fixes that with unusual thoroughness.
 
 Every search result on the site now carries a **"Narrated by" credit**. Narrators have **public profile pages** with market stats. A new **Top Narrated rail** on the homepage surfaces the most-listened voices in the genre. And you can now **follow a narrator** the way you follow an author, with alerts when their next book lands.
 
-The critical point: this is discovery running along an axis no other genre database offers. If Jeff Hays or Travis Baldree carrying a series is what gets you to press play — and for a lot of listeners it is — you can now work backward from the voice to the books. Our [best LitRPG audiobooks list](/lists/best-litrpg-audiobooks/) just got a much stronger data source.
+The critical point: this is discovery running along an axis no other genre database offers. If Jeff Hays or Travis Baldree carrying a series is what gets you to press play, you can now work backward from the voice to the books. Our [best LitRPG audiobooks list](/lists/best-litrpg-audiobooks/) just got a much stronger data source.
 
 ## A Human-Narration-Only Catalog Is the Right Call
 
@@ -44,7 +42,7 @@ Two quieter changes that we suspect matter more than they look. First, **Upcomin
 
 Here's the part most readers will never see but every working professional should: LitRPGTools.com now runs a consent-first **application funnel for industry professionals** — narrators can claim their books, cover artists can apply with galleries, publishers get a proper review process — feeding **public professional pages** so the people who make these books findable are, themselves, findable. Authors get **Vault performance reports** on their dashboards, and publishers get a dedicated command center for their catalogs.
 
-Based on our analysis of the platform's 50,000+ tracked titles, no other genre database is even attempting this: treating narrators, artists, and publishers as first-class citizens of the ecosystem rather than strings in a metadata field. If it holds up under real use, it's infrastructure the genre will build on for years.
+Treating narrators, artists, and publishers as first-class citizens of the ecosystem rather than strings in a metadata field is the right call. If it holds up under real use, it's infrastructure the genre will build on for years.
 
 ## The Verdict
 

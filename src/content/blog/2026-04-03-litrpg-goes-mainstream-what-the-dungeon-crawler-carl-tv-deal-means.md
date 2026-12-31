@@ -21,7 +21,7 @@ Matt Dinniman reported at Emerald City Comic Con 2026 that he holds eight of the
 
 That's where we are. Six million copies sold. A TV adaptation in development with Seth MacFarlane. A Book 8 (*A Parade of Horribles*, May 12, 2026) that has been the most-anticipated single release in [LitRPG](/blog/what-is-litrpg/) for most of the last year. A *Slate* feature. A *Popverse* panel.
 
-[Dungeon Crawler Carl](https://litrpgtools.com) went mainstream. And based on our analysis of 50,000+ titles tracked on [LitRPGTools.com](https://litrpgtools.com), it didn't do it by softening the genre's edges — it did it by committing harder to them than anyone else.
+[Dungeon Crawler Carl](https://litrpgtools.com) went mainstream. And it didn't do it by softening the genre's edges — it did it by committing harder to them than anyone else.
 
 Here's what this moment actually means, and what it doesn't.
 
@@ -55,9 +55,7 @@ If the adaptation works, the genre gets a visibility multiplier unlike anything 
 
 Here's the honest assessment: the DCC TV deal is primarily useful to the genre's readers and authors as a signal, not as a driver of growth.
 
-The LitRPG readership was already growing. [LitRPGTools.com](https://litrpgtools.com) tracks this across 50,000+ titles: new reader discovery rates have been climbing consistently, the average rating thresholds for highly-tracked titles have been rising as the audience becomes more sophisticated, and the frequency of "what to read next after DCC" queries is among the highest genre-transition signals we track.
-
-The TV deal could accelerate the introduction rate — particularly among readers who wouldn't have found DCC through Audible recommendations or Royal Road browsing. But those readers, if they come, will arrive in a genre with a decade of excellent infrastructure: series at 10+ books ready for binge-reading, community spaces with developed recommendation cultures, and a quality ladder that makes the path from DCC into the broader genre legible.
+The TV deal could widen the readership — particularly among readers who wouldn't have found DCC through Audible recommendations or Royal Road browsing. But those readers, if they come, will arrive in a genre with a decade of excellent infrastructure: series at 10+ books ready for binge-reading, community spaces with developed recommendation cultures, and a quality ladder that makes the path from DCC into the broader genre legible.
 
 The 2026 release class alone — Chrysalis 8, Primal Hunter 15, Path of Ascension 11, and Andy in the Apocalypse releasing April 7 from Plum Parrot — demonstrates a genre operating at the peak of its craft development. New readers arriving via a TV adaptation would be arriving at the right time.
 
@@ -69,7 +67,7 @@ There is one thing worth being direct about: mainstream attention often carries 
 
 LitRPG's most interesting qualities — the explicit mechanics, the power fantasy clarity, the genre's willingness to take its game-system premises seriously rather than treating them as window dressing — are precisely the qualities that traditional adaptation tends to soften. The question for the next two years is whether the genre's growth preserves its distinctiveness or trades it for reach.
 
-Based on the readership we track, most of that audience doesn't want a softer version of the genre. They've been reading the un-softened version for a decade. They came for the stat screens and the leveling and the honest power fantasy. The genre's mainstream moment should be understood as confirmation, not as an invitation to become something else.
+The readers already here don't need a softer version of the genre. They've been reading the un-softened version for a decade. They came for the stat screens and the leveling and the honest power fantasy. The genre's mainstream moment should be understood as confirmation, not as an invitation to become something else.
 
 ---
 

@@ -20,7 +20,7 @@ Renfroe opens with a stark epigraph dedicating the book to L.E. Modesitt Jr., an
 
 *The Eldritch Artisan* picks up with Harvey Laetus, a 62-year-old legendary-class construct artificer, in the aftermath of devastating events at Crystal Bay. Forced back toward the city of Saito to find allies who have gone missing near the Vodul crater, Harvey travels alongside his ward Tabitha, his sentient forge-construct Reacher, and his partner Wren — the Mistress of Spies. Meanwhile, a shadowy organization is mobilizing to capture Harvey and coerce him into completing weapons research he wants nothing to do with. It is, in the best possible framing, a story about a brilliant old man being chased by people who have badly underestimated him.
 
-According to reader ratings on [LitRPGTools.com](https://litrpgtools.com), crafting-focused LitRPG titles with strong mentor-apprentice dynamics score approximately 18% higher in reader retention than the subgenre average — and you can feel exactly why that is when reading the dynamic between Harvey and Tabitha.
+A strong mentor-apprentice dynamic pays off, and you can feel exactly why when reading the dynamic between Harvey and Tabitha.
 
 ---
 
@@ -43,8 +43,6 @@ Three specific design choices stand out:
 1. **The Esoteric Battery** — Tabitha's solution to magical erosion in crafted blades is introduced as *her* independent invention, not Harvey's. This matters enormously for character development.
 2. **The glass scale armor** — Harvey's use of amorphous solid physics to make esoteric replication work is the kind of applied-science reasoning that rewards attentive readers.
 3. **The Swarm Destroyer template** — acquired by defeating a World Boss, this template integrates organically into Harvey's insectoid class identity rather than feeling like a bolted-on power spike.
-
-Based on our analysis of 50,000+ titles tracked across the genre, progression systems that ground supernatural abilities in internally consistent material science consistently rank among the top factors readers cite when recommending crafting LitRPG to others.
 
 ---
 

@@ -39,7 +39,7 @@ It also introduces something rare in LitRPG: genuine architectural creativity. A
 
 ## Best Dungeon Core Books to Start With
 
-1. **Divine Dungeon by Dakota Krout** — The series most readers encounter first, and for good reason. Cal the dungeon core is charming, creative, and grows from a simple cave to a complex multi-floor masterwork. The companion series (Completionist Chronicles) shares the same universe and expands the lore significantly.
+1. **Divine Dungeon by Dakota Krout** — A natural first stop, and for good reason. Cal the dungeon core is charming, creative, and grows from a simple cave to a complex multi-floor masterwork. The companion series (Completionist Chronicles) shares the same universe and expands the lore significantly.
 
 2. **Dungeon World by Jonathan Brooks** — Takes the concept further by exploring what happens when dungeons are a fundamental part of civilization rather than isolated threats. The worldbuilding around dungeon-society symbiosis is some of the most thoughtful in the subgenre.
 

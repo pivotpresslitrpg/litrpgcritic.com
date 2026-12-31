@@ -133,7 +133,8 @@
       "post_type": "editorial_review",
       "draft": "scheduled_posts/resonance-cycle-8-second-look-progression.md",
       "manifest": "research_sources/resonance-cycle-8-second-look-progression.json",
-      "status": "scheduled"
+      "status": "published",
+      "published_at": "2026-12-30"
     },
     {
       "publish_date": "2027-01-13",
@@ -186,6 +187,15 @@
       "manifest": "research_sources/december-litrpg-releases.json",
       "status": "published",
       "published_at": "2026-12-18"
+    },
+    {
+      "publish_date": "2026-12-23",
+      "slug": "dungeon-crawler-carl-movie-good-news-for-litrpg",
+      "post_type": "critical_opinion",
+      "draft": "scheduled_posts/dungeon-crawler-carl-movie-good-news-for-litrpg.md",
+      "manifest": "research_sources/dungeon-crawler-carl-movie-good-news-for-litrpg.json",
+      "status": "published",
+      "published_at": "2026-12-23"
     }
   ]
 }

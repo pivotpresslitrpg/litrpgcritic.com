@@ -20,7 +20,7 @@ featured: true
 
 The Resonance Cycle is a multi-world LitRPG series following Ty Monroe, a human scion navigating a system of divine patronage, earned abilities, and escalating cosmic threats. The series spans three distinct worlds — Volar, Earth, and Ako — each with its own timeline, power structure, and political landscape. By Book 5, the complexity is deliberate and rewarding: Renfroe includes both a Glossary and an Appendix that update with each installment to reflect mechanical revelations, a structural choice that signals confidence in his readers and respect for continuity.
 
-According to community data from LitRPGTools.com, serialized LitRPG series that maintain active appendices and character sheets see measurably higher series-completion rates among readers — and it's not hard to see why. *Torn Shroud*'s opening character sheet alone — complete with Ty's Magic Prism list (sixteen god-flavors and counting), his Fractal Charge states, Law Keeper unlocks, and an itemized equipment list — is the kind of document that rewards rereaders. It's not padding. It's a contract with the audience.
+It's not hard to see why a long series benefits from active appendices and character sheets. *Torn Shroud*'s opening character sheet alone — complete with Ty's Magic Prism list (sixteen god-flavors and counting), his Fractal Charge states, Law Keeper unlocks, and an itemized equipment list — is the kind of document that rewards rereaders. It's not padding. It's a contract with the audience.
 
 ---
 
@@ -36,7 +36,7 @@ This is the kind of world-building that makes the best entries in [series like D
 
 ## Progression Systems: Mechanically Dense, Narratively Integrated
 
-Based on our analysis of 50,000+ titles on LitRPGTools.com, one of the most common failure modes in late-series LitRPG is mechanical inflation without mechanical meaning — numbers go up, but the reader stops caring why. *Torn Shroud* avoids this.
+One of the most common failure modes in late-series LitRPG is mechanical inflation without mechanical meaning — numbers go up, but the reader stops caring why. *Torn Shroud* avoids this.
 
 Ty's character sheet is dense — Strength 26, Agility 23, Spirit 17 with a Wild-attuned modifier, sixteen prism flavors, three fractal charges, eleven unspent merits — but Renfroe grounds every stat in active narrative consequence. When Ty asks his Arbiters whether the new Swordstaff of Assault will synergize with his touch-based powers, the answer is *no*, and the reason matters: it exceeds the transmit range that Alunite enables. That's not flavor text. That's a genuine constraint that shapes his next tactical decision — he hands the spear to Clarion instead.
 
@@ -60,7 +60,7 @@ The exchange where Ty tells Signy she'll need to take him to dinner before he di
 
 *Torn Shroud* opens on planning, not action — and that is absolutely the correct structural choice for Book 5 of a multi-world series. Readers who have followed Ty through four prior books don't need a shock opening. They need to understand what the board looks like now, and Renfroe delivers that with efficiency and genuine dramatic tension.
 
-The two-day countdown to the tournament, layered against the 47-day remaining window before Aisling's binding expires, creates an urgency that doesn't require an immediate action sequence to feel real. According to reader ratings on LitRPGTools.com, pacing consistency is among the top three factors readers cite when rating Books 4–6 in ongoing LitRPG series — and *Torn Shroud* manages the transition from the climax of *This Dark Shore* to the setup of a new arc without losing momentum.
+The two-day countdown to the tournament, layered against the 47-day remaining window before Aisling's binding expires, creates an urgency that doesn't require an immediate action sequence to feel real. Pacing consistency matters in an ongoing series, and *Torn Shroud* manages the transition from the climax of *This Dark Shore* to the setup of a new arc without losing momentum.
 
 The tease of the Book 6 interlude at the end is a smart structural choice, too — the kind of reader-respecting move that authors like Tao Wong and Sean Oswald have used to maintain series engagement between long release windows.
 
@@ -76,7 +76,7 @@ The author's note in the introduction — dedicating the book to his tabletop pl
 
 ## How Does Torn Shroud Compare to Other Top LitRPG Series?
 
-Ranked by the combination of system complexity, narrative integration, and multi-book payoff — criteria that community ratings on LitRPGTools.com consistently surface as the defining marks of elite serialized LitRPG — *The Resonance Cycle* belongs in the same conversation as:
+On system complexity, narrative integration, and multi-book payoff, *The Resonance Cycle* belongs in the same conversation as:
 
 1. **Dungeon Crawler Carl** (Matt Dinniman) — for tonal control and escalating stakes
 2. **He Who Fights With Monsters** (Jason Cheyne / Shirtaloon) — for system depth and protagonist competence
@@ -97,4 +97,4 @@ This is a series that rewards patience and punishes skipping ahead. Book 5 is pr
 
 ---
 
-*Discover more top-rated progression fantasy and LitRPG recommendations at [LitRPGTools.com](/new-releases), where our community tracks ratings, rankings, and new releases across the genre.*
+*Discover more progression fantasy and LitRPG recommendations at [LitRPGTools.com](/new-releases), where our community tracks ratings, rankings, and new releases across the genre.*

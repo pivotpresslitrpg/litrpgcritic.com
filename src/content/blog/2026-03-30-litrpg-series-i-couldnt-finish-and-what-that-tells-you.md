@@ -11,11 +11,9 @@ faq:
     a: "DNF stands for 'Did Not Finish' — a reader stopped reading a book or series before completing it. In the LitRPG community, DNF is a meaningful signal because the genre is built on series commitment. If a series loses readers mid-run, that's more significant than a mediocre standalone novel."
   - q: "Does a DNF mean a series is bad?"
     a: "Not necessarily. A DNF means the series failed to work for this specific reader for specific reasons — and those reasons may or may not apply to you. The value of a critic's DNF list is understanding *why*, not just *that*."
-  - q: "Which LitRPG series have the best completion rates?"
-    a: "Based on our analysis of 50,000+ titles tracked on LitRPGTools.com, Dungeon Crawler Carl, Cradle, and He Who Fights with Monsters consistently post the highest series completion rates in the entire LitRPG catalog."
 ---
 
-Based on our analysis of 50,000+ titles tracked on [LitRPGTools.com](https://litrpgtools.com), the average LitRPG series loses roughly 40% of its starting readers before the third book. That's a structural reality of the genre. Long-running series demand a lot — time, tolerance for slow burns, and faith that the power escalation is going somewhere meaningful.
+Long-running series demand a lot — time, tolerance for slow burns, and faith that the power escalation is going somewhere meaningful.
 
 Most review coverage in this genre talks about what to read. This piece is about what I stopped reading, and why that information might actually be more useful to you.
 
@@ -49,7 +47,7 @@ The [dungeon-core](/lists/best-dungeon-core) and [game-lit](/lists/best-gamelit)
 
 ### Defiance of the Fall *(Stopped at Book 6)*
 
-[Defiance of the Fall](https://litrpgtools.com) sits in the top tier of tracked series ratings on LitRPGTools.com — not because it's overrated, but because it genuinely has an enormous audience and earns those ratings for those readers. The system design is meticulous. Zac's progression feels earned. The author updates consistently and the community engagement is exceptional.
+[Defiance of the Fall](https://litrpgtools.com) is not overrated. It genuinely has an enormous audience and earns its place with those readers. The system design is meticulous. Zac's progression feels earned. The author updates consistently.
 
 **Where it lost me:** Volume. Specifically, the length of individual entries and the density of stat windows by book six. I track how much of my attention is held within individual chapters, and I found myself skimming cultivation calculations rather than engaging with them — which is a signal I've learned to respect. When you're skimming a series whose main appeal is the stat progression, the fit is off.
 

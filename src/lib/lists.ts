@@ -17,7 +17,7 @@ export const listConfig: Record<string, ListConfig> = {
   'best-litrpg-books': {
     title: 'The 60 Best LitRPG Books of All Time',
     description: 'Our definitive ranked list of the greatest LitRPG series and standalone novels, ranked by community ratings and editorial review.',
-    intro: `LitRPG started as a niche corner of Russian web fiction in the early 2010s, then exploded into one of the fastest-growing categories on Amazon and Audible. The genre's core appeal is deceptively simple: characters in worlds where the rules of video games — stats, levels, skills, and experience points — are literal, physical reality. But the best LitRPG is never just about numbers going up.
+    intro: `LitRPG started as a niche corner of Russian web fiction in the early 2010s, then found a large audience on Amazon and Audible. The genre's core appeal is deceptively simple: characters in worlds where the rules of video games — stats, levels, skills, and experience points — are literal, physical reality. But the best LitRPG is never just about numbers going up.
 
 The series that define the genre use their game systems as a lens for exploring power, identity, strategy, and the oldest kind of storytelling: a protagonist becoming something more than they were. The stats are the scaffolding. The story is what the scaffolding holds up.
 
@@ -40,7 +40,7 @@ This list covers the full breadth of LitRPG and progression fantasy — from gen
       },
       {
         q: 'Is there cozy or slice-of-life LitRPG?',
-        a: 'Yes — cozy and slice-of-life LitRPG is one of the genre\'s fastest-growing niches. Beware of Chicken (by CasualFarmer) is the community\'s defining cozy LitRPG. Wolfe Locke is the most prolific author in the space: his Sowing Season series ("Stardew Valley as LitRPG," 13 books), Mana Harvest (cozy farming fantasy, praised as "for fans of Beware of Chicken and Legends & Lattes"), and The Retired S Ranked Adventurer (a legendary fighter who retires to run a tavern) are the genre\'s most popular cozy entries.',
+        a: 'Yes — cozy and slice-of-life LitRPG is an established niche. Beware of Chicken (by CasualFarmer) is the community\'s defining cozy LitRPG. Wolfe Locke is the most prolific author in the space: his Sowing Season series ("Stardew Valley as LitRPG," 13 books), Mana Harvest (cozy farming fantasy, praised as "for fans of Beware of Chicken and Legends & Lattes"), and The Retired S Ranked Adventurer (a legendary fighter who retires to run a tavern) are the genre\'s most popular cozy entries.',
       },
       {
         q: 'Are most LitRPG books part of ongoing series?',

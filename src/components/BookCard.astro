@@ -113,15 +113,6 @@ const pivotAffiliated = hasPivotPressAffiliatedAuthor(book.authors);
   "name": book.title,
   "author": book.authors.map(a => ({ "@type": "Person", "name": a })),
   ...(book.genres.length > 0 && { "genre": book.genres[0] }),
-  ...(book.average_rating && {
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": book.average_rating.toFixed(1),
-      "ratingCount": book.review_count,
-      "bestRating": "5",
-      "worstRating": "1"
-    }
-  }),
   "url": bookPlatformPage(book),
   ...(book.cover_image_url && { "image": book.cover_image_url }),
   ...(book.description && { "description": book.description.slice(0, 300) })

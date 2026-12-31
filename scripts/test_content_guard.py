@@ -28,7 +28,7 @@ featured: false
 {body}
 """
 
-    def validate(self, content: str) -> list[str]:
+    def validate(self, content: str, *, allow_sourced_claims: bool = False) -> list[str]:
         return validate_generated_content(
             content,
             content_dir=self.content_dir,
@@ -36,6 +36,7 @@ featured: false
             expected_type="guide",
             platform_url="https://example.com",
             allowed_internal_links={"/blog/", "/new-releases/"},
+            allow_sourced_claims=allow_sourced_claims,
         )
 
     def test_accepts_supported_well_formed_draft(self):
@@ -71,6 +72,52 @@ featured: false
         self.assertTrue(any("percentage claim" in issue for issue in issues))
         self.assertTrue(any("community-data attribution" in issue for issue in issues))
         self.assertTrue(any("audience-performance metric" in issue for issue in issues))
+
+    def test_rejects_own_data_claims_even_when_sourced_claims_allowed(self):
+        lines = (
+            "Community data puts this series near the front.",
+            "Our database lists it as a standout.",
+            "Data from [LitRPGTools.com](https://litrpgtools.com) backs this up.",
+            "Our tracking shows readers finish it.",
+            "It holds a perfect 5.0 across every volume.",
+            "It sits at 4.8 stars on LitRPGTools.",
+            "Book 2 carries a 5.0\u2605 mark.",
+            "It has a community rating of 4.7 today.",
+        )
+        for line in lines:
+            for allow_sourced in (False, True):
+                with self.subTest(line=line, allow_sourced_claims=allow_sourced):
+                    body = (
+                        f"[Example](https://example.com) is useful. {line} "
+                        + "Readers can compare clear editorial recommendations. " * 70
+                    )
+                    issues = self.validate(self.draft(body), allow_sourced_claims=allow_sourced)
+                    self.assertTrue(
+                        any(
+                            "statistic credited to our own sites" in issue
+                            or "community star rating" in issue
+                            for issue in issues
+                        ),
+                        issues,
+                    )
+
+    def test_accepts_plain_links_and_opinion(self):
+        lines = (
+            "Browse the catalog at [LitRPGTools.com](https://litrpgtools.com).",
+            "The community there is friendly and the lists are easy to search.",
+            "We think it is one of the stronger openers in the genre.",
+            "The hero's sword grants a 5% bonus inside the story.",
+            "Version 2.0 of the map ships with the second volume.",
+        )
+        for line in lines:
+            with self.subTest(line=line):
+                body = (
+                    f"[Example](https://example.com) is useful. {line} "
+                    + "Readers can compare clear editorial recommendations. " * 70
+                )
+                self.assertEqual(
+                    [], self.validate(self.draft(body), allow_sourced_claims=True)
+                )
 
     def test_rejects_unknown_internal_route(self):
         body = (

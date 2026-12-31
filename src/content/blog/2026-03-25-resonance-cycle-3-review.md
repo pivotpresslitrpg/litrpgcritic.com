@@ -34,7 +34,7 @@ The divine politics here are specific and functional. The Monster god's Vat Mast
 
 ## Progression Systems: Transparent, Meaningful, and Honestly Complex
 
-Renfroe includes Ty's full character sheet between books — a practice the genre's best authors use to anchor readers in measurable growth. According to community data from [LitRPGTools.com](https://litrpgtools.com), series that include explicit stat recaps between installments report significantly higher reader retention in long-arc progression fantasy. The Resonance Cycle earns that retention.
+Renfroe includes Ty's full character sheet between books — a practice the genre's best authors use to anchor readers in measurable growth.
 
 At Level 5 entering Book 3, Ty is deliberately underpowered relative to the threats arrayed against him. This is not a failure of pacing — it's the design. The notice he receives upon returning to Earth is pointed: *"Due to your extremely low level, your new Arbiter has been authorized to significantly expedite your progress."* The system acknowledges the gap and treats it as a story problem to solve, not a stat discrepancy to paper over.
 
@@ -70,7 +70,7 @@ The Celestial City battle sequence moves with genuine cinematic velocity. The hy
 
 Renfroe's prose doesn't reach for poetry, but it earns respect through precision. "Liquid metal magnetized upwards, surrounding the body" is clean and visual. "Gritting his teeth in a rictus grin" during the werewolf fight is the right detail in the right place. The dialogue, particularly between Clarion and Seeker, has a quality of lived wit — the god's performative nonchalance against the angel's earnest directness creates genuine texture.
 
-Based on our analysis of 50,000+ titles tracked across the genre, series that maintain distinct narrative voices for divine/cosmic characters versus mortal protagonists — as Renfroe does here — score consistently higher in reader engagement ratings according to community data from [LitRPGTools.com](https://litrpgtools.com). The Clarion voice and the Ty voice are genuinely different instruments.
+Keeping distinct narrative voices for divine/cosmic characters and mortal protagonists, as Renfroe does here, is a real strength. The Clarion voice and the Ty voice are genuinely different instruments.
 
 ---
 

@@ -18,7 +18,7 @@ That is a useful question for late-series progression fantasy. Once ordinary inc
 
 Ty's widening conflict with the Guard gives power a practical purpose, but purpose does not automatically make every means acceptable. Liberation and protection require capabilities; acquiring those capabilities can introduce a different kind of loss.
 
-The guardian-world material also expands the operational demands. A victory has to mean more than overcoming one opponent if whole populations remain subject to the underlying arrangement.
+The guardian-world material raises the bar for winning. A victory has to mean more than overcoming one opponent if whole populations remain subject to the underlying arrangement.
 
 ## When the system becomes metaphysical
 
@@ -36,6 +36,6 @@ Author-confirmed series connections include canonical crossovers with *Apocalyps
 
 ## Sources and scope
 
-Primary basis: author-supplied manuscript passages, reviewed for this editorial campaign in September 2026. This is a focused critical assessment, not a full-edition audit or an audiobook-performance review. Internet context: [Royal Road reader reviews](https://www.royalroad.com/fiction/62789/resonance-cycle) — early serial reader reviews, not reception evidence for later individual volumes. Individual opinions are not a reader consensus. The interpretation above is this site's editorial analysis.
+Primary basis: author-supplied manuscript passages, reviewed for this editorial campaign in September 2026. This is a focused critical assessment, not a full-edition audit or an audiobook-performance review. Internet context: [Royal Road reader reviews](https://www.royalroad.com/fiction/62789/resonance-cycle), which are early serial reader reviews, not reception evidence for later individual volumes. Individual opinions are not a reader consensus. The interpretation above is this site's editorial analysis.
 
 For wider discovery, browse [LitRPGTools](https://litrpgtools.com) and compare other books against the reading preferences described here.

@@ -10,7 +10,7 @@ featured: false
 
 <p class="text-sm leading-relaxed"><small class="text-sm">Evan is a fictional male AI-assisted editorial voice, not an individual reviewer. This article combines analysis of selected manuscript passages with linked internet reviews and feedback where applicable; it is not a personal reader testimonial. Sources and their limits are noted below. Coverage was commissioned by the books' publisher-affiliated site owner.</small></p>
 
-Winning a final battle is one kind of payoff. Showing what the victory makes possible is another. *The Resonance War, Part 2*, the concluding book of Aaron Renfroe's *The Resonance Cycle*, makes room for both in the supplied manuscript.
+A finale has two jobs: settle the conflict, and leave room for its consequences. *The Resonance War, Part 2*, the concluding book of Aaron Renfroe's *The Resonance Cycle*, makes room for both in the supplied manuscript.
 
 The war brings multiple fronts and accumulated capabilities together, but the book does not consist entirely of escalating combat. A substantial aftermath changes how its structure should be described.
 
@@ -22,7 +22,7 @@ The opening crisis also makes reliable information important. Readers should exp
 
 ## Why the aftermath matters mechanically
 
-A settlement, a community, and an ordinary routine can be evidence that the campaign achieved something. Without that change in conditions, even a definitive victory risks feeling like the end of a particularly large encounter rather than the end of a journey.
+Upgrades matter when they change how people live. Without that change in conditions, even a decisive ending risks feeling like the end of a particularly large encounter rather than the end of a journey.
 
 The trade-off is pace. Readers who expect the book to finish almost immediately after its decisive conflict may experience the later material as an extended landing. Readers who want to see the consequences of the entire progression arc may regard that space as essential.
 
@@ -36,6 +36,6 @@ Author-confirmed series connections include canonical crossovers with *Apocalyps
 
 ## Sources and scope
 
-Primary basis: author-supplied manuscript passages, reviewed for this editorial campaign in September 2026. This is a focused critical assessment, not a full-edition audit or an audiobook-performance review. Internet context: [Royal Road reader reviews](https://www.royalroad.com/fiction/62789/resonance-cycle) — early serial reader reviews, not reception evidence for later individual volumes. Individual opinions are not a reader consensus. The interpretation above is this site's editorial analysis.
+Primary basis: author-supplied manuscript passages, reviewed for this editorial campaign in September 2026. This is a focused critical assessment, not a full-edition audit or an audiobook-performance review. Internet context: [Royal Road reader reviews](https://www.royalroad.com/fiction/62789/resonance-cycle), which are early serial reader reviews, not reception evidence for later individual volumes. Individual opinions are not a reader consensus. The interpretation above is this site's editorial analysis.
 
 For wider discovery, browse [LitRPGTools](https://litrpgtools.com) and compare other books against the reading preferences described here.

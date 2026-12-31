@@ -34,7 +34,7 @@ The use of real-world portal fantasy novels as in-world clues — *The Chronicle
 
 ## Progression System: The "Preparation Fantasy" Angle
 
-Based on our analysis of comparable [progression fantasy](/blog/what-is-progression-fantasy) openings, the most common approach is to drop a protagonist into a system immediately — stat screens on page one, class selection by chapter three. Renfroe deliberately withholds this. The first three chapters are, structurally, a preparation arc: Ty quits his job, takes out predatory loans, maps training schedules on color-coded spreadsheets, and researches optimal nutrition and recovery windows.
+In a lot of [progression fantasy](/blog/what-is-progression-fantasy) openings, the approach is to drop a protagonist into a system immediately — stat screens on page one, class selection by chapter three. Renfroe deliberately withholds this. The first three chapters are, structurally, a preparation arc: Ty quits his job, takes out predatory loans, maps training schedules on color-coded spreadsheets, and researches optimal nutrition and recovery windows.
 
 For some readers, this will be exactly what they came for. For others, it may test patience.
 
@@ -57,8 +57,6 @@ The relationship between Ty and Blaire is quietly the emotional center of the bo
 The prose in *Divine Invasion* is clean and functional — not showy, but not lazy either. Renfroe writes action and interiority with equal confidence, which isn't as common in LitRPG as it should be. The chapter-opening timestamp format ("Time Until Portal Opening: 5 months, 29 days") does useful structural work, giving readers an immediate orientation while quietly building countdown tension.
 
 Pacing in these opening chapters is deliberate. Readers who picked this up looking for fast-burn leveling sequences will need to recalibrate expectations. This is setup work — and it's good setup work, but it requires a degree of patience that not all LitRPG readers bring to a first chapter. If you bounced off the slower opening sections of early Will Wight or found David North's *Guardian of Aster Fall* more compelling once the crafting systems came online, you'll know whether you're the right audience for this particular rhythm.
-
-According to reader ratings tracked on [LitRPGTools.com](https://litrpgtools.com), preparation-arc-heavy LitRPG openings tend to polarize community scores more sharply than immediate-action openers — but they also tend to retain readers at higher rates across a full series, suggesting the investment pays off for readers who commit.
 
 ---
 
@@ -83,4 +81,4 @@ For readers who came to the genre through [GameLit](/lists/best-gamelit) and are
 
 ---
 
-*Divine Invasion* is a confident, specific debut for The Resonance Cycle. Renfroe knows what he's building and he's building it carefully. That's not a small thing in a genre that rewards patience with some of its best long-form payoffs. Discover more titles like it — ranked by community ratings — at [LitRPGTools.com](https://litrpgtools.com), and browse our full [best LitRPG books list](/lists/best-litrpg-books) if you're looking for your next series.
+*Divine Invasion* is a confident, specific debut for The Resonance Cycle. Renfroe knows what he's building and he's building it carefully. That's not a small thing in a genre that rewards patience with some of its best long-form payoffs. Discover more titles like it at [LitRPGTools.com](https://litrpgtools.com), and browse our full [best LitRPG books list](/lists/best-litrpg-books) if you're looking for your next series.

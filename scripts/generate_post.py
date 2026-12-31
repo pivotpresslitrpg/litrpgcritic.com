@@ -239,7 +239,7 @@ Voice: {CONFIG['voice']}
 POST TYPE: New Releases Roundup
 Cover notable recent releases in {CONFIG['genre']}.
 
-VERIFIED SOURCE PACKET — recent books from the community database:
+VERIFIED SOURCE PACKET — recent books listed on LitRPGTools.com:
 {book_data}
 
 {SOURCE_RULES}
@@ -285,7 +285,7 @@ Voice: {CONFIG['voice']}
 POST TYPE: Author Spotlight
 Subject author: {author}
 
-VERIFIED SOURCE PACKET — their books in our community database:
+VERIFIED SOURCE PACKET — their books listed on LitRPGTools.com:
 {book_data}
 
 {SOURCE_RULES}
@@ -334,7 +334,7 @@ Voice: {CONFIG['voice']}
 POST TYPE: Genre / Sub-genre Explainer
 Topic: {topic}
 
-VERIFIED SOURCE PACKET — books tagged for this topic in our database:
+VERIFIED SOURCE PACKET — books tagged for this topic on LitRPGTools.com:
 {book_data}
 
 {SOURCE_RULES}
@@ -507,7 +507,7 @@ Angle: {angle}
 Fateforged universe background:
 {FATEFORGED_CONTEXT}
 
-Fateforged books in our database:
+Fateforged books listed on LitRPGTools.com:
 {book_data}
 
 {CONFIG['promotion_guidance']}

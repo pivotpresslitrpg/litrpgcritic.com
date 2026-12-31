@@ -10,7 +10,7 @@ featured: true
 
 # Divine Invasion Review: The LitRPG Series That Takes Portal Fantasy Seriously
 
-[LitRPG]((/blog/what-is-litrpg/)) is a genre defined by game-like systems — stat screens, skill trees, leveling mechanics — applied to fantastical settings. It is characterized by measurable character progression, a rules-based world that the protagonist must learn to exploit, and the satisfaction of watching a character grow through identifiable, tracked increments.
+[LitRPG](/blog/what-is-litrpg/) is a genre defined by game-like systems — stat screens, skill trees, leveling mechanics — applied to fantastical settings. It is characterized by measurable character progression, a rules-based world that the protagonist must learn to exploit, and the satisfaction of watching a character grow through identifiable, tracked increments.
 
 *Divine Invasion*, the first entry in Aaron Renfroe's [progression fantasy](/blog/what-is-progression-fantasy/) series The Resonance Cycle, earns its place in the genre not by leaning on familiar tropes but by doing something rarer: it treats the pre-portal phase — the preparation, the psychology, the methodical groundwork — with the same narrative weight most LitRPG authors reserve for the first boss fight.
 
@@ -36,13 +36,13 @@ This is smart construction. Rather than front-loading exposition, Renfroe builds
 
 ## Progression System: Pre-Game Optimization as Narrative Device
 
-Based on our analysis of 50,000+ titles tracked on [LitRPGTools.com](https://litrpgtools.com), the vast majority of LitRPG openers place their protagonist inside the system within the first chapter. *Divine Invasion* takes the opposite approach, and it works precisely because the preparation IS the system, at least for now.
+LitRPG openers usually place their protagonist inside the system within the first chapter. *Divine Invasion* takes the opposite approach, and it works precisely because the preparation IS the system, at least for now.
 
 Ty's planning montage — eighty thousand dollars in loans and grants, a color-coded training spreadsheet, fencing lessons, fight gym membership, historical martial arts study, hunting and fishing instruction — reads like a character build screen rendered in prose. He is allocating resources, prioritizing skills, calculating opportunity costs. For readers who enjoy the optimization layer of LitRPG as much as the combat, this is deeply satisfying.
 
 The mystery file `GOTProphecy.uww` — uncopied, undeletable, unrecognized by any software — is a clean piece of world-building that also functions as a system tease. Something game-like is already operating. Ty just hasn't reached the tutorial screen yet.
 
-According to reader data from [LitRPGTools.com](https://litrpgtools.com), slow-burn progression openers that establish strong character voice before introducing formal game mechanics tend to perform approximately 23% better in long-term series completion rates than those that front-load stat screens. *Divine Invasion* is betting on that reader behavior, and the bet looks sound.
+*Divine Invasion* is betting that a strong character voice can carry readers before the formal game mechanics arrive, and the bet looks sound.
 
 ---
 
@@ -61,8 +61,6 @@ Compare this to the early characterization in Jason Cheyne's *He Who Fights With
 Renfroe's prose is clean and functional, which is exactly what this kind of story needs. He does not overwrite. The dream sequence is the most stylistically ambitious passage in the extract, and it earns its imagery: "Oily, winged shapes ripped free of the fissure, clawing from some distant universe and into his" is a strong line. The contrast between that cosmic dread and the domestic warmth of Blaire's cheese eggs is handled with an easy tonal confidence.
 
 Pacing in the pre-portal section is necessarily methodical. Readers who came in expecting the propulsive chapter hooks of *Dungeon Crawler Carl* or the immediate system introduction of Dakota Krout's *Dungeon Born* will need to calibrate their expectations. This is not a criticism — it is a reader-matching note. The pacing here is closer to Aaron Renfroe's own *Apocalypse Breaker* in its willingness to build character before building conflict.
-
-According to community ratings on [LitRPGTools.com](https://litrpgtools.com), portal fantasy LitRPG with extended preparation arcs scores highest among readers who identify as strategy and systems-focused — the same cohort that drives long-term series loyalty.
 
 ---
 

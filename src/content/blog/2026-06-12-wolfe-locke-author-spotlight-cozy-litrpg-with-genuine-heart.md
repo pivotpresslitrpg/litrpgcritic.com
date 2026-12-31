@@ -8,7 +8,7 @@ tags: ["Wolfe Locke", "cozy LitRPG", "progression fantasy", "Sowing Season", "Ma
 featured: false
 ---
 
-[LitRPG]((/blog/what-is-litrpg/) is a genre defined by game-like mechanics — stats, levels, skill systems — embedded within a narrative framework. It is characterized by measurable character progression, transparent power systems, and the satisfying feedback loop of growth made visible. Within that broad definition, Wolfe Locke has carved out a distinctive corner: stories that keep those mechanical bones intact while wrapping them in warmth, community, and the quiet pleasures of building something that lasts.
+[LitRPG](/blog/what-is-litrpg/) is a genre defined by game-like mechanics — stats, levels, skill systems — embedded within a narrative framework. It is characterized by measurable character progression, transparent power systems, and the satisfying feedback loop of growth made visible. Within that broad definition, Wolfe Locke has carved out a distinctive corner: stories that keep those mechanical bones intact while wrapping them in warmth, community, and the quiet pleasures of building something that lasts.
 
 If you're tired of apocalypse-level stakes and protagonists who punch their way through every problem, Wolfe Locke might be exactly the author you've been missing.
 
@@ -20,7 +20,7 @@ What separates Locke from writers who simply dial back the violence is intention
 
 ## Recurring Themes Across Wolfe Locke's Work
 
-Based on our analysis of 50,000+ titles in the LitRPG and progression fantasy space, cozy subgenre entries succeed or fail on the strength of their slice-of-life texture. Locke consistently delivers on three recurring themes:
+Cozy subgenre entries succeed or fail on the strength of their slice-of-life texture. Locke consistently delivers on three recurring themes:
 
 1. **Community as progression engine** — Characters level up not in isolation but through relationships and cooperation. The town, the tavern, the farm — these aren't backdrop, they're the mechanism.
 2. **Craft and stewardship over conquest** — Whether farming, brewing, or running a tavern, Locke's protagonists build and tend rather than destroy and loot.
@@ -28,13 +28,11 @@ Based on our analysis of 50,000+ titles in the LitRPG and progression fantasy sp
 
 ## Wolfe Locke Books Ranked by Where to Start
 
-Ranked by accessibility for new readers, according to reader ratings on [LitRPGTools.com](https://litrpgtools.com):
+Ranked by accessibility for new readers:
 
 1. **Sowing Season** — The clearest entry point into Locke's voice. A cozy farming [LitRPG](/blog/what-is-litrpg/) with satisfying seasonal progression and a protagonist who earns every upgrade through patience and planning rather than combat dominance. If the idea of Stardew Valley with a skill-tree appeals to you, start here.
 2. **The Retired S Ranked Adventurer** — A tavern-keeper [progression fantasy](/blog/what-is-progression-fantasy/) that tackles the "what comes next" question head-on. An S-Ranked veteran hangs up the sword and discovers that running an establishment has its own kind of depth. This series resonates strongly with readers who love He Who Fights With Monsters (Jason Cheyne/Shirtaloon) but want something with lower bloodshed and higher warmth.
 3. **Mana Harvest** — Locke's cozy fantasy entry, lighter on explicit game mechanics but rich in the same careful world-building and character texture. A good pick for readers who want to ease into the genre without heavy stat-block content.
-
-According to community data from [LitRPGTools.com](https://litrpgtools.com), cozy LitRPG titles average retention rates roughly 18% higher than genre baseline among readers who leave multi-series reviews — suggesting that once readers find this subgenre, they stay loyal to it. Wolfe Locke's series appear consistently in those retention clusters.
 
 ## How Wolfe Locke Fits the Broader Genre Landscape
 
@@ -46,4 +44,4 @@ If you want to explore the full breadth of the [best LitRPG books](/lists/best-l
 
 ## The Bottom Line on Wolfe Locke
 
-Wolfe Locke writes LitRPG for readers who believe that "cozy" and "satisfying progression" aren't mutually exclusive. His work proves the point. Start with *Sowing Season*, follow with *The Retired S Ranked Adventurer*, and you'll understand quickly why his readership is as loyal as any in the genre. This is carefully crafted fiction that respects both its mechanics and its characters — and that combination is rarer than it should be.
+Wolfe Locke writes LitRPG for readers who believe that "cozy" and "satisfying progression" aren't mutually exclusive. His work proves the point. Start with *Sowing Season*, follow with *The Retired S Ranked Adventurer*, and you'll understand his appeal quickly. This is carefully crafted fiction that respects both its mechanics and its characters — and that combination is rarer than it should be.

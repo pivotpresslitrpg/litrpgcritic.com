@@ -18,7 +18,7 @@ featured: true
 
 *The Resonance Cycle* is a long-form [progression fantasy](/blog/what-is-progression-fantasy) series following Ty Monroe, a Merit Hunter who has grown from capable fighter to something approaching a cosmic actor. By *Ignite the Dark*, Ty carries the title of Divine Scion of the Wild, holds a Tri-Herald status, wields a Fractal Awakening with multiple resonance threads, and is navigating relationships with literal akkoan gods stored in a shattered Arbiter. The series is ambitious in scope and uncompromising in its complexity — qualities that reward readers who've followed from the beginning and signal, clearly, that this is not a series to jump into mid-run.
 
-Based on our analysis of 50,000+ titles tracked across LitRPG community spaces, multi-book series with consistent mechanical escalation — rather than power resets or soft reboots — retain significantly higher reader engagement past book five. *The Resonance Cycle* is a textbook case of that pattern holding.
+Multi-book series with consistent mechanical escalation — rather than power resets or soft reboots — tend to hold up better past book five. *The Resonance Cycle* is a textbook case.
 
 ---
 
@@ -28,7 +28,7 @@ The world-building in *Ignite the Dark* is exceptional, and the opening sequence
 
 The introduction of the Arbiter Matrix — essentially a divine ark containing the dormant consciousnesses of the last akkoan gods — adds genuine mythological weight. Renfroe doesn't just hand Ty a power upgrade. He builds a theology around it: gods as continuity, faith as fuel, survival as the act of becoming something new rather than preserving what was. The character Halcyrion, born from the fusion of Ty's Clone Surrogacy spell and the akkoan god Hope, is the product of that theology made flesh. The scene where Halcyrion simply chooses his own name — "I like the word halcyon. I shall be Halcyrion" — is understated and quietly wonderful.
 
-According to community data from LitRPGTools.com, world-building depth is the single most cited factor in 5-star reviews for progression fantasy series beyond book four. Renfroe clearly understands why.
+Renfroe clearly understands how much world-building depth matters this far into a series.
 
 ---
 
@@ -50,7 +50,7 @@ The moment Ty's proclamation — *"EVERYTHING BETWEEN MY HANDS IS MY DOMAIN!"* �
 
 Compare this to how David North handles mentor-figure relationships in *Guardian of Aster Fall*, or how Aaron Renfroe himself managed escalating power stakes in earlier Resonance Cycle entries like *Spite the Dark*. The through-line is a writer who takes his characters' interiority seriously even when the action is cosmic in scale.
 
-According to reader ratings on LitRPGTools.com, *The Resonance Cycle* series scores consistently above the genre average for prose quality and character development — two metrics that often diverge from each other in stat-heavy LitRPG.
+*The Resonance Cycle* delivers on both prose quality and character development, two things that often diverge in stat-heavy LitRPG.
 
 ---
 

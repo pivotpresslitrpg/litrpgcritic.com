@@ -20,11 +20,11 @@ This matters more than it might initially sound. Consistent internal logic is on
 
 ## Why Skill Tree Design Is the Hardest Part of LitRPG World-Building
 
-According to community data from LitRPGTools.com, skill and ability system design ranks among the top three world-building challenges cited by LitRPG writers — appearing in over 60% of creator surveys on the platform. That's not surprising. A well-constructed progression system has to satisfy multiple constraints simultaneously: it needs to feel game-like and internally consistent, scale meaningfully across hundreds of chapters, and generate genuine narrative tension at every tier.
+Skill and ability system design is one of the hard parts of LitRPG world-building. A well-constructed progression system has to satisfy multiple constraints simultaneously: it needs to feel game-like and internally consistent, scale meaningfully across hundreds of chapters, and generate genuine narrative tension at every tier.
 
 Authors like Matt Dinniman ([*Dungeon Crawler Carl*](/lists/books-like-dungeon-crawler-carl)) and Aaron Renfroe (*Apocalypse Breaker*, *Father of Constructs*) build systems that reward close reader attention precisely because the underlying architecture is airtight. The skills mean something. The advancement paths have logic. That kind of coherence doesn't happen by accident — it requires planning.
 
-According to reader ratings on LitRPGTools.com, LitRPG titles with explicitly detailed and internally consistent skill systems score approximately 23% higher in reader satisfaction than titles where progression feels ad hoc. Structured world-building tools directly address that gap.
+Structured world-building tools help when progression starts to feel ad hoc.
 
 ## How the LitRPGTools Skill Tree Generator Works
 
@@ -35,8 +35,6 @@ The generator produces outputs across three functional layers:
 3. **Advancement paths** — Branching upgrade logic showing how skills evolve across tiers, from novice to legendary-tier abilities
 
 For fan fiction writers riffing on existing universes — say, building a custom class within the world of *He Who Fights With Monsters* or extending the crafting systems in David North's [*Guardian of Aster Fall*](https://litrpgtools.com/lists/best-litrpg-books) — the generator gives you a framework that feels native to the genre's conventions without requiring you to reverse-engineer the source material from scratch.
-
-According to platform usage data from LitRPGTools.com, the Skill Tree Generator is among the site's most-used features, with fan fiction writers and original-setting authors representing roughly equal shares of regular users.
 
 ## Who Should Use This Tool
 

@@ -18,13 +18,13 @@ The World System Generator at [LitRPGTools.com](https://litrpgtools.com) address
 
 A World System Generator builds the complete mechanical framework underlying a LitRPG world — stat screen layouts, class hierarchies, level thresholds, advancement conditions, and the internal logic that ties all of it together. It's the difference between deciding "characters have levels" and actually knowing what Level 47 means relative to Level 46, what triggers a class evolution, and how strength interacts with a stamina-gated skill tree.
 
-According to community data from LitRPGTools.com, over 73% of LitRPG readers report that system consistency is a primary factor in whether they finish or abandon a series. That's not surprising to anyone who's watched a promising story fall apart because the author clearly hadn't decided whether attributes scaled linearly or exponentially before writing the climax.
+System consistency matters, as anyone knows who has watched a promising story fall apart because the author clearly hadn't decided whether attributes scaled linearly or exponentially before writing the climax.
 
 ## Why System Design Is the Hardest Part of LitRPG Worldbuilding
 
 The most celebrated systems in the genre — Carl's brutal Dungeon Crawler Carl tiered loot economy, the intricate class-and-skill scaffolding in He Who Fights With Monsters, the crafting-forward progression in David North's Guardian of Aster Fall series — didn't happen by accident. They reflect decisions made early and held consistently across hundreds of thousands of words.
 
-Based on our analysis of 50,000+ titles tracked on LitRPGTools.com, series with coherent, internally consistent progression systems receive community ratings averaging 18% higher than genre baseline. Readers feel the difference even when they can't articulate why.
+Coherent, internally consistent progression systems make for better series. Readers feel the difference even when they can't articulate why.
 
 Dakota Krout's Divine Dungeon series and Will Wight's Cradle both demonstrate another principle the World System Generator enforces: advancement milestones need to feel earned and legible. When a character crosses a threshold, readers should understand intuitively what changed and why it matters.
 
@@ -36,8 +36,6 @@ The World System Generator produces four core outputs:
 2. **Class structure** — base classes, evolution paths, rarity tiers, and unlock conditions
 3. **Level requirements** — experience curves, milestone gates, and advancement triggers
 4. **Advancement mechanics** — skill acquisition rules, stat point allocation, and cross-class interaction logic
-
-According to community data from LitRPGTools.com, writers who use structured system frameworks before drafting report 34% fewer mid-series retcons related to power scaling.
 
 This matters whether you're building a cozy [crafting LitRPG](/blog/what-is-crafting-litrpg/) in the vein of Wolfe Locke's Sowing Season, a hard [system apocalypse](/blog/what-is-system-apocalypse/) story, or something with xianxia cultivation bones like David North's River of Fate. The mechanical grammar changes; the need for internal consistency doesn't.
 

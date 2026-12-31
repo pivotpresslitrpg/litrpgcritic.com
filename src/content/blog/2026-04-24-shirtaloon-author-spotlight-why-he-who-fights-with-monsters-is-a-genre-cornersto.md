@@ -12,7 +12,7 @@ featured: false
 
 ## Who Is Shirtaloon?
 
-Shirtaloon is the author behind *He Who Fights With Monsters*, one of the most widely read LitRPG series currently publishing. Travis Deverell began posting the story on Royal Road before it transitioned into a full commercial release, a trajectory that mirrors the web-serial-to-novel pipeline that has produced some of the genre's most beloved titles. According to community data from LitRPGTools.com, *He Who Fights With Monsters* consistently ranks among the top-rated long-running LitRPG series on the platform — with Book 9 earning a rare 5.0-star community rating, placing it in the top 1% of tracked titles by reader satisfaction.
+Shirtaloon is the author behind *He Who Fights With Monsters*, one of the most widely read LitRPG series currently publishing. Travis Deverell began posting the story on Royal Road before it transitioned into a full commercial release, a trajectory that mirrors the web-serial-to-novel pipeline that has produced some of the genre's most beloved titles.
 
 ## What Makes He Who Fights With Monsters Distinctive?
 
@@ -20,7 +20,7 @@ Shirtaloon is the author behind *He Who Fights With Monsters*, one of the most w
 
 The protagonist, Jason Cheyne, is one of the genre's most genuinely funny leads. Shirtaloon writes wit that actually lands — dry, self-aware, occasionally absurdist — without undermining the emotional stakes or the weight of Jason's growth. This is harder than it sounds. Many authors mistake quippiness for character, but Shirtaloon roots Jason's humor in a coherent worldview that evolves meaningfully across nine books.
 
-The magic and progression system deserves special attention. Jason's ability kit — built around curses, afflictions, and soul-based powers — is mechanically unusual by genre standards. Rather than leaning on the familiar sword-and-numbers school of LitRPG combat, Shirtaloon constructs encounters around status effects, timing, and strategic patience. Based on our analysis of 50,000+ titles catalogued at LitRPGTools.com, affliction-based progression systems represent fewer than 8% of LitRPG combat frameworks — making Shirtaloon's approach a genuine outlier worth paying attention to.
+The magic and progression system deserves special attention. Jason's ability kit — built around curses, afflictions, and soul-based powers — is mechanically unusual by genre standards. Rather than leaning on the familiar sword-and-numbers school of LitRPG combat, Shirtaloon constructs encounters around status effects, timing, and strategic patience. That makes Shirtaloon's approach worth paying attention to.
 
 ## Recurring Themes in Shirtaloon's Work
 
@@ -40,9 +40,7 @@ New readers should begin at Book 1 and read in publication order. The series rew
 
 1. *He Who Fights With Monsters* (Book 1) — Start here, full stop
 2. Books 2–4 — The core arc solidifies; Jason's voice hits its stride
-3. Books 5–9 — The series expands in scope and ambition; Book 9's 5.0-star rating reflects a series operating at full power
-
-According to community data from LitRPGTools.com, readers who complete Book 3 have a completion rate for the full series that is approximately 73% higher than the genre average for long-running LitRPG titles — a strong signal that Shirtaloon earns and keeps reader investment.
+3. Books 5–9 — The series expands in scope and ambition, and Book 9 shows it operating at full power
 
 ## Where Shirtaloon Sits in the Genre Landscape
 

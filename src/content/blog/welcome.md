@@ -19,8 +19,8 @@ We're an editorial site owned and operated by Pivot Press Publishing, covering L
 - **New releases** — regular coverage of what's just dropped
 - **Sub-genre guides** — whether you want dungeon core, system apocalypse, or cultivation fiction
 
-## Our Data
+## Where Book Data Comes From
 
-Book data comes from [LitRPGTools.com](https://litrpgtools.com), the largest community database for the genre. We surface that data editorially — every list reflects genuine curation, not just a sort filter.
+Book data comes from [LitRPGTools.com](https://litrpgtools.com), a community catalog for the genre. We surface that data editorially — every list reflects genuine curation, not just a sort filter.
 
 Browse our [ranked lists](/lists) to get started.

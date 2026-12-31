@@ -55,6 +55,27 @@ UNSUPPORTED_CLAIM_PATTERNS = (
     ),
 )
 
+# Always blocked, even for sourced posts: no query stands behind these credits.
+OWN_DATA_CLAIM_PATTERNS = (
+    (
+        "statistic credited to our own sites",
+        re.compile(
+            r"\b(?:community|reader|platform|internal) (?:data|database)\b"
+            r"|\bour (?:own |editorial |community |internal )?(?:data|dataset|database|tracking|analysis)\b"
+            r"|\bdata (?:from|on|at) \[?(?:www\.)?(?:litrpgtools|harem-?lit)",
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        "community star rating",
+        re.compile(
+            r"\bperfect 5(?:\.0)?\b|\b[1-5]\.\d+\s*(?:★|stars?\b)[^.\n]{0,40}\b(?:community|reader|litrpgtools|harem-?lit)"
+            r"|\b(?:community|reader)s? (?:star )?ratings? of [1-5](?:\.\d+)?\b|\b5\.0\s*★",
+            re.IGNORECASE,
+        ),
+    ),
+)
+
 
 def _frontmatter(content: str) -> tuple[str, str] | None:
     match = FRONTMATTER_RE.search(content)
@@ -185,7 +206,7 @@ def validate_generated_content(
     if not platform_link_pattern.search(body):
         issues.append(f"body must contain a markdown link to {platform_url}")
 
-    claim_patterns = () if allow_sourced_claims else UNSUPPORTED_CLAIM_PATTERNS
+    claim_patterns = OWN_DATA_CLAIM_PATTERNS + (() if allow_sourced_claims else UNSUPPORTED_CLAIM_PATTERNS)
     for label, pattern in claim_patterns:
         match = pattern.search(body)
         if match:

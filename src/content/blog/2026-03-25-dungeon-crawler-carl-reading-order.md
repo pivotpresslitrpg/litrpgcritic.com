@@ -10,8 +10,6 @@ featured: false
 
 [Dungeon Crawler Carl](/lists/books-like-dungeon-crawler-carl) is not a subtle series. It announces itself loudly, it earns your investment through sheer force of character, and by book two it has you rearranging your reading schedule around it. If you haven't started yet, or if you're trying to figure out where a new reader should enter, this is the complete guide.
 
-Based on our analysis of 50,000+ titles tracked on [LitRPGTools.com](https://litrpgtools.com), Dungeon Crawler Carl holds one of the top ten series completion rates in the entire LitRPG catalog — meaning readers who start it finish it at an unusually high rate, and return for the next entry at rates that outpace nearly every comparable series. That tells you something important before you've read a single page.
-
 ---
 
 ## What Is Dungeon Crawler Carl?
@@ -66,7 +64,7 @@ The series becomes fully epic in scope. Alliances form, the social dynamics of t
 
 ### Book 5: The Butcher's Masquerade
 
-The series fully commits to its longest threads. Events from previous books converge in ways that don't feel contrived — they feel earned, which is the higher achievement. According to reader ratings on [LitRPGTools.com](https://litrpgtools.com), Book 5 is the most re-read entry in the series, which is a reliable signal of structural density.
+The series fully commits to its longest threads. Events from previous books converge in ways that don't feel contrived — they feel earned, which is the higher achievement.
 
 **What to expect:** Emotional weight that lands harder than anything in the earlier books, and the best individual set-pieces in the series.
 
@@ -80,9 +78,7 @@ The series continues to expand and escalate. By this point Dinniman has built a 
 
 ### Book 8: A Parade of Horribles (Coming May 2026)
 
-**A Parade of Horribles** is the most anticipated LitRPG release of 2026 — rated ⧗ 9.56 across pre-release community tracking and releasing **May 12, 2026**. If you start now, you have roughly a month to get through the existing series before the new entry drops.
-
-That is not a coincidence worth ignoring.
+**A Parade of Horribles** releases **May 12, 2026**. If you start now, you have roughly a month to get through the existing series before the new entry drops.
 
 ---
 
@@ -96,7 +92,7 @@ This is the rare series where we'd recommend either format without reservation.
 
 ## Where Does Dungeon Crawler Carl Rank?
 
-**Tier: Essential.** Based on our analysis of reader completion rates, series longevity, and the depth of community engagement tracked on [LitRPGTools.com](https://litrpgtools.com), Dungeon Crawler Carl sits in the top five LitRPG series in publication history. It is not the highest-rated entry in every individual subgenre — it's too irreverent for readers who want pure power fantasy, and too dark for readers who want comfort reads. But as a complete expression of what [LitRPG](/blog/what-is-litrpg/) can accomplish — mechanics, voice, stakes, character, and thematic substance — it is the benchmark the rest of the genre gets measured against.
+**Tier: Essential.** Dungeon Crawler Carl is not the best fit for every taste — it's too irreverent for readers who want pure power fantasy, and too dark for readers who want comfort reads. But as a complete expression of what [LitRPG](/blog/what-is-litrpg/) can accomplish — mechanics, voice, stakes, character, and thematic substance — it is the benchmark the rest of the genre gets measured against.
 
 Start with Book 1. Clear your weekend. You'll understand the rest from there.
 

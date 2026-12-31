@@ -20,7 +20,7 @@ featured: true
 
 The short version: Dean Williams is not a normal system apocalypse protagonist. He entered Book 1 as a nineteen-year-old courier who stumbled into an alien invasion, got dosed with three full canisters of enhancement supplement instead of the standard one-fiftieth, bonded with a daemon he describes as "a good boy who only eats the bad guys," and somehow — statistically, impossibly — won. Book 2 opens with a classified military assessment of Dean's activities that reads like a Pentagon briefing written by someone who has given up on denial. It is one of the most effective cold-open worldbuilding devices I've encountered in recent LitRPG, and it establishes the book's central tension immediately: the system cannot fully predict or contain Dean Williams, and neither can the humans nominally on his side.
 
-Based on our analysis of 50,000+ titles tracked through [LitRPGTools.com](https://litrpgtools.com), the system apocalypse subgenre has one of the highest average reader-retention rates in LitRPG — readers who finish Book 1 return for subsequent volumes at a rate roughly 30% higher than the genre average. Renfroe's series is a strong example of why: the first book's hook is a payload delivery system for the second.
+In Renfroe's series, the first book's hook is a payload delivery system for the second.
 
 ---
 
@@ -44,7 +44,7 @@ Three specific data points stand out from the sheet that demonstrate how deliber
 2. His "Override Engine" generates non-System mana, making him a structural anomaly the System cannot fully model — a clean mechanical explanation for why a Level 10 character can threaten Level 25+ opponents.
 3. His organic skills — Martial Arts at 10%, "The Lore" at 45% — are intentionally modest, grounding him despite supernatural stats and preventing the all-competent protagonist syndrome that plagues weaker entries in the genre.
 
-The authors' note about crunch management is also worth highlighting. Non-essential system content (post-combat XP gains, full ability descriptions) has been moved to dedicated chapters and appendices. This is smart genre craft. It's the approach readers of *He Who Fights With Monsters* by Jason Cheyne (Shirtaloon) will recognize — respect for readers who want the numbers without forcing them on readers who want the story. According to community feedback data from LitRPGTools.com, crunch-management is one of the top three factors cited by readers who abandon mid-series LitRPG — so this architectural choice has real retention implications.
+The authors' note about crunch management is also worth highlighting. Non-essential system content (post-combat XP gains, full ability descriptions) has been moved to dedicated chapters and appendices. This is smart genre craft. It's the approach readers of *He Who Fights With Monsters* by Jason Cheyne (Shirtaloon) will recognize — respect for readers who want the numbers without forcing them on readers who want the story.
 
 ---
 

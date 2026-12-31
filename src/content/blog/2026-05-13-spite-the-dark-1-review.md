@@ -36,7 +36,7 @@ The dedication to anime and action cinema from the 90s and early 2000s is not ju
 
 ## Progression System: Intentional Design, Not Slot-Machine Fantasy
 
-Based on our analysis of [50,000+ titles tracked on LitRPGTools.com](https://litrpgtools.com), the most common failure mode in LitRPG openers is a progression system that feels either arbitrary or inflated — stats that exist to make the protagonist feel powerful rather than to create genuine mechanical tension.
+The most common failure mode in LitRPG openers is a progression system that feels either arbitrary or inflated — stats that exist to make the protagonist feel powerful rather than to create genuine mechanical tension.
 
 *Spite the Dark* avoids both traps. Kaden's starting character sheet is notably **grounded**: Strength 14, Discipline 17, Intuition 8. These numbers tell a story before the narrative does — this is a man of extraordinary self-control and physical capability who trusts instinct less than training. His Charisma and Diplomacy scores are low. He is not a hero built for coalition-building. He is a weapon.
 
@@ -70,8 +70,6 @@ One note: the tonal dedication — "an unapologetic love letter to anime and act
 
 ## How Does Spite the Dark Compare to Other LitRPG Series?
 
-According to reader rating patterns on [LitRPGTools.com](https://litrpgtools.com), dark LitRPG with morally complex protagonists and tight action prose consistently outperforms genre-average reader retention by a measurable margin in series continuation. *Spite the Dark* is positioned squarely in that high-retention lane.
-
 It shares DNA with [Dungeon Crawler Carl](/lists/books-like-dungeon-crawler-carl) in its willingness to let systemic forces be genuinely threatening. It has the tactical protagonist energy of Renfroe's own *Apocalypse Breaker*, while the time-manipulation and prophetic structure brings something fresher to the table. Readers who enjoyed the conspiratorial undercurrents in Michael Chatfield's work or the grounded competence of Will Wight's characters will find familiar satisfactions here.
 
 ---
@@ -89,4 +87,4 @@ It shares DNA with [Dungeon Crawler Carl](/lists/books-like-dungeon-crawler-carl
 
 ---
 
-*Spite the Dark* is the kind of series opener that makes you want to read the second book immediately — not because it ends on a cheap cliffhanger, but because Renfroe has constructed a world with enough moving pieces that you genuinely need to know how they land. Discover more dark LitRPG and [progression fantasy recommendations](/lists/best-litrpg-books) at LitRPGTools.com.
+*Spite the Dark* is the kind of series opener that makes you want to read the second book immediately — not because it ends on a cheap cliffhanger, but because Renfroe has constructed a world with enough moving pieces that you genuinely need to know how they land. Discover more dark LitRPG and [progression fantasy recommendations](/lists/best-litrpg-books) at [LitRPGTools.com](https://litrpgtools.com).

@@ -73,4 +73,4 @@ No. While combat-focused progression is the most common, series like Arcane Asce
 
 ---
 
-Progression fantasy is one of the fastest-growing corners of genre fiction, and for good reason — it taps into something fundamental about the reading experience: the desire to watch someone get better. If you're ready to dive deeper, explore our [subgenre guide](https://litrpgtools.com/guides/litrpg-subgenres) or browse the latest [new releases](/new-releases/) to find your next series.
+Progression fantasy taps into something fundamental about the reading experience: the desire to watch someone get better. If you're ready to dive deeper, explore our [subgenre guide](https://litrpgtools.com/guides/litrpg-subgenres) or browse the latest [new releases](/new-releases/) to find your next series.
