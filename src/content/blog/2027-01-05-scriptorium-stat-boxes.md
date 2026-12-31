@@ -40,4 +40,4 @@ Open the exported book in the reader you expect your audience to use. Increase t
 
 Give the draft to a reader and stop at the box. Ask what they would buy. If they think a larger mana pool stays empty until the next rest, you have a rules problem to solve before the ogre arrives.
 
-Our [tools desk](/tools/) continues with an audition scene where a system message interrupts a fight.
+Read the upgrade aloud. Come back to the [tools desk](/tools/) for an audition scene where a system message interrupts a fight.
